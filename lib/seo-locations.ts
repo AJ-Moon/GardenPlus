@@ -805,8 +805,8 @@ export const locationPageJsonLd = (location: SeoLocation) => ({
           position: 2,
           name:
             location.scope === "pakistan"
-              ? "Landscaping Across Pakistan"
-              : "Landscaping in Lahore",
+              ? "Landscaping Services in Pakistan"
+              : "Landscaping Services in Lahore",
           item: absoluteUrl(
             location.scope === "pakistan"
               ? "/landscaping-pakistan"

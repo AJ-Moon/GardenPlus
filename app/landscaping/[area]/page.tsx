@@ -47,6 +47,10 @@ export default async function LocationPage({ params }: Params) {
     ? "/landscaping-pakistan"
     : "/landscaping-lahore";
   const parentLabel = isPakistanCity ? "Pakistan" : "Lahore";
+  // Anchor text for links up to the hub page, in the words its title targets.
+  const parentLinkText = isPakistanCity
+    ? "Landscaping Services in Pakistan"
+    : "Landscaping Services in Lahore";
   const otherLocations = seoLocations.filter(
     (item) =>
       item.slug !== location.slug &&
@@ -95,7 +99,7 @@ export default async function LocationPage({ params }: Params) {
                 <li aria-hidden="true">/</li>
                 <li>
                   <Link href={parentPath} className="hover:text-white">
-                    {parentLabel}
+                    {parentLinkText}
                   </Link>
                 </li>
                 <li aria-hidden="true">/</li>
@@ -107,6 +111,13 @@ export default async function LocationPage({ params }: Params) {
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-8 text-white/82 md:text-xl">
               {location.metaDescription}
+            </p>
+            <p className="mt-4 text-sm text-white/75">
+              Part of GardenPlus{" "}
+              <Link href={parentPath} className="underline hover:text-white">
+                {parentLinkText.toLowerCase()}
+              </Link>
+              .
             </p>
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
               <Link
@@ -274,7 +285,7 @@ export default async function LocationPage({ params }: Params) {
             href={parentPath}
             className="mt-10 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
           >
-            All landscaping services in {parentLabel}
+            {parentLinkText}
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

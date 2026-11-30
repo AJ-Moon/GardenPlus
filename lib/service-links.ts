@@ -11,6 +11,7 @@ export type ServiceLink = { name: string; href: string };
 
 export const popularServiceLinks: ServiceLink[] = [
   { name: "Landscaping in Lahore", href: "/landscaping-lahore" },
+  { name: "Landscaping in Pakistan", href: "/landscaping-pakistan" },
   { name: "Garden design", href: "/services/garden-design-lahore" },
   {
     name: "Mali & gardener service",

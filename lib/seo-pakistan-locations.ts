@@ -1,16 +1,23 @@
 import type { SeoLocation } from "@/lib/seo-locations";
 
+// SEO 2026-11-30: city pages were titled "Landscaping Services <City>", the
+// same leading phrase as the two hubs, and Search Console (1–28 Nov, PK)
+// showed the Karachi, Rawalpindi, Multan and Islamabad pages taking
+// impressions for the generic query "landscaping services" at positions
+// 10–46, splitting it with /landscaping-lahore (24) while /landscaping-pakistan
+// barely appeared. Only the hubs now say "Landscaping Services"; each city
+// page leads with "Landscaping in <City>" and links up to /landscaping-pakistan.
 export const pakistanSeoLocations: SeoLocation[] = [
   {
     slug: "islamabad",
     name: "Islamabad",
     scope: "pakistan",
     region: "Islamabad Capital Territory",
-    title: "Landscaping Services Islamabad",
-    h1: "Landscaping Services in Islamabad",
+    title: "Landscaping in Islamabad: Garden Design & Build",
+    h1: "Landscaping in Islamabad",
     metaDescription:
       "Landscape design, development, planting, irrigation, water features and maintenance for homes, offices and larger projects in Islamabad.",
-    primaryKeyword: "landscaping services Islamabad",
+    primaryKeyword: "landscaping Islamabad",
     keywords: [
       "landscaping Islamabad",
       "landscaping services Islamabad",
@@ -78,11 +85,11 @@ export const pakistanSeoLocations: SeoLocation[] = [
     name: "Rawalpindi",
     scope: "pakistan",
     region: "Punjab",
-    title: "Landscaping Services Rawalpindi",
-    h1: "Landscaping Services in Rawalpindi",
+    title: "Landscaping in Rawalpindi: Garden Design & Build",
+    h1: "Landscaping in Rawalpindi",
     metaDescription:
       "Garden design, landscape development, lawns, planting, irrigation and maintenance planning for residential and commercial projects in Rawalpindi.",
-    primaryKeyword: "landscaping services Rawalpindi",
+    primaryKeyword: "landscaping Rawalpindi",
     keywords: [
       "landscaping Rawalpindi",
       "landscaping services Rawalpindi",
@@ -148,11 +155,11 @@ export const pakistanSeoLocations: SeoLocation[] = [
     name: "Karachi",
     scope: "pakistan",
     region: "Sindh",
-    title: "Landscaping Services Karachi",
-    h1: "Landscaping Services in Karachi",
+    title: "Landscaping in Karachi: Garden Design & Build",
+    h1: "Landscaping in Karachi",
     metaDescription:
       "Landscape design, planting, hardscaping, irrigation, water features and maintenance planning for homes and businesses in Karachi.",
-    primaryKeyword: "landscaping services Karachi",
+    primaryKeyword: "landscaping Karachi",
     keywords: [
       "landscaping Karachi",
       "landscaping services Karachi",
@@ -213,11 +220,11 @@ export const pakistanSeoLocations: SeoLocation[] = [
     name: "Faisalabad",
     scope: "pakistan",
     region: "Punjab",
-    title: "Landscaping Services Faisalabad",
-    h1: "Landscaping Services in Faisalabad",
+    title: "Landscaping in Faisalabad: Garden Design & Build",
+    h1: "Landscaping in Faisalabad",
     metaDescription:
       "Residential, factory and commercial landscaping in Faisalabad, including design, development, planting, irrigation and maintenance planning.",
-    primaryKeyword: "landscaping services Faisalabad",
+    primaryKeyword: "landscaping Faisalabad",
     keywords: [
       "landscaping Faisalabad",
       "landscaping services Faisalabad",
@@ -278,11 +285,11 @@ export const pakistanSeoLocations: SeoLocation[] = [
     name: "Multan",
     scope: "pakistan",
     region: "Punjab",
-    title: "Landscaping Services Multan",
-    h1: "Landscaping Services in Multan",
+    title: "Landscaping in Multan: Garden Design & Build",
+    h1: "Landscaping in Multan",
     metaDescription:
       "Garden design and landscaping in Multan, with heat-aware planting, shade, irrigation, hardscape, water features and maintenance planning.",
-    primaryKeyword: "landscaping services Multan",
+    primaryKeyword: "landscaping Multan",
     keywords: [
       "landscaping Multan",
       "landscaping services Multan",
@@ -343,11 +350,11 @@ export const pakistanSeoLocations: SeoLocation[] = [
     name: "Peshawar",
     scope: "pakistan",
     region: "Khyber Pakhtunkhwa",
-    title: "Landscaping Services Peshawar",
-    h1: "Landscaping Services in Peshawar",
+    title: "Landscaping in Peshawar: Garden Design & Build",
+    h1: "Landscaping in Peshawar",
     metaDescription:
       "Landscape and garden design in Peshawar, including development, civil works, planting, irrigation, lighting and maintenance planning.",
-    primaryKeyword: "landscaping services Peshawar",
+    primaryKeyword: "landscaping Peshawar",
     keywords: [
       "landscaping Peshawar",
       "landscaping services Peshawar",
@@ -413,11 +420,11 @@ export const pakistanSeoLocations: SeoLocation[] = [
     name: "Quetta",
     scope: "pakistan",
     region: "Balochistan",
-    title: "Landscaping Services Quetta",
-    h1: "Landscaping Services in Quetta",
+    title: "Landscaping in Quetta: Garden Design & Build",
+    h1: "Landscaping in Quetta",
     metaDescription:
       "Landscape design and planning for Quetta projects, including water-efficient planting, irrigation, hardscape, lighting and garden structures.",
-    primaryKeyword: "landscaping services Quetta",
+    primaryKeyword: "landscaping Quetta",
     keywords: [
       "landscaping Quetta",
       "landscaping services Quetta",
@@ -479,11 +486,11 @@ export const pakistanSeoLocations: SeoLocation[] = [
     name: "Sialkot",
     scope: "pakistan",
     region: "Punjab",
-    title: "Landscaping Services Sialkot",
-    h1: "Landscaping Services in Sialkot",
+    title: "Landscaping in Sialkot: Garden Design & Build",
+    h1: "Landscaping in Sialkot",
     metaDescription:
       "Home, factory and commercial landscaping in Sialkot, including design, development, civil works, planting, irrigation and maintenance.",
-    primaryKeyword: "landscaping services Sialkot",
+    primaryKeyword: "landscaping Sialkot",
     keywords: [
       "landscaping Sialkot",
       "landscaping services Sialkot",
@@ -545,11 +552,11 @@ export const pakistanSeoLocations: SeoLocation[] = [
     name: "Gujranwala",
     scope: "pakistan",
     region: "Punjab",
-    title: "Landscaping Services Gujranwala",
-    h1: "Landscaping Services in Gujranwala",
+    title: "Landscaping in Gujranwala: Garden Design & Build",
+    h1: "Landscaping in Gujranwala",
     metaDescription:
       "Garden and commercial landscaping in Gujranwala, including design, development, civil works, lawns, planting, irrigation and maintenance planning.",
-    primaryKeyword: "landscaping services Gujranwala",
+    primaryKeyword: "landscaping Gujranwala",
     keywords: [
       "landscaping Gujranwala",
       "landscaping services Gujranwala",
@@ -610,11 +617,11 @@ export const pakistanSeoLocations: SeoLocation[] = [
     name: "Sheikhupura",
     scope: "pakistan",
     region: "Punjab",
-    title: "Landscaping Services Sheikhupura",
-    h1: "Landscaping Services in Sheikhupura",
+    title: "Landscaping in Sheikhupura: Garden Design & Build",
+    h1: "Landscaping in Sheikhupura",
     metaDescription:
       "Industrial, commercial and residential landscaping in Sheikhupura, including design, development, planting, irrigation and maintenance.",
-    primaryKeyword: "landscaping services Sheikhupura",
+    primaryKeyword: "landscaping Sheikhupura",
     keywords: [
       "landscaping Sheikhupura",
       "landscaping services Sheikhupura",

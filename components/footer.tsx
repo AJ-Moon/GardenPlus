@@ -11,8 +11,8 @@ import {
 const companyLinks = [
   { name: "About", href: "/about" },
   { name: "Services", href: "/services" },
-  { name: "Landscaping Pakistan", href: "/landscaping-pakistan" },
-  { name: "Landscaping Lahore", href: "/landscaping-lahore" },
+  { name: "Landscaping in Pakistan", href: "/landscaping-pakistan" },
+  { name: "Landscaping in Lahore", href: "/landscaping-lahore" },
   { name: "Portfolio", href: "/portfolio" },
   { name: "Blog", href: "/blog" },
   { name: "Clients", href: "/clients" },
@@ -154,7 +154,7 @@ export function Footer() {
                 href="/landscaping-pakistan"
                 className="rounded-sm text-sm font-medium text-background transition-colors hover:text-background/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-background"
               >
-                Pakistan Nationwide
+                Landscaping Services in Pakistan
               </Link>
             </li>
             {pakistanSeoLocationLinks.map((location) => (

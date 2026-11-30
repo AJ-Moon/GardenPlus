@@ -34,7 +34,7 @@ export function HomeSeoSection() {
       <div className="mx-auto grid max-w-7xl gap-8 px-6 md:grid-cols-2 lg:px-8">
         <div>
           <h2 className="font-serif text-3xl font-light text-foreground md:text-4xl">
-            Landscaping Across Pakistan
+            Landscaping Services in Pakistan
           </h2>
           <p className="mt-4 max-w-xl leading-7 text-muted-foreground">
             Planning a new garden or restoring an existing one? We handle site
@@ -45,7 +45,7 @@ export function HomeSeoSection() {
             href="/landscaping-pakistan"
             className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
           >
-            Explore Pakistan Coverage{" "}
+            Landscaping services in Pakistan{" "}
             <ArrowRight aria-hidden="true" className="h-4 w-4" />
           </Link>
           <ul className="mt-7 flex max-w-xl flex-wrap gap-x-5 gap-y-3">

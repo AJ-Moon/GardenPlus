@@ -265,7 +265,7 @@ export default function FaqsPage() {
               href="/landscaping-pakistan"
               className="rounded-sm border border-border px-4 py-2 text-sm font-medium text-primary transition-colors hover:border-primary/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
-              Pakistan Nationwide
+              Landscaping Services in Pakistan
             </Link>
             {pakistanSeoLocationLinks.map((location) => (
               <Link

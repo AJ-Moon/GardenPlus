@@ -228,7 +228,7 @@ export default async function SeoServicePage({ params }: Params) {
               href="/landscaping-pakistan"
               className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
             >
-              Pakistan-wide project coverage
+              Landscaping services across Pakistan
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

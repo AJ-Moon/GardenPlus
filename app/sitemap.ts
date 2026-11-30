@@ -44,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "": serviceKeywordUpdate,
     "/services": serviceKeywordUpdate,
     "/landscaping-lahore": serviceKeywordUpdate,
+    "/landscaping-pakistan": serviceKeywordUpdate,
     "/landscaping-cost-lahore": new Date("2026-11-26"),
     "/services/lawn-maintenance-lahore": new Date("2026-11-26"),
     "/services/artificial-grass-pakistan": new Date("2026-11-26"),
@@ -86,7 +87,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
     ...seoLocations.map((location) => ({
       url: `${siteConfig.url}/landscaping/${location.slug}`,
-      lastModified: contentUpdated,
+      // SEO 2026-11-30: all location pages changed (breadcrumb, hub link);
+      // city pages were also retitled "Landscaping in <City>".
+      lastModified: serviceKeywordUpdate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

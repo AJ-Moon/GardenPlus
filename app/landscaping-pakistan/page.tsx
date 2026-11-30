@@ -12,7 +12,9 @@ import { landscapeServices } from "@/lib/services";
 import { siteConfig } from "@/lib/site-content";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Landscaping Services Across Pakistan",
+  // SEO 2026-11-30: match "landscaping services in pakistan" (live #4 went to
+  // /landscaping-lahore; this page had 1 impression for it in Nov).
+  title: "Landscaping Services in Pakistan: Design & Build",
   description:
     "GardenPlus provides landscape design, development, civil works, planting, irrigation and maintenance for suitable projects across Pakistan.",
   path: "/landscaping-pakistan",
@@ -117,7 +119,7 @@ const jsonLd = {
         {
           "@type": "ListItem",
           position: 2,
-          name: "Landscaping Across Pakistan",
+          name: "Landscaping Services in Pakistan",
           item: absoluteUrl("/landscaping-pakistan"),
         },
       ],
@@ -158,7 +160,7 @@ export default function LandscapingPakistanPage() {
               </ol>
             </nav>
             <h1 className="font-serif text-5xl font-light leading-tight text-white md:text-6xl lg:text-7xl">
-              Landscaping Services Across Pakistan
+              Landscaping Services in Pakistan
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-8 text-white/82 md:text-xl">
               Landscape design, development, civil works, planting, irrigation
