@@ -39,6 +39,9 @@ const existingServicePages: SeoServicePage[] = [
       "landscape design Pakistan",
       "home garden design Lahore",
       "villa garden design Lahore",
+      "landscape architect Lahore",
+      "small garden design Pakistan",
+      "lawn design ideas Pakistan",
     ],
     image: photos.roseGardenPath,
     intro: [
@@ -162,6 +165,10 @@ const existingServicePages: SeoServicePage[] = [
       "sprinkler system Lahore",
       "garden irrigation Pakistan",
       "smart irrigation systems",
+      "automatic watering system for plants",
+      "garden watering system",
+      "sprinkler system price in Pakistan",
+      "drip irrigation system price in Pakistan",
     ],
     image: photos.raisedVegBeds,
     intro: [
@@ -282,6 +289,11 @@ const existingServicePages: SeoServicePage[] = [
       "indoor plants Lahore",
       "plant supply Lahore",
       "seasonal flowers Lahore",
+      "plants delivery Lahore",
+      "buy plants Lahore",
+      "nursery Lahore",
+      "winter flowers Pakistan",
+      "palm trees Lahore",
     ],
     image: photos.nurseryField,
     intro: [
@@ -448,6 +460,10 @@ const existingServicePages: SeoServicePage[] = [
       "new lawn installation Pakistan",
       "lawn grass price Lahore",
       "sod installation Lahore",
+      "Korean grass Lahore",
+      "Dhaka grass",
+      "Bermuda grass Pakistan",
+      "grass carpet price in Lahore",
     ],
     image: photos.gardenLawn,
     intro: [
@@ -498,6 +514,16 @@ const existingServicePages: SeoServicePage[] = [
         question: "Do you remove the old lawn before laying a new one?",
         answer:
           "Yes. Laying new turf over a failing lawn traps thatch and old weeds. GardenPlus strips the old surface, corrects the levels underneath and rebuilds the soil profile before anything new goes down.",
+      },
+      {
+        question: "Korean, Dhaka, Bermuda or American grass: which should I choose?",
+        answer:
+          "Dhaka grass is the hard-wearing choice for family lawns in full sun. Bermuda types are the most drought-tolerant but turn straw-coloured in winter. American Blue copes best with partial shade. Korean grass gives a dense, carpet-like look but grows slowly and needs full sun and careful upkeep. GardenPlus recommends after checking sun hours and how the lawn will be used.",
+      },
+      {
+        question: "What does lawn grass cost in Lahore?",
+        answer:
+          "Grass is priced per square foot and varies by type, quantity and season, and installation adds ground preparation and levelling. GardenPlus quotes for the measured area so the price includes everything the lawn needs to establish.",
       },
     ],
   },
@@ -657,6 +683,9 @@ const existingServicePages: SeoServicePage[] = [
       "patio design Lahore",
       "garden paving Lahore",
       "outdoor seating area Lahore",
+      "tuff tiles Lahore",
+      "pavers Lahore",
+      "garden path design Lahore",
     ],
     image: photos.woodlandPath,
     intro: [
@@ -796,6 +825,7 @@ const existingServicePages: SeoServicePage[] = [
       "tree removal Lahore",
       "tree care Pakistan",
       "hedge trimming Lahore",
+      "tree cutting service Lahore",
     ],
     image: photos.gardenerAtWork,
     intro: [
@@ -1127,6 +1157,326 @@ const existingServicePages: SeoServicePage[] = [
       },
     ],
   },
+  // SEO 2026-11-30: service searches with no matching page. Google
+  // autocomplete (PK) and live Lahore results showed "mali service in lahore",
+  // "gardener in lahore", "tree plantation", "garden pipe price in pakistan"
+  // and "planters / pots / gardening tools lahore" answered by competitors'
+  // dedicated pages, while GardenPlus had none. See
+  // seo/reports/service-keywords-2026-11-30.md.
+  {
+    slug: "mali-gardener-service-lahore",
+    title: "Mali Service in Lahore: Trained Gardeners",
+    h1: "Mali and Gardener Service in Lahore",
+    eyebrow: "Gardeners for homes and offices",
+    description:
+      "Scheduled mali (gardener) visits in Lahore for houses, farmhouses and offices: grass cutting, watering, hedge trimming, weeding, feeding, seasonal flowers and pot plant care.",
+    metaDescription:
+      "Need a mali in Lahore? GardenPlus gardeners visit weekly, fortnightly or monthly for grass cutting, watering, hedge trimming, weeding, fertiliser, seasonal flowers and plant care.",
+    primaryKeyword: "mali service Lahore",
+    keywords: [
+      "mali service Lahore",
+      "gardener in Lahore",
+      "gardening services in Lahore",
+      "gardener service Lahore",
+      "mali for home Lahore",
+      "garden mali service DHA Lahore",
+      "mali chahiye Lahore",
+      "gardening services Pakistan",
+    ],
+    image: photos.gardenerAtWork,
+    intro: [
+      "Almost every house in Lahore with a lawn needs a mali, and almost every homeowner has had the same problems: visits that get shorter, grass cut too low in June, pots that dry out, and seasonal flowers that never get planted because nobody planned them.",
+      "GardenPlus gardeners work to a set list for your garden and to the seasonal calendar our team uses on its own landscape projects, so feeding, pruning and flower planting happen at the right time of year rather than when someone remembers.",
+      "Visits are scheduled weekly, fortnightly or monthly depending on the garden and the season, with a single point of contact at GardenPlus for anything that needs attention between visits.",
+    ],
+    deliverables: [
+      "Weekly, fortnightly or monthly mali visits to suit the garden and season",
+      "Grass cutting, edging and lawn clean-up",
+      "Watering checks and adjustment of hoses, sprinklers and drip lines",
+      "Hedge trimming, pruning, weeding and bed clean-up",
+      "Fertiliser, compost and seasonal feeding",
+      "Pest and disease checks for plants and lawn",
+      "Winter and summer seasonal flower planting",
+      "Care for pots, planters and indoor plants",
+    ],
+    process: [
+      "Garden visit to note the lawn, beds, pots and watering setup",
+      "Agree visit frequency and the work list for each visit",
+      "Regular visits by GardenPlus gardeners",
+      "Seasonal feeding, pruning and planting scheduled in advance",
+      "Problems reported, with anything beyond routine care quoted separately",
+    ],
+    areas: [
+      "DHA Lahore",
+      "Bahria Town Lahore",
+      "Gulberg",
+      "Model Town",
+      "Johar Town",
+      "Cantt",
+      "Wapda Town",
+      "Raiwind Road",
+    ],
+    faqs: [
+      {
+        question: "How often should a mali visit a house in Lahore?",
+        answer:
+          "In the growing season most gardens need a weekly or fortnightly visit, mainly for grass cutting, watering checks and weeding. In winter a monthly visit is usually enough for pruning, feeding and seasonal planting. Gardens with many pots or a rooftop dry out faster and need more frequent attention.",
+      },
+      {
+        question: "What does a GardenPlus mali service include?",
+        answer:
+          "Grass cutting and edging, watering checks, hedge trimming and pruning, weeding, fertiliser and compost, pest checks, seasonal flower planting and care of pots and indoor plants. The exact list is agreed for your garden before visits start.",
+      },
+      {
+        question: "How much does a mali service cost in Lahore?",
+        answer:
+          "It depends on the size of the lawn, the number of beds and pots, and how often the gardener visits. Send photos of the garden on WhatsApp, or book a visit, and GardenPlus will quote a monthly rate.",
+      },
+      {
+        question: "Can you sort out a neglected garden first?",
+        answer:
+          "Yes. If the garden has been left for a while, the first visits concentrate on cutting back, clearing weeds, repairing the lawn and fixing watering problems before the regular schedule starts.",
+      },
+      {
+        question: "Kya GardenPlus ghar ke liye mali provide karta hai?",
+        answer:
+          "Ji haan. GardenPlus Lahore mein gharon, farmhouses aur offices ke liye mali service deta hai. Weekly, fortnightly ya monthly visits mein grass cutting, paani ki checking, hedge trimming, khaad aur mausami phool lagana shamil hai. Quote ke liye WhatsApp par garden ki photos bhejein.",
+      },
+    ],
+  },
+  {
+    slug: "tree-plantation-lahore",
+    title: "Tree Plantation Services in Lahore",
+    h1: "Tree Plantation Services in Lahore",
+    eyebrow: "Planting that survives",
+    description:
+      "Tree plantation for homes, farmhouses, housing societies, factories, schools and roadsides in Lahore and Punjab: species selection, pit preparation, planting, staking, watering and aftercare.",
+    metaDescription:
+      "Tree plantation in Lahore by GardenPlus: shade, flowering and native trees and palms chosen for the site, planted in proper pits with improved soil, staking and a watering plan, plus aftercare.",
+    primaryKeyword: "tree plantation Lahore",
+    keywords: [
+      "tree plantation Lahore",
+      "tree plantation services",
+      "plantation in Lahore",
+      "plantation company Lahore",
+      "tree plantation in housing society",
+      "plantation drive Lahore",
+      "shade trees Lahore",
+      "tree plantation Pakistan",
+    ],
+    image: "/gardenplus-work/development.jpg",
+    imageAlt:
+      "Completed GardenPlus lawn with mature trees and landscape planting",
+    intro: [
+      "Planting a tree takes an afternoon; getting it through its first Lahore June takes planning. Saplings are lost when pits are too small, the soil is poor, watering stops after the planting day, or the species never suited the spot.",
+      "GardenPlus plants trees as part of landscape projects for homes, farmhouses, housing schemes, factories and campuses, and also takes on stand-alone plantation work: boundary and screen planting, avenue trees along roads and verges, park and green-belt planting, and shade trees for lawns and car parks.",
+      "Species are chosen for the space and the climate. Native and well-adapted trees such as neem, amaltas, jamun, arjun, kachnar and sukh chain cope with heat and monsoon rain; palms suit formal entrances; and every tree is placed with its mature size, nearby walls and underground lines in mind.",
+    ],
+    deliverables: [
+      "Site survey covering soil, sun, space, utilities and water source",
+      "Species plan for shade, flowering, screening and avenue trees and palms",
+      "Pit digging, soil improvement, planting, staking and tree guards",
+      "Watering plan, including drip lines for larger plantations",
+      "Boundary, avenue, park and housing-society plantation",
+      "Aftercare visits through the first summer and monsoon",
+    ],
+    process: [
+      "Survey the site and confirm the number, size and position of trees",
+      "Agree species, sapling sizes and the planting season",
+      "Prepare pits and soil and arrange water",
+      "Plant, stake, guard and water in",
+      "Aftercare through the first summer and monsoon",
+    ],
+    areas: [
+      "Lahore",
+      "DHA Lahore",
+      "Bahria Town Lahore",
+      "Bedian Road",
+      "Raiwind Road",
+      "Sheikhupura",
+      "Punjab",
+    ],
+    faqs: [
+      {
+        question: "When is the best time for tree plantation in Lahore?",
+        answer:
+          "Spring (February to March) and the monsoon (July to August) are the main planting seasons in Punjab, because warm soil and regular moisture help roots establish. Planting in the May–June heat is possible but needs far stricter watering.",
+      },
+      {
+        question: "Which trees are best to plant in Lahore?",
+        answer:
+          "Native and well-adapted trees such as neem, amaltas, jamun, arjun, kachnar and sukh chain handle Lahore's heat and monsoon well. The right choice depends on the space: large shade trees need distance from walls, sewer lines and overhead cables, while narrow spaces suit smaller flowering trees or palms.",
+      },
+      {
+        question: "Can you plant trees for a housing society, factory or school?",
+        answer:
+          "Yes. Larger plantations are planned in blocks with a water plan from the start, often with drip lines, so that saplings are not lost in the first summer. Phasing can follow the planting seasons.",
+      },
+      {
+        question: "Do you supply the saplings and trees as well?",
+        answer:
+          "Yes. Saplings and larger nursery trees are sourced through GardenPlus plant supply and matched to the site before planting.",
+      },
+      {
+        question: "Lahore mein darakht lagane ka behtareen waqt kaun sa hai?",
+        answer:
+          "Punjab mein bahar (February–March) aur barsaat (July–August) ka mausam darakht lagane ke liye sab se behtar hai. Neem, amaltas, jamun, arjun aur kachnar jaise darakht Lahore ki garmi aur barsaat mein achi tarah chalte hain.",
+      },
+    ],
+  },
+  {
+    slug: "garden-hose-pipes-watering-lahore",
+    title: "Garden Pipes & Watering Accessories Lahore",
+    h1: "Garden Hose Pipes and Watering Accessories in Lahore",
+    eyebrow: "Watering supplies",
+    description:
+      "Garden hose pipes, connectors, spray guns, hose reels, sprinklers, drip kits and water timers for homes, rooftops and lawns in Lahore, with advice on the right size and length.",
+    metaDescription:
+      "Garden hose pipes and watering accessories in Lahore: reinforced and rubber hoses, expandable hoses, connectors, spray guns, hose reels, lawn sprinklers, drip kits and timers. Ask for today's rates.",
+    primaryKeyword: "garden pipe Lahore",
+    keywords: [
+      "garden pipe Lahore",
+      "garden hose pipe price in Pakistan",
+      "water pipe for garden",
+      "hose pipe for watering plants",
+      "magic hose pipe",
+      "hose reel Pakistan",
+      "spray gun for garden pipe",
+      "lawn sprinkler price in Pakistan",
+      "drip irrigation kit price in Pakistan",
+    ],
+    image: "/gardenplus-work/irrigation.jpg",
+    imageAlt:
+      "Healthy GardenPlus lawn and established planting supported by irrigation",
+    intro: [
+      "The right hose saves water and time; the wrong one kinks, splits in the sun or stops short of the far corner of the lawn. GardenPlus supplies garden hose pipes and watering accessories in Lahore and helps match them to the garden: length, diameter, water pressure and whether the hose will lie in direct sun.",
+      "For larger lawns, rooftops and planter-heavy gardens, hand-watering with a hose is often the most expensive option once a gardener's time is counted. The same GardenPlus team designs and installs drip and sprinkler systems, so if watering takes an hour a day we can show you what an automatic setup would involve.",
+      "Rates change with size, material and length, so ask on WhatsApp for today's prices and delivery options.",
+    ],
+    deliverables: [
+      "Reinforced (braided) PVC and rubber garden hoses in 1/2\", 3/4\" and 1\" sizes",
+      "Expandable hoses for balconies and small spaces",
+      "Tap adapters, quick connectors, joiners and hose clips",
+      "Spray guns and multi-pattern nozzles",
+      "Hose reels and wall-mounted holders",
+      "Lawn sprinklers, rain guns and drip irrigation kits",
+      "Water timers for automatic watering",
+    ],
+    process: [
+      "Tell us the garden size, tap positions and water pressure",
+      "We suggest hose size, length and fittings",
+      "Confirm rates and delivery on WhatsApp",
+      "Fitting during a GardenPlus visit if you need it",
+      "Move to drip or sprinklers when hand-watering stops being practical",
+    ],
+    areas: [
+      "Lahore",
+      "DHA Lahore",
+      "Bahria Town Lahore",
+      "Gulberg",
+      "Model Town",
+      "Johar Town",
+    ],
+    faqs: [
+      {
+        question: "Which garden pipe size should I buy?",
+        answer:
+          "A 1/2-inch hose suits balconies, pots and short runs. A 3/4-inch hose carries noticeably more water and is the usual choice for lawns and longer runs. A 1-inch hose is for large lawns and farmhouses with good water pressure; on a weak supply it will not help.",
+      },
+      {
+        question: "How long should a garden hose be?",
+        answer:
+          "Measure from the tap to the farthest corner you need to water and add a little extra for bends. Very long hoses lose pressure, so on a big lawn a second tap point or a sprinkler line usually works better than a longer hose.",
+      },
+      {
+        question: "Is a rubber or PVC garden hose better in Lahore's heat?",
+        answer:
+          "Rubber hoses are heavier but last longer in sun and heat and stay flexible. Reinforced PVC hoses are lighter and cheaper. Thin unreinforced PVC is the one to avoid: it kinks and hardens after a summer in the sun.",
+      },
+      {
+        question: "What is the price of a garden pipe in Lahore?",
+        answer:
+          "It depends on diameter, material, length and brand. Send the size and length you need on WhatsApp and GardenPlus will reply with today's rates.",
+      },
+      {
+        question: "Garden ke liye kaun sa pipe behtar hai?",
+        answer:
+          "Chhote garden, gamlon aur balcony ke liye 1/2 inch pipe kaafi hai. Lawn ke liye 3/4 inch pipe behtar rehta hai kyun ke paani zyada aata hai. Dhoop mein rehne wale pipe ke liye rubber ya reinforced pipe lein, patla PVC pipe garmi mein jaldi kharab hota hai.",
+      },
+    ],
+  },
+  {
+    slug: "garden-accessories-lahore",
+    title: "Garden Accessories in Lahore: Pots & Tools",
+    h1: "Garden Accessories in Lahore",
+    eyebrow: "Pots, tools and plant care",
+    description:
+      "Garden accessories in Lahore: plant pots and planters, gardening tools, potting mix, compost, fertiliser and plant-care products, with advice from GardenPlus gardeners.",
+    metaDescription:
+      "Garden accessories in Lahore from GardenPlus: fibreglass, cement and ceramic planters, plant pots, gardening tools, potting mix, compost, fertiliser and plant-safe pest control, with expert advice.",
+    primaryKeyword: "garden accessories Lahore",
+    keywords: [
+      "garden accessories Lahore",
+      "planters Lahore",
+      "plant pots in Lahore",
+      "fiber pots Lahore",
+      "gardening tools Lahore",
+      "potting soil Lahore",
+      "compost Lahore",
+      "fertilizer for plants in Pakistan",
+    ],
+    image: photos.pottedPlants,
+    intro: [
+      "Most plant problems in Lahore pots come down to three things: a pot that cooks the roots in summer, a mix that either drains like sand or stays waterlogged, and feeding at the wrong time of year. The accessories matter as much as the plant.",
+      "GardenPlus supplies the pots, planters, tools and growing materials our own gardeners use, and advises on what suits the plant and the spot, whether that is a sunny rooftop, a shaded verandah or an office lobby.",
+      "Ask on WhatsApp for current stock and rates, or add accessories to a planting or maintenance visit.",
+    ],
+    deliverables: [
+      "Fibreglass, cement and ceramic planters and plant pots",
+      "Pots for indoor plants, verandahs, rooftops and entrances",
+      "Gardening tools: secateurs, hedge shears, trowels, rakes and spades",
+      "Potting mix, compost and garden soil",
+      "Organic and balanced fertilisers for lawns, flowers and pot plants",
+      "Plant-safe pest and disease control with advice on use",
+    ],
+    process: [
+      "Tell us the plants, the spot and the look you want",
+      "We suggest pot size, material and growing mix",
+      "Confirm stock and rates on WhatsApp",
+      "Potting and placement by our gardeners if you need it",
+      "Feeding and care advice for the season",
+    ],
+    areas: [
+      "Lahore",
+      "DHA Lahore",
+      "Bahria Town Lahore",
+      "Gulberg",
+      "Model Town",
+      "Johar Town",
+    ],
+    faqs: [
+      {
+        question: "Which pots are best for Lahore's summer heat?",
+        answer:
+          "Thicker, lighter-coloured pots keep roots cooler. Fibreglass and cement planters insulate better than thin dark plastic, which can overheat roots in direct sun. Every pot needs a drainage hole so monsoon rain does not drown the roots.",
+      },
+      {
+        question: "What potting mix should I use for plants in pots?",
+        answer:
+          "A free-draining mix of garden soil, compost and a coarse material such as sand or coco peat suits most outdoor pot plants. Plain garden soil on its own compacts in pots and holds too much water.",
+      },
+      {
+        question: "When should I fertilise garden plants in Lahore?",
+        answer:
+          "Feed in the growing seasons, spring and autumn, and lightly in summer. Avoid feeding plants that are stressed by extreme heat, and water before and after applying granular fertiliser.",
+      },
+      {
+        question: "Do you plant and place the pots as well?",
+        answer:
+          "Yes. GardenPlus gardeners can pot up plants, place planters and set a watering routine during a planting visit or as part of regular mali visits.",
+      },
+    ],
+  },
 ];
 
 /**
@@ -1196,11 +1546,14 @@ const coreServiceSeo: Record<
     primaryKeyword: "hardscaping Lahore",
   },
   "soft-landscaping": {
-    title: "Soft Landscaping & Plant Supply in Lahore",
-    h1: "Soft Landscaping and Plant Supply in Lahore",
+    // SEO 2026-11-30: "plant nursery lahore", "plants delivery lahore" and
+    // "winter flowers pakistan" had no GardenPlus result on page 1 (Lahore,
+    // 30 Nov); "soft landscaping" is trade jargon few people search.
+    title: "Plant Nursery & Plant Delivery in Lahore",
+    h1: "Plant Nursery, Plant Delivery and Soft Landscaping in Lahore",
     metaDescription:
-      "Lawns, trees, shrubs, ground cover and specimen plants supplied and planted in Lahore, with soil conditioning, manuring, transplanting and follow-up care.",
-    primaryKeyword: "soft landscaping Lahore",
+      "Indoor and outdoor plants, winter flowers, palms, trees, shrubs and lawns supplied, delivered and planted in Lahore, with soil preparation, transplanting and follow-up care.",
+    primaryKeyword: "plant nursery Lahore",
   },
   "water-bodies-water-play": {
     title: "Water Features & Fountains in Lahore",
@@ -1292,6 +1645,10 @@ const shortLabels: Record<string, string> = {
   "swimming-pool-landscaping-lahore": "Pool Landscaping",
   "farmhouse-landscaping-lahore": "Farmhouse & Estates",
   "garden-maintenance-contracts-lahore": "Garden Maintenance",
+  "mali-gardener-service-lahore": "Mali & Gardener Service",
+  "tree-plantation-lahore": "Tree Plantation",
+  "garden-hose-pipes-watering-lahore": "Garden Pipes & Watering",
+  "garden-accessories-lahore": "Garden Accessories",
 };
 
 export const seoServicePageLinks = seoServicePages.map((page) => ({

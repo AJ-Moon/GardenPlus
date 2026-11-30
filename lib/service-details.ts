@@ -149,6 +149,11 @@ export const serviceDetails: Record<string, ServiceDetail> = {
         answer:
           "Yes. Paving patterns and material specifications are part of Hard & Semi-Hard Landscaping.",
       },
+      {
+        question: "Do you lay tuff tiles and pavers?",
+        answer:
+          "Yes. Tuff tiles and concrete pavers are laid on a compacted, levelled base with falls for drainage, which is what stops them sinking or rocking after the first monsoon. Natural stone is an option where a softer, cooler finish is wanted.",
+      },
     ],
   },
   "soft-landscaping": {
@@ -179,6 +184,21 @@ export const serviceDetails: Record<string, ServiceDetail> = {
         question: "Is follow-up maintenance available?",
         answer:
           "Yes. Follow-up maintenance is included in the service scope and should be detailed in the project quotation.",
+      },
+      {
+        question: "Do you deliver plants in Lahore?",
+        answer:
+          "Yes. Plant supply and delivery is available on its own, without a full design job, with advice on placement and care. Send your list or the space you want to fill on WhatsApp.",
+      },
+      {
+        question: "Which winter flowers grow well in Lahore?",
+        answer:
+          "Petunia, pansy, calendula, dianthus, alyssum, snapdragon, verbena and stock all do well in Lahore winters. Beds are usually planted from October to November for colour from December to March.",
+      },
+      {
+        question: "Do you supply palms and larger trees?",
+        answer:
+          "Yes. Palms, shade trees, shrubs and hedging plants are sourced in the sizes a project needs, and GardenPlus can plant them with proper pits and a watering plan.",
       },
     ],
   },
@@ -235,6 +255,16 @@ export const serviceDetails: Record<string, ServiceDetail> = {
         question: "Are pumps and controls included?",
         answer:
           "The scope includes pipelines, valves, controls, pumps, motors and electrical accessories.",
+      },
+      {
+        question: "Can you set up automatic watering for a home garden or rooftop?",
+        answer:
+          "Yes. A drip line with a water timer or controller can water pots, beds and rooftop planters automatically, and lawns can run on timed sprinkler zones. It is the usual answer when hand-watering with a hose takes too long or plants dry out while you are away.",
+      },
+      {
+        question: "What does a drip or sprinkler system cost in Pakistan?",
+        answer:
+          "Cost depends on the area, the number of zones, the water source and pressure, and whether a controller is added. GardenPlus quotes after measuring the garden; a small drip kit for pots costs far less than a zoned lawn system.",
       },
     ],
   },

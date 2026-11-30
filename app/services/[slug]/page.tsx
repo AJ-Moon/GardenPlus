@@ -22,6 +22,7 @@ import {
   servicePageJsonLd,
 } from "@/lib/seo-service-pages";
 import { pakistanSeoLocationLinks } from "@/lib/seo-pakistan-locations";
+import { popularServiceLinks } from "@/lib/service-links";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -231,6 +232,28 @@ export default async function SeoServicePage({ params }: Params) {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="bg-background pb-16">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <h2 className="font-serif text-3xl text-foreground">
+            Other GardenPlus services
+          </h2>
+          <ul className="mt-6 flex flex-wrap gap-3">
+            {popularServiceLinks
+              .filter((item) => item.href !== `/services/${page.slug}`)
+              .map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="inline-block rounded-sm border border-border px-4 py-2 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                  >
+                    {item.name}
+                  </Link>
+                </li>
+              ))}
+          </ul>
         </div>
       </section>
 

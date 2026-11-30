@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
 import { siteConfig } from "@/lib/site-content";
 import { landscapeServices } from "@/lib/services";
+import { popularServiceLinks } from "@/lib/service-links";
 import {
   pakistanSeoLocationLinks,
   seoLocationLinks,
@@ -119,8 +120,27 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Crawlable national and Lahore location links. */}
+        {/* SEO 2026-11-30: every service page, linked in searchable words. */}
         <div className="mt-14 border-t border-background/10 pt-8">
+          <h2 className="mb-5 text-sm font-medium uppercase tracking-wider text-background">
+            Popular Services
+          </h2>
+          <ul className="flex flex-wrap gap-x-6 gap-y-3">
+            {popularServiceLinks.map((service) => (
+              <li key={service.href}>
+                <Link
+                  href={service.href}
+                  className="rounded-sm text-sm text-background/70 transition-colors hover:text-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-background"
+                >
+                  {service.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Crawlable national and Lahore location links. */}
+        <div className="mt-10 border-t border-background/10 pt-8">
           <h2 className="mb-5 text-sm font-medium uppercase tracking-wider text-background">
             Service Area
           </h2>

@@ -14,10 +14,20 @@ import {
 } from "@/lib/seo";
 import { siteConfig, fullAddress, fullOfficeAddress } from "@/lib/site-content";
 import { landscapeServices } from "@/lib/services";
-const seoServicePageLinks = landscapeServices.map((service) => ({
-  name: service.title,
-  href: service.href,
-}));
+import { popularServiceLinks } from "@/lib/service-links";
+// SEO 2026-11-30: the 11 core services plus every specialist service page
+// (mali service, lawn grass, irrigation, plants, tree plantation, supplies).
+const seoServicePageLinks = [
+  ...landscapeServices.map((service) => ({
+    name: service.title,
+    href: service.href,
+  })),
+  ...popularServiceLinks.filter(
+    (item) =>
+      item.href !== "/landscaping-lahore" &&
+      !landscapeServices.some((service) => service.href === item.href),
+  ),
+];
 import { lahoreSeoLocations } from "@/lib/seo-locations";
 
 export const metadata: Metadata = createPageMetadata({
