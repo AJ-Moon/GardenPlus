@@ -209,6 +209,205 @@ const articles: Omit<Post, "readTime">[] = [
     ]
   },
   // BRANDBOT:END do-plants-clean-smog-lahore
+  // BRANDBOT:BEGIN landscaping-cost-by-plot-size-marla-kanal
+  {
+    "slug": "landscaping-cost-by-plot-size-marla-kanal",
+    "title": "Landscaping a 5-Marla, 10-Marla or 1-Kanal Home: What Drives the Cost",
+    "excerpt": "No per-marla rates, just straight answers: what drives landscaping cost on 5-marla, 10-marla and 1-kanal homes, and how to compare two quotes fairly.",
+    "category": "Project Planning",
+    "image": "/services/design.jpg",
+    "imageAlt": "Landscaping a 5-Marla, 10-Marla or 1-Kanal Home: What Drives the Cost",
+    "date": "2026-11-28",
+    "keywords": [
+      "landscaping cost 10 marla house",
+      "garden cost 1 kanal house lahore",
+      "landscaping rate per marla",
+      "lawn cost 5 marla house",
+      "garden design 10 marla house"
+    ],
+    "relatedServices": [
+      "irrigation-systems",
+      "landscape-maintenance"
+    ],
+    "sources": [
+      {
+        "title": "GardenPlus: What landscaping costs in Lahore: eight cost drivers, quote checklist and where cheap quotes hide cost (GardenPlus's… (as of 26 Nov 2026)",
+        "url": "https://gardenplus.pk/landscaping-cost-lahore"
+      },
+      {
+        "title": "Zameen.com: Plot size conversions in Pakistan (28 Feb 2020)",
+        "url": "https://www.zameen.com/blog/plot-size-conversions-pakistan.html"
+      },
+      {
+        "title": "Zameen Forum: How much lawn can you leave on 1 kanal plot (forum thread) (17 Apr 2022)",
+        "url": "https://www.zameen.com/forum/t/how-much-lawn-can-you-leave-on-1-kanal-plot/26810/1"
+      }
+    ],
+    "content": [
+      {
+        "type": "quote",
+        "text": "Seedhi baat: garden ka kharcha marla ke hisaab se nahin banta. Ek jaise plot par mitti, pakka kaam aur paani ka intezam kharcha kai guna badal dete hain. Plot size, 3 tasveerein aur paani ka source WhatsApp karein, phir site dekh kar baat hogi."
+      },
+      {
+        "type": "h2",
+        "text": "Why per-marla garden rates mislead"
+      },
+      {
+        "type": "p",
+        "text": "You will find websites quoting a landscaping rate per marla. Treat those numbers carefully. Two plots of exactly the same size, on the same street, can differ several times over in cost, and the plot size explains very little of the difference."
+      },
+      {
+        "type": "p",
+        "text": "Two things decide most of it. The first is site condition: what is under the surface once the builders leave. The second is the ratio of hardscape (paving, steps, planters, seating walls, pergolas) to planting, because hard surfaces are usually several times the cost of the same area planted. After those come irrigation, plant sizes, lawn area and grass type, access, the water source and maintenance. All eight are explained in our guide to what landscaping costs in Lahore."
+      },
+      {
+        "type": "p",
+        "text": "There are no prices here, on purpose. A number we published today would be wrong the moment someone dug a test hole in your front yard."
+      },
+      {
+        "type": "p",
+        "text": "Two warnings about the plot size itself. A marla is not the same everywhere: Zameen's plot size guide notes that the exact dimensions of plots can differ depending on where the plot is located (28 February 2020). And the house's size is not the garden's size. A 1-kanal house doesn't have a kanal available for landscaping once the covered area, parking and existing paving are taken out. So we measure the garden itself, and you should ask anyone quoting you to do the same."
+      },
+      {
+        "type": "h2",
+        "text": "5 marla: small space, high cost per square foot"
+      },
+      {
+        "type": "p",
+        "text": "On a 5-marla house the garden is usually a front strip, a porch, a few planters and pots, and perhaps a small back courtyard. The design is carried by containers and narrow beds, and every element sits close to the eye."
+      },
+      {
+        "type": "p",
+        "text": "That makes the cost per square foot high, for three reasons."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hardscape takes most of the area. Small gardens tend to be mostly paving, raised planters and edging, with a modest amount of soil. Since hard surfaces cost far more per square foot than planting, a small front yard can cost more per square foot than a large lawn.",
+          "The finish is seen up close. Paving joints, planter edges and plant quality are all inspected from two feet away every day, so cheap finishes show.",
+          "Access often runs through the house. When there is no side passage, soil, plants and materials are carried through the house, and the floors and walls have to be protected on the way. That's extra labour a bigger plot with a gate to the back doesn't have."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Where you can save: plant size. Small stock establishes well and costs far less than large specimens. On a 5-marla frontage, a short plant list repeated along the bed usually looks better than one of everything. Ask for the expected mature size of every shrub, so the bed doesn't turn into a pruning job within two years. Our guide to small garden design for Lahore homes covers layout, seating and plant spacing in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "10 marla: the balanced plot"
+      },
+      {
+        "type": "p",
+        "text": "A 10-marla house usually has a front lawn plus a side or back strip, and this is where the budget decisions become real trade-offs."
+      },
+      {
+        "type": "p",
+        "text": "Soil preparation under the lawn is the line not to cut. A plot handed over after construction usually has brick, mortar and compacted sand where topsoil should be. Turf laid on that looks fine on handover day and thins out within a year or two, and no amount of fertiliser fixes it. Stripping out the rubble and rebuilding the soil can cost more than the grass on top, which is exactly why a cheap quote is tempted to skip it. Our guide to soil preparation for a new garden explains what the work involves, and lawn grass installation covers how we lay turf once the ground is ready."
+      },
+      {
+        "type": "p",
+        "text": "Irrigation is the next decision. The options range from a hose point and hand watering, which costs nothing up front and often costs you the garden in June, to a semi-automatic setup, to a zoned drip and sprinkler system on a timer. A zoned system is priced on the number of zones, the pump or pressure situation and how much trenching is needed. Which one makes sense depends mostly on how much lawn you have and who will be watering it. Our irrigation systems page explains the options."
+      },
+      {
+        "type": "p",
+        "text": "Plant sizes are where the budget flexes. Most sensible 10-marla designs put one larger feature tree or specimen where the eye lands, usually in view of the gate or the main window, and use smaller stock everywhere else."
+      },
+      {
+        "type": "h2",
+        "text": "1 kanal and above: lawn, water and upkeep decide the budget"
+      },
+      {
+        "type": "p",
+        "text": "On a kanal plot the lawn is usually the biggest single area, so the lawn decisions carry the most money."
+      },
+      {
+        "type": "p",
+        "text": "Lawn area and grass type come first. Lawn is priced by prepared area, and the preparation is most of the cost. The grass type matters twice: once for the supply price and again for running costs, since some varieties need noticeably more water and mowing than others. Our comparison of which grass is best for a Lahore lawn sets out what each variety asks of you."
+      },
+      {
+        "type": "p",
+        "text": "How much lawn a kanal allows is a common question. On Zameen's forum in April 2022, an owner asked whether he could keep a 15 by 90 foot lawn strip on a 1-kanal plot in Phase 8 (thread, 17 April 2022). The answer depends on your scheme's building rules for covered area and open space, which differ between schemes and which we won't guess at. Check with your society or development authority, then measure what's left after the drive, parking and paths."
+      },
+      {
+        "type": "p",
+        "text": "The water source sets the irrigation design. A mains-fed city plot is straightforward. A borewell site needs pump capacity, mainline sizing and zones designed around the flow actually available. That is engineering work before it is gardening work, and it puts a ceiling on how much irrigated landscape the site can carry."
+      },
+      {
+        "type": "p",
+        "text": "Decide the maintenance cycle at design stage. The build is a one-off cost; maintenance is the number that recurs. A weekly visit costs more than a monthly one, and a formal garden with clipped hedges and rotating seasonal colour needs more visits than a hardy, low-input design. It's cheaper to design for the maintenance budget you have than to discover it after handover. Our lawn maintenance service covers what regular care includes."
+      },
+      {
+        "type": "p",
+        "text": "On larger plots, phasing is also an option. Services, levels, irrigation infrastructure and trees go in first, because they are disruptive to add later and trees take longest to mature. Lawns, beds and detail areas can follow as budget allows."
+      },
+      {
+        "type": "h2",
+        "text": "How to compare two quotes for the same plot"
+      },
+      {
+        "type": "p",
+        "text": "If two quotes are far apart, check whether both include these eight things. If one is missing several, it's an estimate rather than a quote."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A measured site plan, not a guess from photographs.",
+          "Soil and drainage findings, and what needs correcting before planting.",
+          "A plant schedule with species, sizes and quantities.",
+          "Irrigation scope: number of zones, the controller, and what gets trenched.",
+          "Hardscape areas, materials and finishes, with the areas stated.",
+          "Who removes debris and construction waste, and whether that's included.",
+          "The establishment period: watering, feeding and replacing plants that fail.",
+          "Whether ongoing maintenance is included, and on what visit cycle."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The gaps in a cheap quote are usually in the same places. There's no soil preparation line, so the planting goes straight into builder's fill. Plant sizes are left out, so \"50 shrubs\" could mean five very different prices. Irrigation is a lump sum with no zone count, which makes it easy to quietly reduce. Nothing is said about who replaces plants that die in the first season. Maintenance is \"included\" with no visit frequency written down. Our landscape BOQ and quotation checklist goes through each line in more depth."
+      },
+      {
+        "type": "h2",
+        "text": "What to send for a useful first conversation"
+      },
+      {
+        "type": "p",
+        "text": "Nobody can honestly price a garden over the phone, but the right details make the first conversation useful and the site visit faster:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Your plot size in marla or kanal, and your society or area.",
+          "Three photos of the garden space and a short walk-around video.",
+          "Your water source: mains, tank, borewell, or a mix.",
+          "The maintenance you can realistically afford: who will look after the garden, and how often.",
+          "If water collects anywhere after rain, a photo of that too."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "GardenPlus quotes after a site visit, with a measured plan and an itemised schedule. Our checklist on what to expect at a site visit explains how to prepare. We're based in Lahore and consider suitable projects in other cities."
+      },
+      {
+        "type": "p",
+        "text": "WhatsApp your plot size (marla or kanal), city and 3 photos to +92 300 8450025 to set up a site visit."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Is landscaping priced per marla in Pakistan? Some sites advertise per-marla rates, but two plots of the same size can differ several times over in cost depending on soil condition and how much hard construction the design includes. That's why GardenPlus quotes after a site visit, with a measured plan and an itemised schedule.",
+          "Why are two quotes for the same plot so different? Usually because one leaves out soil preparation, plant sizes, irrigation detail, a replacement period or a clear maintenance cycle. Compare those lines, not the totals.",
+          "What should a landscaping quote include? A measured site plan, soil and drainage findings, a plant schedule with sizes and quantities, irrigation scope, hardscape areas and finishes, debris removal, the establishment period and any maintenance terms.",
+          "How much lawn can you have on a 1 kanal plot? There's no standard figure. It depends on the covered area and open space your scheme's building rules allow, and on how much room the drive, parking and paths take. Measure what's left after those and check your society's or development authority's regulations.",
+          "Do you work outside Lahore? GardenPlus is based in Lahore and considers suitable projects in other cities. Send your city and plot size on WhatsApp and we'll tell you honestly."
+        ]
+      }
+    ]
+  },
+  // BRANDBOT:END landscaping-cost-by-plot-size-marla-kanal
   // BRANDBOT:NEXT (new articles are added above this line)
 ];
 
