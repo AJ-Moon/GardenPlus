@@ -163,6 +163,11 @@ const faqs = [
     answer:
       "Yes, and on larger sites it is usually the sensible route. Services, levels, irrigation infrastructure and tree planting go in first because they are disruptive to retrofit and trees need the longest to mature. Lawns, beds and detail areas follow as budget allows.",
   },
+  {
+    question: "How do I get affordable landscaping services for a backyard?",
+    answer:
+      "Affordable landscaping comes from planning, not from cutting corners. For a backyard, keep hard surfaces to the areas you will really use, choose small planting stock and hardy local plants, and phase the work so the essentials go in first. GardenPlus offers complete garden solutions, from design and planting to irrigation, lighting and maintenance, and can scope a smaller first phase to fit your budget after a site visit.",
+  },
 ];
 
 const jsonLd = {
