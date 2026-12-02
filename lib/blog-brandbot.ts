@@ -408,6 +408,189 @@ const articles: Omit<Post, "readTime">[] = [
     ]
   },
   // BRANDBOT:END landscaping-cost-by-plot-size-marla-kanal
+  // BRANDBOT:BEGIN lawn-ready-for-wedding-at-home-lahore
+  {
+    "slug": "lawn-ready-for-wedding-at-home-lahore",
+    "title": "Getting Your Lawn Ready for a Wedding at Home: A Lahore Winter Checklist",
+    "excerpt": "Function at home this wedding season? What a Lahore lawn can honestly do in December: leaves, edges, winter flowers and lighting, without re-turfing.",
+    "category": "Lawn Care",
+    "image": "/services/design.jpg",
+    "imageAlt": "Getting Your Lawn Ready for a Wedding at Home: A Lahore Winter Checklist",
+    "date": "2026-12-02",
+    "keywords": [
+      "prepare lawn for wedding at home",
+      "lawn care before wedding function",
+      "garden lighting for wedding at home",
+      "winter lawn care lahore",
+      "home mehndi lawn setup lahore"
+    ],
+    "relatedServices": [
+      "landscape-lighting"
+    ],
+    "sources": [
+      {
+        "title": "The Express Tribune: October is the new December (23 Nov 2025)",
+        "url": "https://tribune.com.pk/story/2578666/october-is-the-new-december"
+      },
+      {
+        "title": "GardenPlus: A month-by-month gardening calendar for Lahore (GardenPlus's own guide) (19 Aug 2026)",
+        "url": "https://gardenplus.pk/blog/lahore-gardening-calendar-month-by-month"
+      },
+      {
+        "title": "GardenPlus: Choosing seasonal flowers for year-round colour (GardenPlus's own guide) (9 Apr 2026)",
+        "url": "https://gardenplus.pk/blog/seasonal-flowers-for-year-round-colour"
+      },
+      {
+        "title": "GardenPlus: Landscape lighting in Lahore: plan the light before the fixtures (GardenPlus's own guide) (9 Sep 2026)",
+        "url": "https://gardenplus.pk/blog/landscape-lighting-lahore-planning-guide"
+      },
+      {
+        "title": "GardenPlus: Soil preparation before planting a new garden in Pakistan (GardenPlus's own guide) (9 Sep 2026)",
+        "url": "https://gardenplus.pk/blog/soil-preparation-new-garden-pakistan"
+      },
+      {
+        "title": "GardenPlus: Which grass is best for a lawn in Lahore? (GardenPlus's own guide) (26 Aug 2026)",
+        "url": "https://gardenplus.pk/blog/best-grass-for-lawns-in-lahore"
+      },
+      {
+        "title": "GardenPlus: How to design a lawn that stays green all year in Lahore (GardenPlus's own guide) (22 Jul 2026)",
+        "url": "https://gardenplus.pk/blog/designing-a-lawn-that-stays-green-all-year"
+      }
+    ],
+    "content": [
+      {
+        "type": "quote",
+        "text": "Seedhi baat: December mein nayi ghaas lagane ka waqt nahin. Jo lawn hai usay saaf karein, kyaariyan sanwaarein aur raaste roshan karein. Function ke baad jo kharab ho, uski marammat March mein karein."
+      },
+      {
+        "type": "h2",
+        "text": "Seedhi baat: what a lawn can and can't do in December"
+      },
+      {
+        "type": "p",
+        "text": "If you're hosting a function at home this December, work with the lawn you already have. Clear it, edge it, keep the winter flowers going and light the routes guests will walk. Don't re-turf. Our month-by-month Lahore gardening calendar names March as the best month to lay turf, with October and November as the second-best window. December is when growth slows, so new turf has the least chance to root before your guests walk across it."
+      },
+      {
+        "type": "p",
+        "text": "The timing question comes up more often now because the season has stretched. The Express Tribune reported on 23 November 2025 that Pakistan's wedding calendar now runs from October to March. If a mehndi or dholki is planned in your garden, the checklist below works back from the date in three stages."
+      },
+      {
+        "type": "h2",
+        "text": "Three weeks out: leaves, edges and winter flowers"
+      },
+      {
+        "type": "p",
+        "text": "This is the stage that makes the most visible difference, and none of it needs a contractor."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Clear fallen leaves off the lawn every few days. Leaves left lying on winter grass turn it yellow underneath.",
+          "Keep the mower blade sharp if the grass needs a cut. A dull blade tears the leaf instead of cutting it, and the torn tips brown off within a day, which makes a healthy lawn look dull and yellowish in photos. Never take off more than a third of the leaf height in one cut.",
+          "Edge the beds. A clean line between lawn and bed makes the whole garden look cared for, and it shows guests where the walkable lawn ends.",
+          "Deadhead the winter annuals. Pansies, petunias and calendula are at their peak in winter, but most annuals stop flowering once they set seed, so pinch off spent flowers every few days. Our guide to seasonal flowers for year-round colour explains the rotation.",
+          "Fill gaps with pots rather than new beds. If a bed is thin, a few pots of petunias or pansies grouped in one colour near the entrance will do more than scattered replanting. Single-colour blocks read better from a distance than mixed punnets.",
+          "Mulch tender plants, as the calendar suggests for December, so a cold night before the function doesn't set them back."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Know what your grass does in winter, too. As our guide to the best grass for a Lahore lawn explains, Bermuda types go semi-dormant and turn straw-coloured through the cold months, then green up again in spring. If that's your lawn, extra water and fertiliser won't bring the colour back for a December date, and heavy watering only softens the ground before the function. Plan around it instead: put the seating and the stage where the lawn is weakest, and let the flower beds and the lighting carry the look."
+      },
+      {
+        "type": "p",
+        "text": "Shade matters in the same way. Most grass sold in Pakistan wants six or more hours of direct sun, and in December the sun is low, so the strip in the shadow of the southern boundary wall, or under a big tree, may be thin. A rug, a seating area or a line of potted plants over that strip looks better than a patch of bare soil under the lights."
+      },
+      {
+        "type": "p",
+        "text": "We can't promise any plant will be in full flower on a set date, and nobody honest can. Checking the beds three weeks out gives you time to fill gaps with plants that are already flowering."
+      },
+      {
+        "type": "h2",
+        "text": "Two weeks out: plan the light before the fittings"
+      },
+      {
+        "type": "p",
+        "text": "Lighting is easy to overdo, and the fittings are the last thing to choose. The principles from our landscape lighting guide apply to a one-night setup as much as a permanent one."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Walk the garden after dark first. Note where guests will walk from the gate and where they'll sit. The first priorities are the gate, any steps and every turn or level change in the path, because that's where people trip.",
+          "Pick one or two features to light, not every tree. Lighting everything equally makes the garden busy while the route to the door stays poorly defined. A single lit tree or the porch is usually enough.",
+          "Check glare from a seated position. A lamp hidden from standing height can still shine straight into the eyes of someone sitting down. Check towards neighbours too: a beam crossing a neighbour's window on a three-night function is a quick way to lose goodwill.",
+          "Try one fitting before repeating it. Put a sample in place and look at it from the gate and from the seating area before ordering or hiring the full set.",
+          "Leave the wiring to a qualified electrician, whether the lights are temporary or permanent. Outdoor electrical work, and anything near a fountain or water feature, needs suitable equipment and protection. Agree with the electrician and the decorator where the cables will run so they don't cross the main walkways."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you'd like some of that lighting to stay after the wedding, our landscape lighting services cover permanent path and feature lighting, planned so cables go in before any paving is finished."
+      },
+      {
+        "type": "h2",
+        "text": "Setup week: keep the lawn usable"
+      },
+      {
+        "type": "p",
+        "text": "Setup and teardown bring the heaviest traffic your lawn will see all winter: trucks, stacked chairs, a stage and a generator."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Agree the layout with the decorator before anything arrives: where the stage goes, where catering sets up, where the generator stands and where the walkways run. Put the heaviest items on paving or the hardest ground, not the middle of the lawn.",
+          "Keep vehicles and stored materials off the lawn and the planting beds. Our soil preparation guide makes the same point for building sites: repeated traffic and stacked materials compact the ground, and compacted ground is slow to recover.",
+          "Cut back watering in the days before. Our calendar notes that most Lahore gardens are over-watered once evaporation drops in the cool months, and our guide to a lawn that stays green all year puts winter watering at about once a fortnight. A lawn that isn't freshly soaked stays firmer under chairs and heels.",
+          "Keep early-morning setup off frosted grass. The same lawn guide advises against heavy traffic on frosted grass, so start dragging equipment once the frost has lifted.",
+          "Keep chairs and tables back from the bed edges you've just trimmed."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "After the function"
+      },
+      {
+        "type": "p",
+        "text": "Give the garden a day, then walk it in daylight."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Rake up debris, petals and leaves, and pick out anything pushed into the grass.",
+          "Look for compacted or flattened areas, usually where the stage, catering or walkways stood. Note them on a simple sketch.",
+          "Leave the repairs for March. That's when the calendar recommends aerating compacted ground, feeding the lawn and laying turf. Re-turfing in January means paying for grass that roots slowly in the cold.",
+          "Write down what worked: which lights you'd keep, where the cables ran, where water collected. It makes the next function easier."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Functions at a farmhouse have the same logic on a bigger scale, plus longer cable runs and vehicle access to manage. Our farmhouse landscaping page covers that work, and you can see the full range of our landscaping services in Lahore."
+      },
+      {
+        "type": "h2",
+        "text": "Hosting at home?"
+      },
+      {
+        "type": "p",
+        "text": "Hosting at home and want the garden checked first? WhatsApp your plot size and 3 photos to +92 300 8450025."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Can I lay new turf two weeks before a December wedding? We don't recommend it. GardenPlus's Lahore calendar names March as the best month to lay turf and October–November as the second-best window. In December, tidy and light the lawn you have, and leave re-turfing for March.",
+          "How do I keep winter flowers blooming for a function? Deadhead regularly: most annual flowers stop flowering once they set seed. Pansies, petunias and calendula are at their peak in winter, so a bed planted in autumn should be in flower. We can't promise colour on a set date, so check the beds three weeks out and fill gaps with potted winter annuals if needed.",
+          "What lights does a garden need for a home function? Start with the routes: the gate, steps and any turn in the path. Then add one or two feature lights, and check none shine into seated guests' eyes or a neighbour's window. Wiring, temporary or permanent, should be done by a qualified electrician.",
+          "How do I protect the lawn during setup? Agree with the decorator where the stage, heavy items and walkways go, keep vehicles and stored materials off the lawn and beds, and cut back watering in the days before so the ground isn't soft.",
+          "Do you prepare gardens for events outside Lahore? GardenPlus is based in Lahore and considers suitable projects in other cities. Send your city, plot size and photos on WhatsApp and we'll answer honestly."
+        ]
+      }
+    ]
+  },
+  // BRANDBOT:END lawn-ready-for-wedding-at-home-lahore
   // BRANDBOT:NEXT (new articles are added above this line)
 ];
 
