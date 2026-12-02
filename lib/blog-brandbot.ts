@@ -414,8 +414,8 @@ const articles: Omit<Post, "readTime">[] = [
     "title": "Getting Your Lawn Ready for a Wedding at Home: A Lahore Winter Checklist",
     "excerpt": "Function at home this wedding season? What a Lahore lawn can honestly do in December: leaves, edges, winter flowers and lighting, without re-turfing.",
     "category": "Lawn Care",
-    "image": "/services/design.jpg",
-    "imageAlt": "Getting Your Lawn Ready for a Wedding at Home: A Lahore Winter Checklist",
+    "image": "/blog/lawn-ready-for-wedding-at-home-lahore.jpg",
+    "imageAlt": "Lahore family garden at dusk readied for a home function (AI illustration)",
     "date": "2026-12-02",
     "keywords": [
       "prepare lawn for wedding at home",
