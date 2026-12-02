@@ -215,8 +215,8 @@ const articles: Omit<Post, "readTime">[] = [
     "title": "Landscaping a 5-Marla, 10-Marla or 1-Kanal Home: What Drives the Cost",
     "excerpt": "No per-marla rates, just straight answers: what drives landscaping cost on 5-marla, 10-marla and 1-kanal homes, and how to compare two quotes fairly.",
     "category": "Project Planning",
-    "image": "/services/design.jpg",
-    "imageAlt": "Landscaping a 5-Marla, 10-Marla or 1-Kanal Home: What Drives the Cost",
+    "image": "/blog/landscaping-cost-by-plot-size-marla-kanal.jpg",
+    "imageAlt": "Three Lahore homes with front yards at different stages (AI illustration)",
     "date": "2026-11-28",
     "keywords": [
       "landscaping cost 10 marla house",
