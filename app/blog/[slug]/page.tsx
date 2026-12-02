@@ -82,7 +82,7 @@ export default async function BlogPostPage({ params }: Params) {
   ]);
 
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <Navigation />
 
       <script

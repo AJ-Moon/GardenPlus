@@ -36,24 +36,26 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function HomePage() {
   return (
-    <main>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageJsonLd) }}
-      />
+    <>
       <Navigation />
-      <HeroSection />
-      <AboutPreview />
-      <ClientsSection />
-      <ServicesOverview />
-      <HomeSeoSection />
-      <RecentProjects />
-      <StatsSection />
-      {/* Hidden until videos are added in lib/site-content.ts */}
-      <VideoShowcase />
-      <TestimonialsSection />
-      <CTASection />
+      <main id="main" tabIndex={-1}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageJsonLd) }}
+        />
+        <HeroSection />
+        <AboutPreview />
+        <ClientsSection />
+        <ServicesOverview />
+        <HomeSeoSection />
+        <RecentProjects />
+        <StatsSection />
+        {/* Hidden until videos are added in lib/site-content.ts */}
+        <VideoShowcase />
+        <TestimonialsSection />
+        <CTASection />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }

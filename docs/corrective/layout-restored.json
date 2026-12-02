@@ -1,0 +1,20 @@
+{
+  "desktop": {
+    "homepageHeight": 7720,
+    "currentRegionalHeight": 833,
+    "options": {
+      "a": 808,
+      "b": 687,
+      "c": 799
+    }
+  },
+  "mobile": {
+    "homepageHeight": 13218,
+    "currentRegionalHeight": 1970,
+    "options": {
+      "a": 1508,
+      "b": 1319,
+      "c": 1585
+    }
+  }
+}

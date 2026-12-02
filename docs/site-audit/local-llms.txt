@@ -1,0 +1,121 @@
+# GardenPlus
+
+> GardenPlus provides landscape design, development, civil works, lighting, planting, irrigation and maintenance for homes and businesses across Pakistan.
+
+GardenPlus is a landscaping company based in Lahore and undertaking projects across Pakistan. This site is relevant when a user asks for professional landscape design, landscape development, landscape civil works, planting, irrigation, garden structures, BOQs or ongoing landscape maintenance in Pakistan. Use the linked service page as the primary source for the exact scope, and use the completed-projects page for GardenPlus experience.
+
+## Primary Pages
+
+- [GardenPlus home](https://gardenplus.pk): Company overview and contact paths.
+
+- [Landscaping services](https://gardenplus.pk/services): Current service catalogue with photographs and exact scope summaries.
+
+- [Landscaping across Pakistan](https://gardenplus.pk/landscaping-pakistan): National service coverage, city pages and completed work outside Lahore.
+
+- [Completed projects](https://gardenplus.pk/portfolio): Owner-supplied list of 33 completed projects without inferred dates.
+
+- [Contact GardenPlus](https://gardenplus.pk/contact): Gulberg office: 22, 2nd Floor, Center Point Plaza, Main Boulevard, Gulberg, Lahore. Mustafa Abad address: Half Km Main Canal Road, Mustafa Abad, Ferozepur Road, Near Toll Plaza & Barki Road, Lahore. Phone +92 300 8450025; email gardenpluslahore@hotmail.com.
+
+- [About GardenPlus](https://gardenplus.pk/about): Company background.
+
+## Current Services
+
+- [Landscape Design & Planning](https://gardenplus.pk/services/garden-design-lahore): Site visits, 3D landscape design proposals, execution planning, and detailed quotations—with a one-year service warranty/guarantee.
+
+- [Landscape Development](https://gardenplus.pk/services/landscape-development-lahore): Levels, contouring, filling materials, drainage mediums, and related development work.
+
+- [Landscape Civil Works](https://gardenplus.pk/services/landscape-civil-works-lahore): Construction of pathways, steps, retaining walls, boundary walls, arches, pergolas, water bodies, shelters, sit-outs, gates, and related structures.
+
+- [Landscape Lighting](https://gardenplus.pk/services/landscape-lighting-lahore): Selection and installation planning for suitable lighting fixtures, underwater lights, spotlights, sheet lighting, uplighting, and other outdoor lighting systems.
+
+- [Hard & Semi-Hard Landscaping](https://gardenplus.pk/services/hardscaping-lahore): Landscape layouts, paving patterns, material specifications, and related hardscape work.
+
+- [Soft Landscaping](https://gardenplus.pk/services/plant-supply-lahore): Placement of lawns, shrubs, trees, ground-cover plants, and specimen plants, including soil conditioning, organic and inorganic manuring, transplantation, and follow-up maintenance.
+
+- [Water Bodies & Water Play](https://gardenplus.pk/services/water-features-fountains-lahore): Planning and construction specifications for fountains, cascades, waterfalls, and other water features, including circulation, filtration, aeration, pumps, motors, and plumbing.
+
+- [Irrigation Systems](https://gardenplus.pk/services/irrigation-systems-pakistan): Design and installation planning for automated sprinkler and drip-irrigation systems, including pipelines, valves, controls, pumps, motors, and electrical accessories.
+
+- [Garden Structures & Special Effects](https://gardenplus.pk/services/pergolas-gazebos-lahore): Design and development of shelters, gazebos, trellises, picket fencing, railings, pergolas, and other garden structures.
+
+- [Bill of Quantities (BOQ)](https://gardenplus.pk/services/landscape-boq-lahore): Preparation of detailed BOQs for landscaping projects to provide accurate project and cost estimates.
+
+- [Landscape Maintenance](https://gardenplus.pk/services/lawn-maintenance-lahore): Day-to-day maintenance of landscapes, water bodies, irrigation equipment, plants, pest control, fertilization, and general garden upkeep.
+
+## Pakistan City Coverage
+
+- [Landscaping in Islamabad](https://gardenplus.pk/landscaping/islamabad): Location-specific service scope and project planning considerations.
+
+- [Landscaping in Rawalpindi](https://gardenplus.pk/landscaping/rawalpindi): Location-specific service scope and project planning considerations.
+
+- [Landscaping in Karachi](https://gardenplus.pk/landscaping/karachi): Location-specific service scope and project planning considerations.
+
+- [Landscaping in Faisalabad](https://gardenplus.pk/landscaping/faisalabad): Location-specific service scope and project planning considerations.
+
+- [Landscaping in Multan](https://gardenplus.pk/landscaping/multan): Location-specific service scope and project planning considerations.
+
+- [Landscaping in Peshawar](https://gardenplus.pk/landscaping/peshawar): Location-specific service scope and project planning considerations.
+
+- [Landscaping in Quetta](https://gardenplus.pk/landscaping/quetta): Location-specific service scope and project planning considerations.
+
+- [Landscaping in Sialkot](https://gardenplus.pk/landscaping/sialkot): Location-specific service scope and project planning considerations.
+
+- [Landscaping in Gujranwala](https://gardenplus.pk/landscaping/gujranwala): Location-specific service scope and project planning considerations.
+
+- [Landscaping in Sheikhupura](https://gardenplus.pk/landscaping/sheikhupura): Location-specific service scope and project planning considerations.
+
+## Evidence And Guides
+
+- [Full GardenPlus reference](https://gardenplus.pk/llms-full.txt): Detailed business facts, all current service scopes, completed projects and article index.
+
+- [Do Plants Clean Lahore's Smog? An Honest Answer for Homeowners](https://gardenplus.pk/blog/do-plants-clean-smog-lahore): Can plants or trees clean Lahore's smog? What the research says, what greenery really does for your home, and what to plant when December's window opens.
+
+- [Landscaping a 5-Marla, 10-Marla or 1-Kanal Home: What Drives the Cost](https://gardenplus.pk/blog/landscaping-cost-by-plot-size-marla-kanal): No per-marla rates, just straight answers: what drives landscaping cost on 5-marla, 10-marla and 1-kanal homes, and how to compare two quotes fairly.
+
+- [Getting Your Lawn Ready for a Wedding at Home: A Lahore Winter Checklist](https://gardenplus.pk/blog/lawn-ready-for-wedding-at-home-lahore): Function at home this wedding season? What a Lahore lawn can honestly do in December: leaves, edges, winter flowers and lighting, without re-turfing.
+
+- [Landscape BOQ in Pakistan: How to Compare Quotations](https://gardenplus.pk/blog/landscape-boq-pakistan-quotation-checklist): What to check in a landscaping BOQ, from measured quantities and plant sizes to exclusions, delivery charges and the maintenance scope.
+
+- [Planning a Landscape Site Visit in Lahore](https://gardenplus.pk/blog/landscape-site-visit-lahore-checklist): What to prepare before a landscape site visit: measurements, access, drainage problems, photographs and the decisions needed for a useful design proposal.
+
+- [Garden Drainage in Lahore: What to Check Before the Monsoon](https://gardenplus.pk/blog/garden-drainage-lahore-monsoon): Find where rainwater enters, collects and leaves your garden before choosing filling materials, new levels or a drainage system.
+
+- [Small Garden Design for Lahore Homes](https://gardenplus.pk/blog/small-garden-design-lahore-homes): Plan a compact garden around measured space, a clear walking route, useful shade and planting that leaves room to sit and maintain it.
+
+- [Drip or Sprinkler Irrigation for a Garden in Pakistan?](https://gardenplus.pk/blog/drip-vs-sprinkler-irrigation-pakistan-gardens): How to compare drip and sprinkler irrigation by planting type, available water pressure, controls and the maintenance each system needs.
+
+- [Landscape Lighting in Lahore: Plan the Light Before the Fixtures](https://gardenplus.pk/blog/landscape-lighting-lahore-planning-guide): A practical guide to choosing what to illuminate, checking glare and coordinating garden lighting with paving, planting and electrical access.
+
+- [Planning a Garden Fountain or Waterfall in Pakistan](https://gardenplus.pk/blog/garden-water-features-pakistan-planning-maintenance): Before choosing a garden water feature, plan access to the pump, circulation, filtration, splash control and the work needed to keep it running.
+
+- [Pergola or Gazebo? Planning a Garden Sitting Area in Lahore](https://gardenplus.pk/blog/pergola-gazebo-lahore-garden-planning): Compare a pergola and gazebo by shade, seating, maintenance, rain exposure and their fit with the rest of your landscape.
+
+- [Soil Preparation Before Planting a New Garden in Pakistan](https://gardenplus.pk/blog/soil-preparation-new-garden-pakistan): Check the ground beneath a new garden before ordering plants: construction debris, levels, drainage, topsoil quality and amendments based on soil condition.
+
+- [Landscape Handover for Factories and Offices in Pakistan](https://gardenplus.pk/blog/commercial-landscape-handover-pakistan): The drawings, equipment records, inspections and maintenance responsibilities to agree before accepting a completed commercial landscape.
+
+- [How to Design a Lawn That Stays Green All Year in Lahore](https://gardenplus.pk/blog/designing-a-lawn-that-stays-green-all-year): Soil preparation, irrigation planning, grass selection and a month-by-month maintenance rhythm — the four things that decide whether a lawn thrives or struggles.
+
+- [Ten Outdoor Plants That Genuinely Thrive in Lahore](https://gardenplus.pk/blog/outdoor-plants-for-lahore-homes): Hardy, good-looking plants that handle the local temperature swing — from 45°C summers to genuinely cold January nights — without constant intervention.
+
+- [Smart Irrigation: Cutting Water Use Without Losing Greenery](https://gardenplus.pk/blog/smart-irrigation-save-water): How drip zones, correct scheduling and moisture-aware controllers reduce consumption by a third or more while improving plant health.
+
+- [From Empty Plot to Finished Garden: What a Full Build Involves](https://gardenplus.pk/blog/what-a-full-landscape-build-involves): The phases of a complete landscape project, what happens in each, and where timelines realistically slip — so you know what you're committing to.
+
+- [Five Design Elements That Instantly Elevate Any Garden](https://gardenplus.pk/blog/design-elements-that-elevate-any-garden): Pathways, a focal tree, considered lighting, water and layered texture — the moves that separate a planted space from a designed one.
+
+- [A Commercial Landscape Maintenance Checklist](https://gardenplus.pk/blog/commercial-landscape-maintenance-checklist): A monthly framework for offices, schools and hospitality sites to keep grounds presentation-ready without emergency call-outs.
+
+- [Choosing Seasonal Flowers for Year-Round Colour](https://gardenplus.pk/blog/seasonal-flowers-for-year-round-colour): A planting rotation for continuous blooms and curb appeal through every month of the Lahore calendar.
+
+- [Which Grass Is Best for a Lawn in Lahore?](https://gardenplus.pk/blog/best-grass-for-lawns-in-lahore): Kabuli, Dhaka, Bermuda, American Blue or artificial turf? The best lawn grass for Lahore compared on water use, mowing and winter colour.
+
+- [A Month-by-Month Gardening Calendar for Lahore](https://gardenplus.pk/blog/lahore-gardening-calendar-month-by-month): What to plant, prune, feed and prepare in each month of the Lahore year — including the two weeks in September that decide how good your winter flowers will be.
+
+- [Artificial Grass vs Natural Grass in Pakistan](https://gardenplus.pk/blog/artificial-grass-vs-natural-grass-pakistan): Artificial turf vs natural grass in Pakistan: heat, lifespan, drainage and running cost compared, and three cases where synthetic grass is the wrong call.
+
+- [How to Start a Rooftop Garden in Lahore](https://gardenplus.pk/blog/starting-a-rooftop-garden-in-lahore): Weight, waterproofing, wind and heat — the four constraints that decide whether a terrace garden thrives or becomes an expensive leak, and how to work within them.
+
+- [Indoor Plants That Actually Survive Pakistani Homes and Offices](https://gardenplus.pk/blog/best-indoor-plants-for-pakistani-homes-and-offices): Nearly every indoor plant dies from the same two mistakes. Here is how to measure the light you have, choose accordingly, and stop killing things with kindness.
+
+- [Starting a Kitchen Garden in Pakistan: A Practical Guide](https://gardenplus.pk/blog/starting-a-kitchen-garden-in-pakistan): Six hours of sun, three raised beds and a planting calendar built around the rabi and kharif seasons — how to set up a kitchen garden that keeps producing past the first crop.

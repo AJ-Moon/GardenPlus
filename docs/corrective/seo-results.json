@@ -1,0 +1,14 @@
+{
+  "production_and_local_sitemap_urls": 83,
+  "matched_metadata_hreflang_canonicals_heading_sequences_and_json_ld": 83,
+  "matching_sitemap_entries_and_image_urls": true,
+  "matched_robots": true,
+  "internal_page_link_target_pairs": 4853,
+  "missing_original_internal_targets": 0,
+  "broken_internal_targets": 0,
+  "missing_original_rendered_image_sources": 0,
+  "legacy_redirects_unchanged": 4,
+  "homepage_original_links": 57,
+  "homepage_local_links": 57,
+  "standalone_option_links_each": 31
+}

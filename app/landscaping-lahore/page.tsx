@@ -51,7 +51,7 @@ const faqs = lahoreFaqs;
 
 export default function LandscapingLahorePage() {
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(lahorePageJsonLd) }}

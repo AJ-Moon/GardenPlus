@@ -15,20 +15,25 @@ const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 export function LeadTracking() {
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
-      const link = (e.target as Element | null)?.closest?.("a[href]");
+      if (e.defaultPrevented) return;
+      const link = (e.target as Element | null)?.closest?.<HTMLAnchorElement>("a[href]");
       if (!link) return;
       const href = link.getAttribute("href") ?? "";
-      if (href.includes("wa.me/") || href.includes("api.whatsapp.com")) {
-        trackLead("click_whatsapp");
+      if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href)) {
+        const { inquiryCategory, inquiryEntry } = link.dataset;
+        trackLead("click_whatsapp", {
+          ...(inquiryCategory ? { category: inquiryCategory } : {}),
+          ...(inquiryEntry ? { entry_point: inquiryEntry } : {}),
+        });
       } else if (href.startsWith("tel:")) {
         trackLead("click_call");
       } else if (href.startsWith("mailto:")) {
         trackLead("click_email");
       }
     };
-    document.addEventListener("click", onClick, { capture: true });
+    document.addEventListener("click", onClick);
     return () =>
-      document.removeEventListener("click", onClick, { capture: true });
+      document.removeEventListener("click", onClick);
   }, []);
 
   if (!GA_ID) return null;

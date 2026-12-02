@@ -11,13 +11,7 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
   const [displayValue, setDisplayValue] = useState(value);
 
   useEffect(() => {
-    if (!isInView) return;
-
-    // Respect reduced-motion preferences — show the final number immediately.
-    if (prefersReducedMotion) {
-      setDisplayValue(value);
-      return;
-    }
+    if (!isInView || prefersReducedMotion) return;
 
     const duration = 2000;
     const start = performance.now();
@@ -31,14 +25,13 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
       if (progress < 1) frame = requestAnimationFrame(tick);
     };
 
-    setDisplayValue(0);
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
   }, [isInView, value, prefersReducedMotion]);
 
   return (
     <span ref={ref}>
-      {displayValue.toLocaleString()}
+      {(prefersReducedMotion ? value : displayValue).toLocaleString()}
       {suffix}
     </span>
   );
@@ -49,6 +42,7 @@ export function StatsSection() {
     <section className="bg-primary py-24 text-primary-foreground md:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <motion.div
+          data-gp-motion
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -67,6 +61,7 @@ export function StatsSection() {
           {stats.map((stat, index) => (
             <motion.div
               key={stat.label}
+              data-gp-motion
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}

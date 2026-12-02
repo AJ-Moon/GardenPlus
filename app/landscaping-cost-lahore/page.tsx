@@ -201,7 +201,7 @@ const jsonLd = {
 
 export default function LandscapingCostPage() {
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

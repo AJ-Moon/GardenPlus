@@ -30,7 +30,7 @@ export function ClientsSection() {
               {clients.map((client) => (
                 <span
                   key={client.name}
-                  className="whitespace-nowrap font-serif text-2xl text-muted-foreground/50 transition-colors hover:text-foreground md:text-3xl"
+                  className="whitespace-nowrap font-serif text-2xl text-muted-foreground transition-colors hover:text-foreground md:text-3xl"
                 >
                   {client.name}
                 </span>

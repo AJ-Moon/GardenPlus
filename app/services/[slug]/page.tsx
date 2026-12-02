@@ -63,7 +63,7 @@ export default async function SeoServicePage({ params }: Params) {
     : [];
 
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

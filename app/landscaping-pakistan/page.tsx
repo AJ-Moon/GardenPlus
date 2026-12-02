@@ -129,7 +129,7 @@ const jsonLd = {
 
 export default function LandscapingPakistanPage() {
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

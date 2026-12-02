@@ -1,0 +1,21 @@
+{
+  "a": {
+    "viewport": 390,
+    "width": 390,
+    "links": 31,
+    "photo": null
+  },
+  "b": {
+    "viewport": 390,
+    "width": 390,
+    "links": 31,
+    "photo": null,
+    "keyboardDisclosureAndNextLink": true
+  },
+  "c": {
+    "viewport": 390,
+    "width": 390,
+    "links": 31,
+    "photo": 1024
+  }
+}

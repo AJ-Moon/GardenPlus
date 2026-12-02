@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useReducedMotion } from "framer-motion";
 
 type LazyVideoProps = {
   src: string;
@@ -35,17 +36,14 @@ export function LazyVideo({
 }: LazyVideoProps) {
   const ref = useRef<HTMLVideoElement>(null);
   const [near, setNear] = useState(false);
-  const [reducedMotion, setReducedMotion] = useState(false);
+  const reducedMotion = useReducedMotion();
 
   useEffect(() => {
-    setReducedMotion(
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-    );
     const el = ref.current;
     if (!el) return;
     if (!("IntersectionObserver" in window)) {
-      setNear(true);
-      return;
+      const frame = requestAnimationFrame(() => setNear(true));
+      return () => cancelAnimationFrame(frame);
     }
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -60,27 +58,41 @@ export function LazyVideo({
     return () => observer.disconnect();
   }, [rootMargin]);
 
-  const autoplay = ambient && !reducedMotion;
+  const autoplay = ambient && reducedMotion === false;
 
   useEffect(() => {
-    if (near && autoplay) {
-      ref.current?.play().catch(() => {});
-    }
-  }, [near, autoplay]);
+    if (!near || !ambient) return;
+    if (autoplay) ref.current?.play().catch(() => {});
+    else ref.current?.pause();
+  }, [near, ambient, autoplay]);
 
   return (
-    <video
-      ref={ref}
-      aria-label={label}
-      className={className}
-      playsInline
-      muted={ambient}
-      loop={ambient}
-      autoPlay={near && autoplay}
-      controls={!autoplay}
-      preload={near ? (autoplay ? "auto" : "metadata") : "none"}
-      poster={near ? poster : undefined}
-      src={near ? src : undefined}
-    />
+    <>
+      <video
+        ref={ref}
+        data-gp-js
+        aria-label={label}
+        className={className}
+        playsInline
+        muted={ambient}
+        loop={ambient}
+        autoPlay={near && autoplay}
+        controls={!autoplay}
+        preload={near && autoplay ? "auto" : "none"}
+        poster={near ? poster : undefined}
+        src={near ? src : undefined}
+      />
+      <noscript>
+        <video
+          aria-label={label}
+          className={className}
+          playsInline
+          controls
+          preload="none"
+          poster={poster}
+          src={src}
+        />
+      </noscript>
+    </>
   );
 }

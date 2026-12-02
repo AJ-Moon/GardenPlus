@@ -20,7 +20,7 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function ContactPage() {
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <Navigation />
 
       <PageBanner

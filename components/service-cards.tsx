@@ -27,7 +27,7 @@ export function ServiceCards({ preview = false }: { preview?: boolean }) {
         >
           <Link
             href={service.href}
-            className="group relative block aspect-[4/3] overflow-hidden focus-visible:outline-2 focus-visible:outline-primary"
+            className="group relative block aspect-[4/3] overflow-hidden focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary"
             aria-label={service.title}
           >
             <Image
@@ -36,7 +36,7 @@ export function ServiceCards({ preview = false }: { preview?: boolean }) {
               fill
               sizes={
                 preview
-                  ? "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                  ? "(min-width: 1280px) 286px, (min-width: 1024px) calc((100vw - 8.5rem) / 4), (min-width: 640px) calc((100vw - 4.5rem) / 2), calc(100vw - 3rem)"
                   : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
               }
               style={{ objectPosition: service.imagePosition }}

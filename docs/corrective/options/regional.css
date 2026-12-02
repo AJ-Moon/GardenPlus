@@ -1,0 +1,108 @@
+/* Standalone review mockups. This stylesheet is not imported by the site. */
+.gp-region-preview {
+  --paper: var(--background, oklch(0.97 0.005 85));
+  --surface: var(--card, oklch(0.99 0.003 85));
+  --ink: var(--foreground, oklch(0.20 0.02 150));
+  --text: var(--muted-foreground, oklch(0.45 0.02 150));
+  --green: var(--primary, oklch(0.35 0.08 150));
+  --green-text: var(--primary-foreground, oklch(0.98 0.005 85));
+  --warm: var(--secondary, oklch(0.92 0.02 85));
+  --gold: var(--accent, oklch(0.75 0.12 85));
+  --outline: var(--border, oklch(0.88 0.02 85));
+  --serif: var(--font-cormorant, "Cormorant Garamond"), Georgia, serif;
+  box-sizing: border-box;
+  background: var(--warm);
+  color: var(--ink);
+  padding: clamp(28px, 4vw, 52px) 24px;
+  font: 400 15px/1.6 var(--font-inter, Inter), system-ui, sans-serif;
+}
+.gp-region-preview *, .gp-region-preview *::before, .gp-region-preview *::after { box-sizing: inherit }
+.gp-region-preview .region-width { max-width: 1216px; margin: auto }
+.gp-region-preview h2, .gp-region-preview h3, .gp-region-preview p, .gp-region-preview ul, .gp-region-preview figure { margin: 0 }
+.gp-region-preview h2 { font: 400 clamp(1.85rem, 3vw, 2.55rem)/1.06 var(--serif); text-wrap: balance }
+.gp-region-preview h3 { font: 500 1.45rem/1.08 var(--serif) }
+.gp-region-preview ul { list-style: none; padding: 0 }
+.gp-region-preview a { color: inherit; text-decoration: none }
+.gp-region-preview a:hover { text-decoration: underline; text-underline-offset: 3px }
+.gp-region-preview :is(a, summary):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 3px }
+.gp-region-preview address { font-style: normal }
+.gp-region-preview .region-intro p, .gp-region-preview .coverage-copy > p { margin-top: .6rem; color: var(--text); max-width: 72ch }
+.gp-region-preview .region-intro { margin-bottom: 1.3rem }
+.gp-region-preview .category-icon { aspect-ratio: 1; width: 32px; display: inline-grid; place-items: center; flex-shrink: 0; border-radius: 50%; background: color-mix(in oklch, var(--green) 11%, var(--surface)); color: var(--green) }
+.gp-region-preview svg { flex-shrink: 0; vertical-align: middle }
+.gp-region-preview .service-links a { display: inline-flex; align-items: center; min-height: 31px; font-size: .87rem; line-height: 1.38; padding-block: .31rem }
+.gp-region-preview .region-shortcuts { display: flex; column-gap: 1.35rem; row-gap: .2rem; flex-wrap: wrap; margin-top: .85rem }
+.gp-region-preview .region-shortcuts a, .gp-region-preview .region-action a { display: inline-flex; align-items: center; gap: .42rem; color: var(--green); font-size: .86rem; font-weight: 650; min-height: 37px }
+.gp-region-preview .region-action { margin-block: .3rem }
+.gp-region-preview .region-action svg, .gp-region-preview .region-shortcuts svg { width: 15px; height: 15px }
+.gp-region-preview .city-links { display: flex; flex-wrap: wrap; gap: .4rem .55rem; margin-top: .55rem }
+.gp-region-preview .city-links a { display: inline-flex; min-height: 33px; align-items: center; border: 1px solid var(--outline); border-radius: .28rem; padding: .24rem .55rem; font-size: .82rem; font-weight: 500 }
+.gp-region-preview .region-addresses h3 { display: flex; align-items: center; gap: .42rem }
+.gp-region-preview .region-addresses address { display: grid; gap: .38rem; margin-top: .6rem; color: var(--text); font-size: .87rem }
+.gp-region-preview .region-addresses strong { color: var(--ink) }
+
+/* A: equal-weight, photography-free category cards and one horizontal coverage band. */
+.gp-region-preview .directory-cards { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .75rem }
+.gp-region-preview .directory-card { padding: .84rem; background: var(--surface); border: 1px solid var(--outline); border-radius: .55rem }
+.gp-region-preview .directory-card h3 { display: flex; align-items: center; gap: .55rem; color: var(--green); margin-bottom: .55rem }
+.gp-region-preview .directory-card .service-links a::before { content: ""; width: 4px; height: 4px; background: var(--green); border-radius: 50%; flex-shrink: 0; margin-right: .47rem }
+.gp-region-preview .coverage-band { display: grid; grid-template-columns: 1.52fr 1fr; gap: 1.7rem; align-items: start; margin-top: 1.15rem; padding: 1.05rem 1.35rem; border-left: 4px solid var(--green); border-radius: .42rem; background: var(--paper) }
+.gp-region-preview .coverage-band .region-addresses { padding-left: 1.3rem; border-left: 1px solid var(--outline) }
+
+/* B: native disclosure as the primary service selector, with a visible coverage sidebar. */
+.gp-region-preview .discovery-layout { display: grid; grid-template-columns: 1.45fr 1fr; gap: clamp(1rem,3vw,2.3rem) }
+.gp-region-preview .discovery-details { display: grid; gap: .45rem }
+.gp-region-preview .discovery-details details { border: 1px solid var(--outline); border-radius: .38rem; background: var(--surface) }
+.gp-region-preview .discovery-details details[open] { border-color: color-mix(in oklch, var(--green) 42%, var(--outline)) }
+.gp-region-preview .discovery-details summary { cursor: pointer; min-height: 49px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .57rem; padding: .4rem .75rem; color: var(--green); list-style: none; font: 550 1.45rem/1.12 var(--serif) }
+.gp-region-preview .discovery-details summary::-webkit-details-marker { display: none }
+.gp-region-preview .discovery-details .service-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); padding: 0 .85rem .58rem 3.18rem; column-gap: .5rem }
+.gp-region-preview .disclosure-marker { width: .57rem; height: .57rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); margin-right: .14rem }
+.gp-region-preview details[open] .disclosure-marker { transform: rotate(225deg) }
+.gp-region-preview .discovery-region { background: var(--surface); border-radius: .55rem; padding: 1.15rem 1.25rem; border-top: 3px solid var(--green) }
+.gp-region-preview .discovery-region .region-addresses { margin-top: 1.05rem; padding-top: .85rem; border-top: 1px solid var(--outline) }
+
+/* C: named service groups beside a single, explicitly illustrative garden detail. */
+.gp-region-preview .coverage-layout { display: grid; grid-template-columns: 1.43fr 1fr; gap: clamp(1rem,4vw,3rem); align-items: start }
+.gp-region-preview .linked-categories { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .95rem }
+.gp-region-preview .linked-category { border-radius: .42rem; background: var(--paper); padding: .84rem .95rem }
+.gp-region-preview .linked-category h3 { color: var(--green); margin-bottom: .4rem }
+.gp-region-preview .linked-category .service-links { display: flex; flex-wrap: wrap; gap: .12rem .48rem }
+.gp-region-preview .linked-category .service-links a { text-decoration: underline; text-decoration-color: var(--outline); text-underline-offset: 4px; padding-right: .2rem }
+.gp-region-preview .linked-category .service-links a:hover { text-decoration-color: currentColor }
+.gp-region-preview .photo-region { background: var(--green); color: var(--green-text); border-radius: .55rem; overflow: hidden }
+.gp-region-preview .photo-region figure { position: relative }
+.gp-region-preview .photo-region img { display: block; width: 100%; height: clamp(98px,10vw,126px); object-fit: cover; object-position: center 58% }
+.gp-region-preview .photo-region figcaption { position: absolute; right: .55rem; bottom: .5rem; padding: .2rem .43rem; background: #172d24; color: #fff; border-radius: .2rem; font-size: .68rem }
+.gp-region-preview .photo-region .coverage-copy, .gp-region-preview .photo-region .region-addresses { padding: .95rem 1.15rem }
+.gp-region-preview .photo-region .coverage-copy > p, .gp-region-preview .photo-region .region-action a { color: var(--green-text) }
+.gp-region-preview .photo-region .city-links a { border-color: rgb(255 255 255 / .38) }
+.gp-region-preview .photo-region .region-addresses { color: var(--ink); background: var(--surface); border: 1px solid var(--outline); border-top: 0; border-radius: 0 0 .55rem .55rem }
+.gp-region-preview .photo-region .region-addresses .region-action a { color: var(--green) }
+
+@media (max-width: 760px) {
+  .gp-region-preview .directory-cards { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .gp-region-preview :is(.coverage-band,.discovery-layout,.coverage-layout) { grid-template-columns: minmax(0,1fr) }
+  .gp-region-preview .coverage-band .region-addresses { border-left: 0; padding-left: 0 }
+  .gp-region-preview .coverage-band { gap: 1.1rem }
+  .gp-region-preview .discovery-details .service-links { padding-left: .9rem }
+}
+@media (max-width: 480px) {
+  .gp-region-preview { padding-inline: 17px }
+  .gp-region-preview .region-intro { margin-bottom: .9rem }
+  .gp-region-preview .directory-cards, .gp-region-preview .linked-categories { gap: .52rem }
+  .gp-region-preview .region-shortcuts { display: grid; grid-template-columns: 1fr 1fr; column-gap: .4rem }
+  .gp-region-preview .region-shortcuts a { font-size: .8rem; gap: .25rem; min-height: 34px }
+  .gp-region-preview .city-links { display: grid; grid-template-columns: 1fr 1fr; gap: .35rem }
+  .gp-region-preview .city-links a { min-height: 36px; font-size: .77rem; line-height: 1.25; padding: .28rem .35rem; width: 100% }
+  .gp-region-preview .directory-card { padding: .67rem }
+  .gp-region-preview .directory-card h3 { font-size: 1.21rem; gap: .27rem }
+  .gp-region-preview .directory-card .category-icon { width: 23px }
+  .gp-region-preview .directory-card .category-icon svg { width: 15px; height: 15px }
+  .gp-region-preview .directory-card .service-links a::before { display: none }
+  .gp-region-preview .directory-card .service-links a, .gp-region-preview .linked-category .service-links a { font-size: .82rem }
+  .gp-region-preview .coverage-band, .gp-region-preview .discovery-region { padding: .95rem }
+  .gp-region-preview .linked-category { padding: .66rem }
+  .gp-region-preview .linked-category h3 { font-size: 1.22rem }
+  .gp-region-preview .linked-category .service-links { display: block }
+}

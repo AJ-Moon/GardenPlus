@@ -107,6 +107,8 @@ export function ContactSection() {
     formData.projectType ? `Project: ${formData.projectType}` : null,
     ``,
     formData.message,
+    "",
+    "Source: GardenPlus website / Contact form fallback",
   ]
     .filter((line) => line !== null)
     .join("\n");
@@ -117,6 +119,7 @@ export function ContactSection() {
         <div className="grid lg:grid-cols-2 gap-16">
           {/* Form */}
           <motion.div
+            data-gp-motion
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
@@ -167,10 +170,9 @@ export function ContactSection() {
                   Let&apos;s move this to WhatsApp
                 </h3>
                 <p className="mb-6 leading-relaxed text-muted-foreground">
-                  Our email system isn&apos;t reachable right now, and we
-                  don&apos;t want your enquiry to disappear. Tap below and
-                  we&apos;ll have your details straight away — or call us
-                  directly.
+                  Our email system isn&apos;t reachable right now. Open your
+                  draft below, review your details and send it from WhatsApp.
+                  You can also call us directly.
                 </p>
                 <div className="flex flex-col gap-3 sm:flex-row">
                   <a
@@ -179,7 +181,7 @@ export function ContactSection() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center bg-[#25D366] px-6 py-3 font-medium text-white transition-opacity hover:opacity-90"
                   >
-                    Send on WhatsApp
+                    Open WhatsApp draft
                   </a>
                   <a
                     href={`tel:${siteConfig.phoneHref}`}
@@ -350,6 +352,7 @@ export function ContactSection() {
 
           {/* Details & map */}
           <motion.div
+            data-gp-motion
             initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}

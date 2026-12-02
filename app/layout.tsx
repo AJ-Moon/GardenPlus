@@ -2,10 +2,12 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Cormorant_Garamond } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { WhatsAppButton } from "@/components/whatsapp-button";
+import { SiteMotion } from "@/components/site-motion";
 import { LeadTracking } from "@/components/lead-tracking";
 import { siteConfig } from "@/lib/site-content";
 import { businessJsonLd, primaryKeywords } from "@/lib/seo";
 import "./globals.css";
+import "./interactions.css";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -131,9 +133,14 @@ export default function RootLayout({
           Skip to content
         </a>
 
-        <div id="main">{children}</div>
-
-        <WhatsAppButton />
+        <noscript>
+          <style>{`[data-gp-motion]{opacity:1!important;transform:none!important}
+            [data-gp-js]{display:none!important}`}</style>
+        </noscript>
+        <SiteMotion>
+          {children}
+          <WhatsAppButton />
+        </SiteMotion>
         <Analytics />
         <LeadTracking />
 

@@ -12,6 +12,7 @@ import { track } from "@vercel/analytics";
 export type LeadEvent =
   | "generate_lead" // quote form accepted by /api/contact
   | "quote_whatsapp_fallback" // form could not email; visitor offered WhatsApp
+  | "inquiry_panel_open"
   | "click_whatsapp"
   | "click_call"
   | "click_email";
