@@ -3,20 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 import { landscapeServices } from "@/lib/services";
-
-const refinedMedia: Partial<Record<string, { file: string; alt?: string }>> = {
-  "landscape-design-planning": { file: "design-planning" },
-  "landscape-development": { file: "development" },
-  "landscape-civil-works": { file: "civil-works" },
-  "landscape-lighting": { file: "lighting", alt: "GardenPlus garden at dusk with uplighting around trees and planted borders" },
-  "hard-semi-hard-landscaping": { file: "hardscape" },
-  "soft-landscaping": { file: "soft-landscaping" },
-  "water-bodies-water-play": { file: "water-bodies" },
-  "irrigation-systems": { file: "irrigation" },
-  "garden-structures-special-effects": { file: "garden-structures" },
-  "bill-of-quantities": { file: "boq" },
-  "landscape-maintenance": { file: "maintenance", alt: "Maintained GardenPlus flowering borders beside a paved garden path" },
-};
+import { getRefinedServiceLead } from "@/lib/service-image-framing";
 
 export function ServiceCards({ preview = false, refined = false }: { preview?: boolean; refined?: boolean }) {
   const services = preview
@@ -35,7 +22,10 @@ export function ServiceCards({ preview = false, refined = false }: { preview?: b
       className={`grid gap-6 sm:grid-cols-2 ${preview ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}
     >
       {services.map((service, index) => {
-        const media = refined ? refinedMedia[service.slug] : undefined;
+        const media = refined ? getRefinedServiceLead(service) : undefined;
+        const fallbackImage = refined && service.slug === "bill-of-quantities"
+          ? "/gardenplus-work/service-cards/boq.webp"
+          : service.image;
         const card = (
           <article
             key={service.slug}
@@ -48,7 +38,7 @@ export function ServiceCards({ preview = false, refined = false }: { preview?: b
               aria-label={service.title}
             >
               <Image
-                src={media ? `/gardenplus-work/service-cards/${media.file}.webp` : service.image}
+                src={media?.src ?? fallbackImage}
                 alt={media?.alt ?? service.imageAlt}
                 fill
                 sizes={
@@ -56,7 +46,7 @@ export function ServiceCards({ preview = false, refined = false }: { preview?: b
                     ? "(min-width: 1280px) 286px, (min-width: 1024px) calc((100vw - 8.5rem) / 4), (min-width: 640px) calc((100vw - 4.5rem) / 2), calc(100vw - 3rem)"
                     : "(min-width: 1280px) 390px, (min-width: 1024px) calc((100vw - 7rem) / 3), (min-width: 640px) calc((100vw - 4.5rem) / 2), calc(100vw - 3rem)"
                 }
-                style={{ objectPosition: service.imagePosition }}
+                style={{ objectPosition: media ? "center" : service.imagePosition }}
                 className={refined ? "object-cover" : "object-cover transition-transform duration-500 group-hover:scale-105"}
               />
             </Link>
