@@ -24,7 +24,7 @@ export function ShopScene() {
     <figure className="shop-scene">
       <div className="shop-scene-viewport" onPointerMove={turnScene} onPointerLeave={centerScene}>
         <div className="shop-scene-set">
-          <div className="shop-scene-alcove" aria-hidden="true" />
+          <div className="gp-arch shop-scene-alcove" aria-hidden="true" />
           <div className="shop-scene-floor-shadow" aria-hidden="true" />
           <div className="shop-scene-plinth" aria-hidden="true" />
           <div className="shop-scene-contact-shadow" aria-hidden="true" />

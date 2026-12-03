@@ -4,31 +4,30 @@ import { ArrowUpRight } from "lucide-react";
 
 export function ShopCollectionPreview() {
   return (
-    <section aria-labelledby="home-shop-title" className="bg-[#e9ecdf] py-10 text-foreground md:py-14">
-      <div className="home-shell grid items-center gap-6 md:grid-cols-[1.08fr_1fr] md:gap-12 lg:gap-[clamp(3rem,7vw,6.5rem)]">
-        <div className="md:col-start-2 md:row-start-1">
-          <p className="mb-3 text-xs font-semibold tracking-wide text-primary">Online shop coming soon</p>
-          <h2 id="home-shop-title" className="font-serif text-[length:clamp(2.4rem,4vw,3.4rem)] font-semibold leading-none tracking-tight text-primary">
-            The GardenPlus <em className="text-[#416448]">Collection</em>
+    <section aria-labelledby="home-shop-title" className="home-collection">
+      <div className="gp-atmosphere home-shell home-collection-card">
+        <div className="home-collection-copy">
+          <p className="home-collection-status">Online shop coming soon</p>
+          <h2 id="home-shop-title" className="home-collection-title">
+            The GardenPlus <em>Collection</em>
           </h2>
-          <p className="mt-4 max-w-[37ch] leading-relaxed text-muted-foreground">
+          <p className="home-collection-description">
             Contemporary fibreglass pots and planters for gardens, courtyards and terraces.
           </p>
-          <Link href="/shop" className="home-action mt-4 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+          <Link href="/shop" className="home-action home-collection-link">
             Preview the collection <ArrowUpRight size={17} aria-hidden="true" />
           </Link>
         </div>
-        <figure className="md:col-start-1 md:row-start-1">
-          <div className="relative aspect-[3/2] overflow-hidden bg-secondary md:aspect-[17/10]">
+        <figure className="home-collection-figure">
+          <div className="gp-arch home-collection-frame">
             <Image
               src="/gardenplus-work/creative/planter-collection-concept.webp"
               alt="Matte beige, white, charcoal and clay-coloured planters on a landscaped stone terrace"
               fill
-              sizes="(min-width: 1280px) 565px, (min-width: 768px) 44vw, 94vw"
-              className="object-cover"
+              sizes="(min-width: 1280px) 440px, (min-width: 768px) 35vw, 80vw"
             />
           </div>
-          <figcaption className="mt-2 text-xs leading-5 text-muted-foreground">
+          <figcaption>
             Collection inspiration · Concept image
           </figcaption>
         </figure>

@@ -4,19 +4,20 @@ import { Reveal } from "@/components/reveal";
 
 export function CTASection({
   image = "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=2000&auto=format&fit=crop",
-}: { image?: string } = {}) {
+  atmospheric = false,
+}: { image?: string; atmospheric?: boolean } = {}) {
   return (
-    <section className="home-final-cta relative overflow-hidden py-32 md:py-40">
-      {/* Note: deliberately not using `bg-fixed` — background-attachment:fixed
-          is unreliable and janky on iOS Safari. */}
-      <Image
-        src={image}
-        alt=""
-        fill
-        sizes="100vw"
-        className="object-cover"
-      />
-      <div className="absolute inset-0 bg-primary/85" />
+    <section className={`home-final-cta relative overflow-hidden py-32 md:py-40${atmospheric ? " gp-atmosphere home-cta-atmospheric" : ""}`}>
+      <div className={atmospheric ? "gp-arch home-cta-photo" : "absolute inset-0"}>
+        <Image
+          src={image}
+          alt=""
+          fill
+          sizes={atmospheric ? "(min-width: 1000px) 740px, 100vw" : "100vw"}
+          className="object-cover"
+        />
+        <div className={atmospheric ? "home-cta-shade" : "absolute inset-0 bg-primary/85"} />
+      </div>
 
       <div className="relative z-10 mx-auto max-w-4xl px-6 text-center lg:px-8">
         <Reveal>

@@ -18,7 +18,7 @@ export default function ShopPage() {
   return (
     <>
       <Navigation solid />
-      <main id="main" tabIndex={-1} className="shop-reveal">
+      <main id="main" tabIndex={-1} className="gp-atmosphere shop-reveal">
         <section aria-labelledby="shop-title" className="shop-reveal-layout">
           <div className="shop-reveal-copy">
             <p className="shop-reveal-label">The GardenPlus Collection</p>

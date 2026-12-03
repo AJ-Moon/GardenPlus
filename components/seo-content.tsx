@@ -29,8 +29,10 @@ export function HomeSeoSection() {
             <p>From a regular mali for your lawn to a complete garden build: design, planting, grass, irrigation, plants and garden supplies, all from one team.</p>
             <Link className="home-action" href="/services">Explore our services <ArrowUpRight size={16} aria-hidden="true" /></Link>
             <figure>
-              <div className="home-lahore-photo">
-                <Image fill sizes="(min-width: 1280px) 440px, (min-width: 900px) 38vw, 94vw" src="/gardenplus-work/creative/fountain-garden.webp" alt="A GardenPlus stone fountain surrounded by flower beds and palms" />
+              <div className="home-lahore-frame">
+                <div className="gp-arch home-lahore-photo">
+                  <Image fill sizes="(min-width: 1280px) 440px, (min-width: 900px) 38vw, 94vw" src="/gardenplus-work/creative/fountain-garden.webp" alt="A GardenPlus stone fountain surrounded by flower beds and palms" />
+                </div>
               </div>
               <figcaption>Stone fountain, palms and seasonal planting</figcaption>
             </figure>
@@ -55,7 +57,7 @@ export function HomeSeoSection() {
           </div>
         </div>
       </div>
-      <div className="home-coverage">
+      <div className="gp-atmosphere home-coverage">
         <div className="home-shell home-coverage-grid">
           <div>
             <h2 className="home-heading">Landscaping Services in Pakistan</h2>

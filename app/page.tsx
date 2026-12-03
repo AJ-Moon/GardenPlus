@@ -58,7 +58,7 @@ export default function HomePage() {
         <VideoShowcase />
         <TestimonialsSection />
         <ShopCollectionPreview />
-        <CTASection image="/gardenplus-work/flower-beds.jpg" />
+        <CTASection image="/gardenplus-work/flower-beds.jpg" atmospheric />
       </main>
       <Footer />
     </>

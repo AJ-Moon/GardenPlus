@@ -8,6 +8,7 @@ import { siteConfig } from "@/lib/site-content";
 import { businessJsonLd, primaryKeywords } from "@/lib/seo";
 import "./globals.css";
 import "./interactions.css";
+import "./atmosphere.css";
 
 const inter = Inter({
   subsets: ["latin"],
