@@ -11,6 +11,7 @@ import { StatsSection } from "@/components/stats-section";
 import { VideoShowcase } from "@/components/video-showcase";
 import { TestimonialsSection } from "@/components/testimonials-section";
 import { CTASection } from "@/components/cta-section";
+import { ShopCollectionPreview } from "@/components/shop-collection";
 import { Footer } from "@/components/footer";
 import { createPageMetadata, homePageJsonLd } from "@/lib/seo";
 import "./garden-home.css";
@@ -56,6 +57,7 @@ export default function HomePage() {
         {/* Hidden until videos are added in lib/site-content.ts */}
         <VideoShowcase />
         <TestimonialsSection />
+        <ShopCollectionPreview />
         <CTASection image="/gardenplus-work/flower-beds.jpg" />
       </main>
       <Footer />

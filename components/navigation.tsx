@@ -11,6 +11,7 @@ const navLinks = [
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
   { href: "/portfolio", label: "Portfolio" },
+  { href: "/shop", label: "Shop" },
   { href: "/blog", label: "Blog" },
   { href: "/clients", label: "Clients" },
   { href: "/contact", label: "Contact" },
@@ -21,9 +22,10 @@ function subscribeToScroll(notify: () => void) {
   return () => window.removeEventListener("scroll", notify);
 }
 
-export function Navigation() {
+export function Navigation({ solid = false }: { solid?: boolean } = {}) {
   const [isOpen, setIsOpen] = useState(false);
   const scrolled = useSyncExternalStore(subscribeToScroll, () => window.scrollY > 50, () => false);
+  const opaque = solid || scrolled;
   const pathname = usePathname();
   const drawer = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
@@ -40,7 +42,7 @@ export function Navigation() {
         animate={{ y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-          scrolled
+          opaque
             ? "bg-background/95 backdrop-blur-md shadow-sm"
             : "bg-gradient-to-b from-black/40 to-transparent"
         }`}
@@ -63,7 +65,7 @@ export function Navigation() {
                 </span>
                 <span
                   className={`font-serif text-xl font-medium tracking-wide transition-colors ${
-                    scrolled ? "text-foreground" : "text-white"
+                    opaque ? "text-foreground" : "text-white"
                   }`}
                 >
                   GardenPlus
@@ -81,7 +83,7 @@ export function Navigation() {
                     href={link.href}
                     aria-current={active ? "page" : undefined}
                     className={`relative py-1 text-sm font-medium tracking-wide transition-colors rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary ${
-                      scrolled
+                      opaque
                         ? active
                           ? "text-primary"
                           : "text-foreground hover:text-primary"
@@ -94,7 +96,7 @@ export function Navigation() {
                     {active && (
                       <span
                         className={`absolute -bottom-0.5 left-0 right-0 h-px ${
-                          scrolled ? "bg-primary" : "bg-white"
+                          opaque ? "bg-primary" : "bg-white"
                         }`}
                       />
                     )}
@@ -119,7 +121,7 @@ export function Navigation() {
                 setIsOpen(true);
               }}
               className={`lg:hidden rounded-sm p-2.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
-                scrolled ? "text-foreground" : "text-white"
+                opaque ? "text-foreground" : "text-white"
               }`}
               aria-label="Open menu"
               aria-expanded={isOpen}

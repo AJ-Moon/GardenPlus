@@ -5,7 +5,7 @@ import { completedProjects } from "@/lib/completed-projects";
 import { CompletedProjectList } from "@/components/completed-project-list";
 
 const details = [
-  { image: "/gardenplus-work/landscape-courtyard.jpg", alt: "Stone courtyard, geometric pool and open pavilion", label: "Architectural hardscaping" },
+  { image: "/gardenplus-work/creative/poolside-pavilion.webp", alt: "Limestone pavilion with planters overlooking a reflecting pool", label: "Architectural hardscaping inspiration" },
   { image: "/gardenplus-work/soft-landscaping.jpg", alt: "Curving path with stepping stones, lawn and garden beds", label: "Planting and lawns" },
   { image: "/gardenplus-work/pool-landscape.jpg", alt: "Long pool alongside lush border planting", label: "Outdoor living" },
 ];
