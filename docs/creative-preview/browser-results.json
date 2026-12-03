@@ -1,0 +1,260 @@
+{
+  "desktop": {
+    "width": 1440,
+    "inner": 1440,
+    "heroPreload": 1,
+    "heroSources": 1,
+    "heroVariant": "hero-garden",
+    "initialAssetBytes": 216200,
+    "pageHeight": 8977,
+    "conceptLabels": 4,
+    "regionDirectoryLinks": 23,
+    "firstPaintNoVideo": true,
+    "totalRequestsAfterScrolling": 271,
+    "carouselByKeyboard": true,
+    "whatsAppCategoryAndFocus": true,
+    "accessibility": {
+      "passes": 27,
+      "violations": [],
+      "manual": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".text-white.text-xl.tracking-wide"
+            ],
+            [
+              ".py-1[aria-current=\"page\"][href=\"/\"]"
+            ],
+            [
+              ".text-white\\/85.hover\\:text-white[href$=\"about\"]"
+            ],
+            [
+              ".text-white\\/85.hover\\:text-white[href$=\"services\"]"
+            ],
+            [
+              ".text-white\\/85.hover\\:text-white.py-1:nth-child(4)"
+            ],
+            [
+              ".text-white\\/85.hover\\:text-white[href$=\"blog\"]"
+            ],
+            [
+              ".text-white\\/85.hover\\:text-white[href$=\"clients\"]"
+            ],
+            [
+              ".text-white\\/85.hover\\:text-white.py-1:nth-child(7)"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".tracking-tight > .block:nth-child(1)"
+            ],
+            [
+              ".font-normal"
+            ],
+            [
+              ".\\[animation-delay\\:320ms\\]"
+            ],
+            [
+              ".hover\\:bg-accent"
+            ],
+            [
+              ".animate-rise-in > .border-white\\/40.hover\\:border-white\\/60.hover\\:bg-white\\/10"
+            ],
+            [
+              ".home-journey[href$=\"garden-design-lahore\"] > .home-journey-copy > div > h3"
+            ],
+            [
+              ".home-journey[href$=\"garden-design-lahore\"] > .home-journey-copy > div > p"
+            ],
+            [
+              ".home-journey:nth-child(2) > .home-concept"
+            ],
+            [
+              ".home-journey:nth-child(2) > .home-journey-copy > div > h3"
+            ],
+            [
+              ".home-journey:nth-child(2) > .home-journey-copy > div > p"
+            ],
+            [
+              ".home-journey:nth-child(3) > .home-journey-copy > div > h3"
+            ],
+            [
+              ".home-journey:nth-child(3) > .home-journey-copy > div > p"
+            ],
+            [
+              ".home-specialty-link[href$=\"hardscaping-lahore\"] > .home-specialty-photo > .home-concept"
+            ],
+            [
+              ".home-specialty-link[href$=\"hardscaping-lahore\"] > .home-specialty-copy > h3"
+            ],
+            [
+              ".home-specialty-link[href$=\"hardscaping-lahore\"] > .home-specialty-copy > p"
+            ],
+            [
+              ".lg\\:text-6xl"
+            ],
+            [
+              ".lg\\:text-6xl > .italic.block"
+            ],
+            [
+              ".text-primary-foreground\\/80"
+            ],
+            [
+              "div[data-gp-motion=\"true\"] > .mt-12.sm\\:flex-row.flex-col > .border-white\\/40.hover\\:border-white\\/60.hover\\:bg-white\\/10"
+            ]
+          ]
+        },
+        {
+          "id": "video-caption",
+          "targets": [
+            [
+              "video[muted=\"\"]"
+            ],
+            [
+              ".group[data-gp-motion=\"true\"]:nth-child(1) > .aspect-video.rounded-lg.bg-muted > video"
+            ],
+            [
+              ".group[data-gp-motion=\"true\"]:nth-child(2) > .aspect-video.rounded-lg.bg-muted > video"
+            ],
+            [
+              "video[aria-label=\"Garden Water Wall and Bridge\"]"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "mobile": {
+    "width": 390,
+    "inner": 390,
+    "heroPreload": 1,
+    "heroSources": 1,
+    "heroVariant": "hero-portrait",
+    "initialAssetBytes": 61034,
+    "pageHeight": 12716,
+    "conceptLabels": 4,
+    "regionDirectoryLinks": 23,
+    "firstPaintNoVideo": true,
+    "totalRequestsAfterScrolling": 271,
+    "carouselByKeyboard": true,
+    "whatsAppCategoryAndFocus": true,
+    "accessibility": {
+      "passes": 27,
+      "violations": [],
+      "manual": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".text-white.text-xl.tracking-wide"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".tracking-tight > .block:nth-child(1)"
+            ],
+            [
+              ".font-normal"
+            ],
+            [
+              ".\\[animation-delay\\:320ms\\]"
+            ],
+            [
+              ".animate-rise-in > .border-white\\/40.hover\\:border-white\\/60.hover\\:bg-white\\/10"
+            ],
+            [
+              ".home-journey[href$=\"garden-design-lahore\"] > .home-journey-copy > div > h3"
+            ],
+            [
+              ".home-journey[href$=\"garden-design-lahore\"] > .home-journey-copy > div > p"
+            ],
+            [
+              ".home-journey:nth-child(2) > .home-concept"
+            ],
+            [
+              ".home-journey:nth-child(2) > .home-journey-copy > div > h3"
+            ],
+            [
+              ".home-journey:nth-child(2) > .home-journey-copy > div > p"
+            ],
+            [
+              ".home-journey:nth-child(3) > .home-journey-copy > div > h3"
+            ],
+            [
+              ".home-journey:nth-child(3) > .home-journey-copy > div > p"
+            ],
+            [
+              ".home-specialty-link[href$=\"hardscaping-lahore\"] > .home-specialty-photo > .home-concept"
+            ],
+            [
+              ".home-specialty-link[href$=\"hardscaping-lahore\"] > .home-specialty-copy > h3"
+            ],
+            [
+              ".home-specialty-link[href$=\"hardscaping-lahore\"] > .home-specialty-copy > p"
+            ],
+            [
+              ".lg\\:text-6xl"
+            ],
+            [
+              ".lg\\:text-6xl > .italic.block"
+            ],
+            [
+              ".text-primary-foreground\\/80"
+            ],
+            [
+              "div[data-gp-motion=\"true\"] > .mt-12.sm\\:flex-row.flex-col > .border-white\\/40.hover\\:border-white\\/60.hover\\:bg-white\\/10"
+            ]
+          ]
+        },
+        {
+          "id": "video-caption",
+          "targets": [
+            [
+              "video[muted=\"\"]"
+            ],
+            [
+              ".group[data-gp-motion=\"true\"]:nth-child(1) > .aspect-video.rounded-lg.bg-muted > video"
+            ],
+            [
+              ".group[data-gp-motion=\"true\"]:nth-child(2) > .aspect-video.rounded-lg.bg-muted > video"
+            ],
+            [
+              "video[aria-label=\"Garden Water Wall and Bridge\"]"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "narrow": {
+    "width": 320,
+    "inner": 320,
+    "heroPreload": 1,
+    "heroSources": 1,
+    "heroVariant": "hero-portrait",
+    "initialAssetBytes": 61034,
+    "noHorizontalOverflow": true
+  },
+  "tablet": {
+    "width": 768,
+    "inner": 768,
+    "heroPreload": 1,
+    "heroSources": 1,
+    "heroVariant": "hero-portrait",
+    "initialAssetBytes": 61034,
+    "noHorizontalOverflow": true
+  },
+  "additional": {
+    "countersAnimate": true,
+    "commercialServicePreselectsWhatsApp": true
+  },
+  "noJS": {
+    "directoryLinksInHtml": 23,
+    "nativeKeyboardDisclosure": true,
+    "storyAndNumbersVisible": true,
+    "directWhatsAppFallback": true
+  }
+}

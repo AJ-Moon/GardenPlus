@@ -1,13 +1,13 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 
 const slides = [
   {
-    src: "/gardenplus-work/homepage-hero.jpg",
+    src: "/gardenplus-work/creative/hero-garden.webp",
     alt: "GardenPlus residential landscape with a timber gazebo, lawn and mature planting",
     position: "center center",
   },
@@ -17,13 +17,30 @@ const slides = [
     position: "center center",
   },
   {
-    src: "/gardenplus-work/fountain-garden.jpg",
+    src: "/gardenplus-work/creative/fountain-garden.webp",
     alt: "GardenPlus fountain garden with flowering borders and mature planting",
     position: "center center",
   },
 ] as const;
 
 const motionQuery = "(prefers-reduced-motion: reduce)";
+const portraitQuery = "(max-aspect-ratio: 4/5)";
+
+const heroWide = getImageProps({
+  src: slides[0].src,
+  alt: slides[0].alt,
+  fill: true,
+  sizes: "100vw",
+  loading: "eager",
+  className: "animate-hero-zoom object-cover",
+}).props;
+
+const heroPortrait = getImageProps({
+  src: "/gardenplus-work/creative/hero-portrait.webp",
+  alt: slides[0].alt,
+  fill: true,
+  sizes: "100vw",
+}).props;
 
 function subscribeToMotion(notify: () => void) {
   const query = window.matchMedia(motionQuery);
@@ -36,7 +53,7 @@ export function HeroSection() {
   const [mounted, setMounted] = useState([0]);
   const [playing, setPlaying] = useState<boolean | null>(null);
   const [hovering, setHovering] = useState(false);
-  const decoded = useRef(new Set<number>());
+  const decoded = useRef(new Set<number>([0]));
   const requested = useRef(0);
   const reducedMotion = useSyncExternalStore(
     subscribeToMotion,
@@ -91,6 +108,8 @@ export function HeroSection() {
         }
       }}
     >
+      <link rel="preload" as="image" media={portraitQuery} imageSrcSet={heroPortrait.srcSet} imageSizes={heroPortrait.sizes} />
+      <link rel="preload" as="image" media={`not all and ${portraitQuery}`} imageSrcSet={heroWide.srcSet} imageSizes={heroWide.sizes} />
       <div className="absolute inset-0" aria-live={isPlaying ? "off" : "polite"}>
         {slides.map((slide, index) => (
           <div
@@ -103,14 +122,19 @@ export function HeroSection() {
             aria-roledescription="slide"
             aria-label={`${index + 1} of ${slides.length}`}
           >
-            {mounted.includes(index) && (
+            {index === 0 && (
+              <picture>
+                <source media={portraitQuery} srcSet={heroPortrait.srcSet} sizes={heroPortrait.sizes} />
+                <img {...heroWide} alt={index === activeSlide ? slide.alt : ""} />
+              </picture>
+            )}
+            {index !== 0 && mounted.includes(index) && (
               <Image
                 src={slide.src}
                 alt={index === activeSlide ? slide.alt : ""}
                 fill
                 sizes="100vw"
-                preload={index === 0}
-                loading={index === 0 ? undefined : "eager"}
+                loading="eager"
                 onLoad={() => imageLoaded(index)}
                 onError={() => {
                   if (index !== activeSlide) setMounted((previous) => previous.filter((slide) => slide !== index));

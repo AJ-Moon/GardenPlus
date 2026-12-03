@@ -9,13 +9,14 @@ import { clients } from "@/lib/site-content";
  */
 export function ClientsSection() {
   return (
-    <section className="border-y border-border bg-background py-16 md:py-20">
+    <section className="home-clients border-y border-border bg-background py-16 md:py-20">
       <p className="mb-12 text-center text-sm uppercase tracking-[0.2em] text-muted-foreground">
         Trusted by Homeowners & Businesses Alike
       </p>
 
       <div
         className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
+        role="group"
         aria-label="Selected GardenPlus clients"
       >
         <div className="flex w-max animate-marquee gap-16 pr-16 motion-reduce:animate-none">

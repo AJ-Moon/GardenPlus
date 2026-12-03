@@ -2,13 +2,15 @@ import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
 
-export function CTASection() {
+export function CTASection({
+  image = "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=2000&auto=format&fit=crop",
+}: { image?: string } = {}) {
   return (
-    <section className="relative overflow-hidden py-32 md:py-40">
+    <section className="home-final-cta relative overflow-hidden py-32 md:py-40">
       {/* Note: deliberately not using `bg-fixed` — background-attachment:fixed
           is unreliable and janky on iOS Safari. */}
       <Image
-        src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=2000&auto=format&fit=crop"
+        src={image}
         alt=""
         fill
         sizes="100vw"

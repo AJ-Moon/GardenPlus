@@ -1,84 +1,82 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight, MapPin, Plus, Minus } from "lucide-react";
 import { fullAddress, fullOfficeAddress } from "@/lib/site-content";
 import { pakistanSeoLocationLinks } from "@/lib/seo-pakistan-locations";
 import { popularServiceLinks } from "@/lib/service-links";
 
+const groups = [
+  { title: "Design & construction", slugs: ["garden-design-lahore", "hardscaping-lahore", "farmhouse-landscaping-lahore", "commercial-landscaping-pakistan", "landscaping-cost-lahore"] },
+  { title: "Garden care", slugs: ["mali-gardener-service-lahore", "garden-maintenance-contracts-lahore", "lawn-maintenance-lahore", "tree-pruning-lahore", "lawn-grass-installation-lahore"] },
+  { title: "Planting & greenery", slugs: ["plant-supply-lahore", "tree-plantation-lahore", "indoor-plants-office-lahore", "artificial-grass-pakistan", "vertical-gardens-pakistan", "rooftop-garden-lahore", "kitchen-gardening-lahore"] },
+  { title: "Water & garden features", slugs: ["irrigation-systems-pakistan", "garden-hose-pipes-watering-lahore", "garden-accessories-lahore", "water-features-fountains-lahore"] },
+];
+
+const assigned = new Set<string>(groups.flatMap(({ slugs }) => slugs));
+const slugOf = (path: string) => path.slice(path.lastIndexOf("/") + 1);
+const directories = [
+  ...groups.map(({ title, slugs }) => ({ title, links: popularServiceLinks.filter(({ href }) => slugs.includes(slugOf(href))) })),
+  { title: "Landscaping coverage", links: popularServiceLinks.filter(({ href }) => !assigned.has(slugOf(href))) },
+];
+
 export function HomeSeoSection() {
   return (
-    <section className="bg-secondary py-16 md:py-20">
-      {/* SEO 2026-11-30: one crawlable link to every service page, in the
-          words people search, so each service has a path from the homepage. */}
-      <div className="mx-auto mb-14 max-w-7xl px-6 lg:px-8">
-        <h2 className="font-serif text-3xl font-light text-foreground md:text-4xl">
-          Gardening and Landscaping Services in Lahore
-        </h2>
-        <p className="mt-4 max-w-3xl leading-7 text-muted-foreground">
-          From a regular mali for your lawn to a complete garden build: design,
-          planting, grass, irrigation, plants and garden supplies, all from one
-          team.
-        </p>
-        <ul className="mt-7 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
-          {popularServiceLinks.map((service) => (
-            <li key={service.href}>
-              <Link
-                href={service.href}
-                className="text-sm text-muted-foreground transition-colors hover:text-primary hover:underline"
-              >
-                {service.name}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </div>
-      <div className="mx-auto grid max-w-7xl gap-8 px-6 md:grid-cols-2 lg:px-8">
-        <div>
-          <h2 className="font-serif text-3xl font-light text-foreground md:text-4xl">
-            Landscaping Services in Pakistan
-          </h2>
-          <p className="mt-4 max-w-xl leading-7 text-muted-foreground">
-            Planning a new garden or restoring an existing one? We handle site
-            visits, 3D proposals, construction, planting and ongoing care for
-            projects throughout Pakistan.
-          </p>
-          <Link
-            href="/landscaping-pakistan"
-            className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
-          >
-            Landscaping services in Pakistan{" "}
-            <ArrowRight aria-hidden="true" className="h-4 w-4" />
-          </Link>
-          <ul className="mt-7 flex max-w-xl flex-wrap gap-x-5 gap-y-3">
-            {pakistanSeoLocationLinks.slice(0, 6).map((location) => (
-              <li key={location.href}>
-                <Link
-                  href={location.href}
-                  className="text-sm text-muted-foreground transition-colors hover:text-primary hover:underline"
-                >
-                  Landscaping in {location.name}
-                </Link>
-              </li>
+    <section className="home-market" aria-labelledby="home-lahore-title">
+      <div className="home-market-discovery home-section">
+        <div className="home-shell home-lahore">
+          <div className="home-lahore-copy">
+            <h2 id="home-lahore-title" className="home-heading">Gardening and Landscaping Services in Lahore</h2>
+            <p>From a regular mali for your lawn to a complete garden build: design, planting, grass, irrigation, plants and garden supplies, all from one team.</p>
+            <Link className="home-action" href="/services">Explore our services <ArrowUpRight size={16} aria-hidden="true" /></Link>
+            <figure>
+              <div className="home-lahore-photo">
+                <Image fill sizes="(min-width: 1280px) 440px, (min-width: 900px) 38vw, 94vw" src="/gardenplus-work/creative/fountain-garden.webp" alt="A GardenPlus stone fountain surrounded by flower beds and palms" />
+              </div>
+              <figcaption>Stone fountain, palms and seasonal planting</figcaption>
+            </figure>
+          </div>
+          <div className="home-directory" role="group" aria-label="Explore gardening and landscaping services">
+            {directories.map((group, index) => (
+              <details key={group.title} open={index === 0} name="home-services-directory">
+                <summary>
+                  <span>{group.title}</span>
+                  <Plus className="home-directory-plus" aria-hidden="true" size={20} />
+                  <Minus className="home-directory-minus" aria-hidden="true" size={20} />
+                </summary>
+                <ul>
+                  {group.links.map((link) => (
+                    <li key={link.href}>
+                      <Link href={link.href}>{link.name}<ArrowUpRight size={14} aria-hidden="true" /></Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
             ))}
-          </ul>
+          </div>
         </div>
-        <div>
-          <h3 className="font-serif text-2xl text-foreground">
-            Lahore Addresses
-          </h3>
-          <p className="mt-4 max-w-md text-sm leading-7 text-muted-foreground">
-            <span className="font-medium text-foreground">Gulberg Office:</span>{" "}
-            {fullOfficeAddress}
-          </p>
-          <p className="mt-2 max-w-md text-sm leading-7 text-muted-foreground">
-            <span className="font-medium text-foreground">Mustafa Abad:</span>{" "}
-            {fullAddress}
-          </p>
-          <Link
-            href="/contact"
-            className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
-          >
-            Contact Us <ArrowRight aria-hidden="true" className="h-4 w-4" />
-          </Link>
+      </div>
+      <div className="home-coverage">
+        <div className="home-shell home-coverage-grid">
+          <div>
+            <h2 className="home-heading">Landscaping Services in Pakistan</h2>
+            <p>Planning a new garden or restoring an existing one? We handle site visits, 3D proposals, construction, planting and ongoing care for projects throughout Pakistan.</p>
+            <ul className="home-city-links" aria-label="Landscaping by city">
+              {pakistanSeoLocationLinks.slice(0, 6).map((location) => (
+                <li key={location.href}>
+                  <Link href={location.href}>Landscaping in {location.name}<ArrowUpRight size={15} aria-hidden="true" /></Link>
+                </li>
+              ))}
+            </ul>
+            <Link className="home-action" href="/landscaping-pakistan">Landscaping services in Pakistan <ArrowUpRight size={16} aria-hidden="true" /></Link>
+          </div>
+          <div className="home-lahore-addresses">
+            <h3><MapPin size={21} aria-hidden="true" /> Lahore Addresses</h3>
+            <address>
+              <p><strong>Gulberg Office</strong>{fullOfficeAddress}</p>
+              <p><strong>Mustafa Abad</strong>{fullAddress}</p>
+            </address>
+            <Link className="home-address-button" href="/contact">Contact Us <ArrowUpRight size={16} aria-hidden="true" /></Link>
+          </div>
         </div>
       </div>
     </section>

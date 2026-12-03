@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Navigation } from "@/components/navigation";
 import { HeroSection } from "@/components/hero-section";
+import { HomeDiscovery } from "@/components/home-discovery";
 import { AboutPreview } from "@/components/about-preview";
 import { ClientsSection } from "@/components/clients-section";
 import { ServicesOverview } from "@/components/services-overview";
@@ -12,6 +13,7 @@ import { TestimonialsSection } from "@/components/testimonials-section";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
 import { createPageMetadata, homePageJsonLd } from "@/lib/seo";
+import "./garden-home.css";
 
 export const metadata: Metadata = createPageMetadata({
   // The root layout's title template does not apply to app/page.tsx (same
@@ -38,12 +40,13 @@ export default function HomePage() {
   return (
     <>
       <Navigation />
-      <main id="main" tabIndex={-1}>
+      <main id="main" tabIndex={-1} className="garden-home">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageJsonLd) }}
         />
         <HeroSection />
+        <HomeDiscovery />
         <AboutPreview />
         <ClientsSection />
         <ServicesOverview />
@@ -53,7 +56,7 @@ export default function HomePage() {
         {/* Hidden until videos are added in lib/site-content.ts */}
         <VideoShowcase />
         <TestimonialsSection />
-        <CTASection />
+        <CTASection image="/gardenplus-work/flower-beds.jpg" />
       </main>
       <Footer />
     </>

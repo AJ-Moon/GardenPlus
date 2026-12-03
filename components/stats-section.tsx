@@ -39,7 +39,7 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
 
 export function StatsSection() {
   return (
-    <section className="bg-primary py-24 text-primary-foreground md:py-32">
+    <section className="home-stats bg-primary py-24 text-primary-foreground md:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <motion.div
           data-gp-motion
