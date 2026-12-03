@@ -65,8 +65,6 @@ const categoryByService: Partial<Record<string, InquiryCategory>> = {
 };
 
 export function categoryForPath(pathname: string, section = ""): InquiryCategory {
-  if (pathname === "/shop") return "planters";
-
   if (pathname === "/services") {
     if (section === "#residential") return "residential";
     if (["#commercial", "#corporate", "#large-scale"].includes(section)) return "commercial";

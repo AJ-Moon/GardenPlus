@@ -21,6 +21,8 @@ export function InquiryLink({ children, className }: { children: ReactNode; clas
   const baseCategory = categoryForPath(pathname);
   const [category, setCategory] = useState<InquiryCategory>(baseCategory);
 
+  if (pathname === "/shop") return null;
+
   function openInquiry(event: MouseEvent<HTMLAnchorElement>) {
     const panel = dialog.current;
     if (!panel?.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

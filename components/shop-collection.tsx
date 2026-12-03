@@ -2,34 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export function ShopCollectionImage({
-  sizes,
-  preload = false,
-  wide = false,
-}: {
-  sizes: string;
-  preload?: boolean;
-  wide?: boolean;
-}) {
-  return (
-    <figure>
-      <div className={`relative aspect-[3/2] overflow-hidden bg-secondary ${wide ? "md:aspect-[17/10]" : ""}`}>
-        <Image
-          src="/gardenplus-work/creative/planter-collection-concept.webp"
-          alt="Matte beige, white, charcoal and clay-coloured planters on a landscaped stone terrace"
-          fill
-          sizes={sizes}
-          preload={preload}
-          className="object-cover"
-        />
-      </div>
-      <figcaption className="mt-2 text-xs leading-5 text-muted-foreground">
-        Collection inspiration · Concept image
-      </figcaption>
-    </figure>
-  );
-}
-
 export function ShopCollectionPreview() {
   return (
     <section aria-labelledby="home-shop-title" className="bg-[#e9ecdf] py-10 text-foreground md:py-14">
@@ -46,9 +18,20 @@ export function ShopCollectionPreview() {
             Preview the collection <ArrowUpRight size={17} aria-hidden="true" />
           </Link>
         </div>
-        <div className="md:col-start-1 md:row-start-1">
-          <ShopCollectionImage wide sizes="(min-width: 1280px) 565px, (min-width: 768px) 44vw, 94vw" />
-        </div>
+        <figure className="md:col-start-1 md:row-start-1">
+          <div className="relative aspect-[3/2] overflow-hidden bg-secondary md:aspect-[17/10]">
+            <Image
+              src="/gardenplus-work/creative/planter-collection-concept.webp"
+              alt="Matte beige, white, charcoal and clay-coloured planters on a landscaped stone terrace"
+              fill
+              sizes="(min-width: 1280px) 565px, (min-width: 768px) 44vw, 94vw"
+              className="object-cover"
+            />
+          </div>
+          <figcaption className="mt-2 text-xs leading-5 text-muted-foreground">
+            Collection inspiration · Concept image
+          </figcaption>
+        </figure>
       </div>
     </section>
   );
