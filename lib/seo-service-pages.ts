@@ -810,8 +810,10 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "tree-pruning-lahore",
-    title: "Tree Pruning & Cutting Lahore - Trimming, Removal, Tree Care",
-    h1: "Tree Pruning, Trimming and Removal",
+    // SEO 2026-12-04 (Semrush PK): tree service 1.3K, tree trimming 170,
+    // tree removal 140, tree trimming service 140, tree pruning service 110.
+    title: "Tree Service in Lahore: Trimming & Removal",
+    h1: "Tree Service in Lahore: Pruning, Trimming and Removal",
     eyebrow: "Tree care",
     description:
       "Tree pruning, crown thinning, storm-damage clearance and safe removal in Lahore, along with feeding and pest care that keeps mature trees healthy.",
@@ -881,14 +883,17 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "indoor-plants-office-lahore",
-    title: "Indoor Plants Lahore - Office Plants, Supply & Plant Care",
-    h1: "Indoor Plants and Office Plant Care",
+    // SEO 2026-12-04: "indoor plants" now has a catalogue page at
+    // /plants/indoor-plants; this page leads on offices to avoid both
+    // competing for the same searches.
+    title: "Office Plants in Lahore: Supply, Rental & Care",
+    h1: "Office Plants and Indoor Plant Care in Lahore",
     eyebrow: "Interior planting",
     description:
       "Indoor plant supply, placement and scheduled care for homes, offices, hotels and showrooms in Lahore, including planters, replacement and rental options.",
     metaDescription:
       "Indoor plants in Lahore from GardenPlus: office plant supply and maintenance, planters, plant rental, reception and lobby planting, and scheduled care visits.",
-    primaryKeyword: "indoor plants Lahore",
+    primaryKeyword: "office plants Lahore",
     keywords: [
       "indoor plants Lahore",
       "office plants Lahore",
@@ -1407,8 +1412,10 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "garden-accessories-lahore",
-    title: "Garden Accessories in Lahore: Pots & Tools",
-    h1: "Garden Accessories in Lahore",
+    // SEO 2026-12-04: pots/planters and fertiliser now have their own pages;
+    // this page leads on tools (Semrush PK: garden tools 1K, KD 12).
+    title: "Garden Tools & Accessories in Lahore",
+    h1: "Garden Tools and Accessories in Lahore",
     eyebrow: "Pots, tools and plant care",
     description:
       "Garden accessories in Lahore: plant pots and planters, gardening tools, potting mix, compost, fertiliser and plant-care products, with advice from GardenPlus gardeners.",
@@ -1474,6 +1481,210 @@ const existingServicePages: SeoServicePage[] = [
         question: "Do you plant and place the pots as well?",
         answer:
           "Yes. GardenPlus gardeners can pot up plants, place planters and set a watering routine during a planting visit or as part of regular mali visits.",
+      },
+    ],
+  },
+  // SEO 2026-12-04 (Semrush PK): service and supply searches with demand
+  // and no GardenPlus page: tuff tiles 2.4K + tuff tile design 1.3K;
+  // planters 1.9K, flower pot 1.6K, clay pot 1.3K, plant pots 1K;
+  // fertilizer 4.4K, compost 1.6K, organic fertilizer 1.3K, vermicompost
+  // 1.3K, npk fertilizer 1K, plant fertilizer 880.
+  {
+    slug: "tuff-tiles-lahore",
+    title: "Tuff Tiles in Lahore: Designs & Installation",
+    h1: "Tuff Tiles and Paver Installation in Lahore",
+    eyebrow: "Paving",
+    description:
+      "Tuff tiles and concrete pavers laid for driveways, garden paths, patios, car porches and society roads in Lahore, on a compacted base with proper falls so they stay level through the monsoon.",
+    metaDescription:
+      "Tuff tile installation in Lahore by GardenPlus: driveways, car porches, paths and patios in zigzag, I-shape, hexagon and herringbone designs, laid on a compacted base with drainage falls.",
+    primaryKeyword: "tuff tiles Lahore",
+    keywords: [
+      "tuff tiles",
+      "tuff tiles Lahore",
+      "tuff tile design",
+      "tuff tiles price in Lahore",
+      "pavers Lahore",
+      "interlocking tiles Lahore",
+      "driveway tiles Lahore",
+    ],
+    image: "/gardenplus-work/civil-works.jpg",
+    imageAlt: "GardenPlus paved courtyard with grass-joint grid detailing",
+    intro: [
+      "Tuff tiles fail for one reason more than any other: the base. Laid straight onto loose soil or a thin layer of sand, they sink, rock and grow weeds after the first monsoon. Laid on a compacted sub-base with edge restraints and falls, they last for years.",
+      "GardenPlus lays tuff tiles and concrete pavers as part of its hardscaping work: driveways and car porches that take vehicle weight, garden paths and patios, poolside areas, and roads and walkways in housing societies and commercial grounds.",
+      "Design matters as much as strength. Zigzag (wavy) and I-shape tiles interlock well for driveways, hexagon and cobble shapes suit paths and patios, and two colours in a border or herringbone pattern make a large area look finished rather than plain.",
+    ],
+    deliverables: [
+      "Site levels, excavation and compacted sub-base",
+      "Edge restraints and kerbs so tiles do not spread",
+      "Drainage falls and channels away from the house",
+      "Tuff tiles or pavers in zigzag, I-shape, hexagon, cobble or herringbone patterns",
+      "Sand-filled joints and plate compaction",
+      "Grass-joint and permeable paving where water needs to soak in",
+    ],
+    process: [
+      "Measure the area and check levels, drainage and vehicle use",
+      "Agree tile type, thickness, colours and pattern",
+      "Excavate, lay and compact the sub-base",
+      "Lay tiles, fill joints and compact",
+      "Clean, check falls and hand over",
+    ],
+    areas: [
+      "DHA Lahore",
+      "Bahria Town Lahore",
+      "Gulberg",
+      "Model Town",
+      "Johar Town",
+      "Bedian Road",
+    ],
+    faqs: [
+      {
+        question: "Which tuff tile thickness is right for a driveway?",
+        answer:
+          "Driveways and car porches need thicker tiles (commonly 80 mm) on a well-compacted base. Garden paths and patios that only take foot traffic can use thinner tiles (around 60 mm).",
+      },
+      {
+        question: "What is the price of tuff tiles in Lahore?",
+        answer:
+          "It depends on the tile thickness, shape and colour, the area and how much base preparation the site needs. GardenPlus quotes per square foot after measuring, with the base work included.",
+      },
+      {
+        question: "Which tuff tile design looks best?",
+        answer:
+          "Zigzag and I-shape tiles interlock well for driveways; hexagon and cobble shapes suit paths and patios. A contrasting border or a herringbone pattern makes larger areas look finished.",
+      },
+      {
+        question: "Why do tuff tiles sink after the monsoon?",
+        answer:
+          "Usually because the base was not compacted, there were no edge restraints, or water had nowhere to drain. Re-laying on a proper sub-base with falls fixes it.",
+      },
+    ],
+  },
+  {
+    slug: "plant-pots-planters-lahore",
+    title: "Plant Pots & Planters in Lahore",
+    h1: "Plant Pots and Planters in Lahore",
+    eyebrow: "Pots and planters",
+    description:
+      "Plant pots and planters for homes, rooftops and offices in Lahore: fibreglass, cement, clay, ceramic and plastic pots, hanging pots and large planters, matched to the plant and the spot.",
+    metaDescription:
+      "Plant pots and planters in Lahore from GardenPlus: fibreglass, cement, clay (terracotta), ceramic, plastic and hanging pots for indoor plants, rooftops and entrances. Ask for sizes and rates.",
+    primaryKeyword: "plant pots Lahore",
+    keywords: [
+      "planters",
+      "plant pots",
+      "flower pot",
+      "clay pot",
+      "plant pots price in Pakistan",
+      "fiber pots Lahore",
+      "plastic pots",
+      "indoor plant pots",
+      "hanging pots",
+    ],
+    image: photos.pottedPlants,
+    intro: [
+      "The pot decides how hot the roots get, how fast the soil dries out and whether monsoon rain drains away. In Lahore's summer that difference is the difference between a plant that thrives and one that cooks.",
+      "GardenPlus supplies pots and planters for homes, rooftops, verandahs, offices and entrances, and can pot up and place the plants as well. Ask on WhatsApp for current sizes, finishes and rates.",
+    ],
+    deliverables: [
+      "Fibreglass planters: light, insulating and good for rooftops",
+      "Cement and concrete planters for entrances and large plants",
+      "Clay (terracotta) pots for herbs, succulents and flowering plants",
+      "Ceramic and glazed pots for indoor plants",
+      "Plastic grow pots and nursery pots",
+      "Hanging pots and wall planters for balconies",
+    ],
+    process: [
+      "Tell us the plant, the spot and the look you want",
+      "We suggest material, size and drainage",
+      "Confirm stock and rates on WhatsApp",
+      "Potting and placement by our gardeners if you need it",
+    ],
+    areas: ["Lahore", "DHA Lahore", "Bahria Town Lahore", "Gulberg", "Model Town", "Johar Town"],
+    faqs: [
+      {
+        question: "Which pots are best for a rooftop in Lahore?",
+        answer:
+          "Light-coloured fibreglass or thick cement planters. They keep roots cooler than thin dark plastic and fibreglass keeps the weight down on a roof slab. Every pot needs a drainage hole.",
+      },
+      {
+        question: "Are clay pots good for indoor plants?",
+        answer:
+          "Clay breathes and dries out faster, which suits succulents, herbs and plants that hate wet roots. For plants that like steady moisture, glazed ceramic or plastic inside a decorative pot works better.",
+      },
+      {
+        question: "What is the price of plant pots in Pakistan?",
+        answer:
+          "It depends on material, size and finish. Send the sizes and number you need on WhatsApp and GardenPlus will reply with current rates.",
+      },
+      {
+        question: "What size pot does a plant need?",
+        answer:
+          "Choose a pot 5–8 cm wider than the root ball for small plants, and a large container for trees, palms and climbers on a roof. Too large a pot stays wet and can rot the roots.",
+      },
+    ],
+  },
+  {
+    slug: "fertilizer-compost-lahore",
+    title: "Fertilizer, Compost & Potting Soil in Lahore",
+    h1: "Fertilizer, Compost and Potting Soil in Lahore",
+    eyebrow: "Plant feeding",
+    description:
+      "Plant fertilisers, compost, vermicompost, organic manure and potting mix for gardens, lawns and pots in Lahore, with advice on what to use and when from GardenPlus gardeners.",
+    metaDescription:
+      "Fertilizer and compost for plants in Lahore: organic fertiliser, vermicompost, compost, NPK and lawn feed, plus potting soil, with advice on when and how much to use from GardenPlus.",
+    primaryKeyword: "fertilizer for plants Lahore",
+    keywords: [
+      "fertilizer for plants",
+      "organic fertilizer",
+      "vermicompost",
+      "compost",
+      "npk fertilizer",
+      "plant fertilizer",
+      "potting soil Lahore",
+      "vermicompost price in Pakistan",
+    ],
+    image: photos.plantingFlowers,
+    intro: [
+      "Most garden plants in Lahore are either starved or overfed. Sandy, alkaline soils lose nutrients fast, but heavy doses of chemical fertiliser in summer burn roots and push leaves at the expense of flowers.",
+      "GardenPlus supplies the feeds its own gardeners use, with advice on the right product and timing for lawns, flowering plants, trees and pots. Ask on WhatsApp for current stock and rates.",
+    ],
+    deliverables: [
+      "Compost and well-rotted organic manure for soil preparation",
+      "Vermicompost for pots, flower beds and kitchen gardens",
+      "Balanced NPK feeds for lawns, flowers and shrubs",
+      "Lawn feeds for spring and autumn",
+      "Potting mix and garden soil for pots and new beds",
+      "Feeding plans for lawns and gardens as part of maintenance",
+    ],
+    process: [
+      "Tell us the plants, lawn or pots you want to feed",
+      "We suggest the product, amount and timing",
+      "Confirm stock and rates on WhatsApp",
+      "Application by our gardeners during a visit if you prefer",
+    ],
+    areas: ["Lahore", "DHA Lahore", "Bahria Town Lahore", "Gulberg", "Model Town", "Johar Town"],
+    faqs: [
+      {
+        question: "Which fertilizer is best for plants in pots?",
+        answer:
+          "A light, regular feed works better than heavy doses. Mix vermicompost or compost into the potting mix, then use a balanced liquid or slow-release feed every few weeks in the growing season.",
+      },
+      {
+        question: "When should I fertilise my garden in Lahore?",
+        answer:
+          "Feed lawns and most plants in spring (February to March) and autumn (September to October), lightly in summer, and hardly at all in mid-winter. Always water before and after granular feeds.",
+      },
+      {
+        question: "Is vermicompost better than chemical fertiliser?",
+        answer:
+          "They do different jobs. Vermicompost and compost improve the soil and feed gently; chemical NPK gives a fast boost. Most gardens do best with organic matter as the base and small doses of NPK when plants are growing.",
+      },
+      {
+        question: "What is the price of vermicompost in Pakistan?",
+        answer:
+          "It depends on the quantity and bag size. Send what you need on WhatsApp and GardenPlus will reply with current rates.",
       },
     ],
   },
@@ -1556,15 +1767,19 @@ const coreServiceSeo: Record<
     primaryKeyword: "plant nursery Lahore",
   },
   "water-bodies-water-play": {
-    title: "Water Features & Fountains in Lahore",
-    h1: "Water Features and Fountains in Lahore",
+    // SEO 2026-12-04 (Semrush PK): fountain 2.4K, water fountain 590,
+    // garden fountains 140.
+    title: "Garden Fountains & Water Features in Lahore",
+    h1: "Garden Fountains and Water Features in Lahore",
     metaDescription:
       "Fountains, cascades, waterfalls and ponds for Lahore gardens, with pumps, filtration, aeration and plumbing planned so the feature stays clean and running.",
     primaryKeyword: "water features Lahore",
   },
   "irrigation-systems": {
-    title: "Drip & Sprinkler Irrigation in Lahore",
-    h1: "Drip and Sprinkler Irrigation Systems",
+    // SEO 2026-12-04 (Semrush PK): irrigation 3.6K, sprinklers 1K, drip
+    // irrigation 880, drip irrigation system 590, irrigation system 390.
+    title: "Irrigation Systems in Lahore: Drip & Sprinklers",
+    h1: "Irrigation Systems: Drip and Sprinkler Irrigation",
     metaDescription:
       "Automated drip and sprinkler irrigation designed and installed in Lahore and across Pakistan: pipelines, valves, controllers, pumps and zoning for gardens and grounds.",
     primaryKeyword: "drip irrigation installation Lahore",
@@ -1648,7 +1863,10 @@ const shortLabels: Record<string, string> = {
   "mali-gardener-service-lahore": "Mali & Gardener Service",
   "tree-plantation-lahore": "Tree Plantation",
   "garden-hose-pipes-watering-lahore": "Garden Pipes & Watering",
-  "garden-accessories-lahore": "Garden Accessories",
+  "garden-accessories-lahore": "Garden Tools & Accessories",
+  "tuff-tiles-lahore": "Tuff Tiles",
+  "plant-pots-planters-lahore": "Plant Pots & Planters",
+  "fertilizer-compost-lahore": "Fertilizer & Compost",
 };
 
 export const seoServicePageLinks = seoServicePages.map((page) => ({

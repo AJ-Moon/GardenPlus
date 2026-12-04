@@ -41,20 +41,31 @@ export const popularServiceLinks: ServiceLink[] = [
     name: "Plant nursery & plant delivery",
     href: "/services/plant-supply-lahore",
   },
+  { name: "Plants for Lahore gardens", href: "/plants" },
+  { name: "Indoor plants", href: "/plants/indoor-plants" },
+  { name: "Palm trees", href: "/plants/palms" },
+  { name: "Shade & flowering trees", href: "/plants/trees" },
+  { name: "Fruit plants", href: "/plants/fruit-plants" },
   { name: "Tree plantation", href: "/services/tree-plantation-lahore" },
+  { name: "Plant pots & planters", href: "/services/plant-pots-planters-lahore" },
   {
-    name: "Pots, planters & garden accessories",
+    name: "Fertilizer & compost",
+    href: "/services/fertilizer-compost-lahore",
+  },
+  {
+    name: "Garden tools & accessories",
     href: "/services/garden-accessories-lahore",
   },
-  { name: "Indoor plants", href: "/services/indoor-plants-office-lahore" },
+  {
+    name: "Office plants & plant care",
+    href: "/services/indoor-plants-office-lahore",
+  },
   { name: "Artificial grass", href: "/services/artificial-grass-pakistan" },
   { name: "Vertical gardens", href: "/services/vertical-gardens-pakistan" },
   { name: "Rooftop gardens", href: "/services/rooftop-garden-lahore" },
   { name: "Kitchen gardens", href: "/services/kitchen-gardening-lahore" },
-  {
-    name: "Hardscaping & tuff tiles",
-    href: "/services/hardscaping-lahore",
-  },
+  { name: "Hardscaping & paving", href: "/services/hardscaping-lahore" },
+  { name: "Tuff tiles", href: "/services/tuff-tiles-lahore" },
   {
     name: "Fountains & water features",
     href: "/services/water-features-fountains-lahore",
@@ -69,4 +80,8 @@ export const popularServiceLinks: ServiceLink[] = [
     href: "/services/commercial-landscaping-pakistan",
   },
   { name: "Landscaping cost in Lahore", href: "/landscaping-cost-lahore" },
+  {
+    name: "Landscaping for overseas Pakistanis",
+    href: "/landscaping-for-overseas-pakistanis",
+  },
 ];

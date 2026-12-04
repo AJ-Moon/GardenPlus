@@ -4,6 +4,7 @@ import { posts } from "@/lib/blog";
 import { seoServicePages } from "@/lib/seo-service-pages";
 import { seoLocations } from "@/lib/seo-locations";
 import { landscapeServices } from "@/lib/services";
+import { plantCategories, plantPath, plants } from "@/lib/plants";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const contentUpdated = new Date("2026-09-15");
@@ -32,6 +33,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/about", priority: 0.7, changeFrequency: "yearly" as const },
     { path: "/clients", priority: 0.6, changeFrequency: "monthly" as const },
     { path: "/blog", priority: 0.6, changeFrequency: "weekly" as const },
+    { path: "/plants", priority: 0.85, changeFrequency: "monthly" as const },
+    {
+      path: "/landscaping-for-overseas-pakistanis",
+      priority: 0.7,
+      changeFrequency: "monthly" as const,
+    },
     // SEO 2026-11-26: /llms.txt and /llms-full.txt are no longer listed here.
     // They are plain-text files for AI crawlers (still served and still
     // allowed in robots.txt), not pages for Google's index; Search Console
@@ -41,8 +48,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Pages whose content or titles changed after the site-wide date above.
   const serviceKeywordUpdate = new Date("2026-11-30");
   const updatedOn: Record<string, Date> = {
-    "": serviceKeywordUpdate,
-    "/services": serviceKeywordUpdate,
+    "": new Date("2026-12-04"),
+    "/services": new Date("2026-12-04"),
     "/landscaping-lahore": serviceKeywordUpdate,
     "/landscaping-pakistan": serviceKeywordUpdate,
     "/landscaping-cost-lahore": new Date("2026-11-26"),
@@ -52,11 +59,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services/mali-gardener-service-lahore": serviceKeywordUpdate,
     "/services/tree-plantation-lahore": serviceKeywordUpdate,
     "/services/garden-hose-pipes-watering-lahore": serviceKeywordUpdate,
-    "/services/garden-accessories-lahore": serviceKeywordUpdate,
     "/services/plant-supply-lahore": serviceKeywordUpdate,
-    "/services/irrigation-systems-pakistan": serviceKeywordUpdate,
+    "/services/irrigation-systems-pakistan": new Date("2026-12-04"),
     "/services/lawn-grass-installation-lahore": serviceKeywordUpdate,
     "/services/hardscaping-lahore": serviceKeywordUpdate,
+    "/plants": new Date("2026-12-04"),
+    "/landscaping-for-overseas-pakistanis": new Date("2026-12-04"),
+    "/services/tuff-tiles-lahore": new Date("2026-12-04"),
+    "/services/plant-pots-planters-lahore": new Date("2026-12-04"),
+    "/services/fertilizer-compost-lahore": new Date("2026-12-04"),
+    "/services/garden-accessories-lahore": new Date("2026-12-04"),
+    "/services/tree-pruning-lahore": new Date("2026-12-04"),
+    "/services/water-features-fountains-lahore": new Date("2026-12-04"),
   };
 
   return [
@@ -85,6 +99,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.85,
       };
     }),
+    // SEO 2026-12-04: plant catalogue (categories and plant guides).
+    ...plantCategories.map((category) => ({
+      url: `${siteConfig.url}/plants/${category.slug}`,
+      lastModified: new Date("2026-12-04"),
+      changeFrequency: "monthly" as const,
+      priority: 0.75,
+    })),
+    ...plants.map((plant) => ({
+      url: `${siteConfig.url}${plantPath(plant)}`,
+      lastModified: new Date("2026-12-04"),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
     ...seoLocations.map((location) => ({
       url: `${siteConfig.url}/landscaping/${location.slug}`,
       // SEO 2026-11-30: all location pages changed (breadcrumb, hub link);
