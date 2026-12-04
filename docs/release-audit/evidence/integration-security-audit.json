@@ -1,0 +1,18 @@
+{
+  "registry": "https://registry.npmjs.org",
+  "sourceCommit": "9fa20cbe7cded511acec779f249298e82b12170a",
+  "node": "v24.11.1",
+  "next": "16.5.0",
+  "zod": "4.6.7",
+  "vulnerabilities": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "productionBuild": "passed",
+  "lint": "passed",
+  "typecheck": "passed"
+}

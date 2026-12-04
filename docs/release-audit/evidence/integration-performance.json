@@ -1,0 +1,470 @@
+{
+  "runs": {
+    "reference": [
+      {
+        "path": "/",
+        "run": 1,
+        "mode": "mobile",
+        "status": 200,
+        "lcpMs": 1612,
+        "lcpElement": "P",
+        "cls": 0,
+        "blockingMs": 319,
+        "ttfbMs": 411,
+        "htmlTransfer": 38185,
+        "jsTransfer": 203741,
+        "totalTransfer": 500436,
+        "imageTransfer": 73826,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 64
+      },
+      {
+        "path": "/",
+        "run": 2,
+        "mode": "mobile",
+        "status": 200,
+        "lcpMs": 1092,
+        "lcpElement": "P",
+        "cls": 0,
+        "blockingMs": 133,
+        "ttfbMs": 154,
+        "htmlTransfer": 38185,
+        "jsTransfer": 203741,
+        "totalTransfer": 500436,
+        "imageTransfer": 73826,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 48
+      },
+      {
+        "path": "/",
+        "run": 3,
+        "mode": "mobile",
+        "status": 200,
+        "lcpMs": 992,
+        "lcpElement": "P",
+        "cls": 0,
+        "blockingMs": 69,
+        "ttfbMs": 154,
+        "htmlTransfer": 38185,
+        "jsTransfer": 203741,
+        "totalTransfer": 500436,
+        "imageTransfer": 73826,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 55
+      },
+      {
+        "path": "/",
+        "run": 1,
+        "mode": "desktop",
+        "status": 200,
+        "lcpMs": 988,
+        "lcpElement": "P",
+        "cls": 0.0028,
+        "blockingMs": 119,
+        "ttfbMs": 156,
+        "htmlTransfer": 38185,
+        "jsTransfer": 203741,
+        "totalTransfer": 771300,
+        "imageTransfer": 189524,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 77
+      },
+      {
+        "path": "/",
+        "run": 2,
+        "mode": "desktop",
+        "status": 200,
+        "lcpMs": 1060,
+        "lcpElement": "P",
+        "cls": 0.0028,
+        "blockingMs": 160,
+        "ttfbMs": 165,
+        "htmlTransfer": 38185,
+        "jsTransfer": 203741,
+        "totalTransfer": 771300,
+        "imageTransfer": 189524,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 53
+      },
+      {
+        "path": "/",
+        "run": 3,
+        "mode": "desktop",
+        "status": 200,
+        "lcpMs": 1244,
+        "lcpElement": "P",
+        "cls": 0.0028,
+        "blockingMs": 489,
+        "ttfbMs": 158,
+        "htmlTransfer": 38185,
+        "jsTransfer": 203741,
+        "totalTransfer": 771300,
+        "imageTransfer": 189524,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 212
+      }
+    ],
+    "after": [
+      {
+        "path": "/",
+        "run": 1,
+        "mode": "mobile",
+        "status": 200,
+        "lcpMs": 1484,
+        "lcpElement": "P",
+        "cls": 0,
+        "blockingMs": 221,
+        "ttfbMs": 418,
+        "htmlTransfer": 39584,
+        "jsTransfer": 204028,
+        "totalTransfer": 502393,
+        "imageTransfer": 73826,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 50
+      },
+      {
+        "path": "/",
+        "run": 2,
+        "mode": "mobile",
+        "status": 200,
+        "lcpMs": 1052,
+        "lcpElement": "P",
+        "cls": 0.0028,
+        "blockingMs": 224,
+        "ttfbMs": 154,
+        "htmlTransfer": 39584,
+        "jsTransfer": 204028,
+        "totalTransfer": 502393,
+        "imageTransfer": 73826,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 139
+      },
+      {
+        "path": "/",
+        "run": 3,
+        "mode": "mobile",
+        "status": 200,
+        "lcpMs": 1468,
+        "lcpElement": "P",
+        "cls": 0,
+        "blockingMs": 405,
+        "ttfbMs": 160,
+        "htmlTransfer": 39584,
+        "jsTransfer": 204028,
+        "totalTransfer": 502393,
+        "imageTransfer": 73826,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 142
+      },
+      {
+        "path": "/",
+        "run": 1,
+        "mode": "desktop",
+        "status": 200,
+        "lcpMs": 1176,
+        "lcpElement": "P",
+        "cls": 0.0028,
+        "blockingMs": 203,
+        "ttfbMs": 159,
+        "htmlTransfer": 39584,
+        "jsTransfer": 204028,
+        "totalTransfer": 773257,
+        "imageTransfer": 189524,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 239
+      },
+      {
+        "path": "/",
+        "run": 2,
+        "mode": "desktop",
+        "status": 200,
+        "lcpMs": 1116,
+        "lcpElement": "P",
+        "cls": 0.0028,
+        "blockingMs": 172,
+        "ttfbMs": 161,
+        "htmlTransfer": 39584,
+        "jsTransfer": 204028,
+        "totalTransfer": 773257,
+        "imageTransfer": 189524,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 53
+      },
+      {
+        "path": "/",
+        "run": 3,
+        "mode": "desktop",
+        "status": 200,
+        "lcpMs": 1096,
+        "lcpElement": "P",
+        "cls": 0.0028,
+        "blockingMs": 127,
+        "ttfbMs": 155,
+        "htmlTransfer": 39584,
+        "jsTransfer": 204028,
+        "totalTransfer": 773257,
+        "imageTransfer": 189524,
+        "videoTransfer": 0,
+        "fontTransfer": 86808,
+        "lazyGarden": false,
+        "lazyReel": false,
+        "syntheticClickToSecondFrameMs": 53
+      }
+    ]
+  },
+  "startupTrace": {
+    "before": {
+      "label": "before",
+      "renderer": true,
+      "events": 1955,
+      "scopes": {
+        "RunTask": 0,
+        "EvaluateScript": 106,
+        "FunctionCall": 295,
+        "ParseHTML": 76,
+        "UpdateLayoutTree": 231,
+        "Layout": 193,
+        "Paint": 31,
+        "AnimationFrame": 0
+      },
+      "longTasks": [],
+      "resources": [
+        {
+          "name": "media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+          "bytes": 48732
+        },
+        {
+          "name": "media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2",
+          "bytes": 38076
+        },
+        {
+          "name": "chunks/16_ypgbu7puns.css",
+          "bytes": 1415
+        },
+        {
+          "name": "chunks/34j88fwma3_zk.css",
+          "bytes": 23171
+        },
+        {
+          "name": "chunks/1e08s249kb342.css",
+          "bytes": 1496
+        },
+        {
+          "name": "chunks/0a1lopogkrjst.css",
+          "bytes": 3068
+        },
+        {
+          "name": "chunks/1esg_urd4ytli.css",
+          "bytes": 4417
+        },
+        {
+          "name": "chunks/0r7y2vdw5ly14.js",
+          "bytes": 4350
+        },
+        {
+          "name": "chunks/1xucwbih0mtfa.js",
+          "bytes": 8501
+        },
+        {
+          "name": "chunks/turbopack-27u243h3tbor7.js",
+          "bytes": 4911
+        },
+        {
+          "name": "chunks/12zzghlqdi8c5.js",
+          "bytes": 3815
+        },
+        {
+          "name": "chunks/1qtd6kq448k2e.js",
+          "bytes": 10536
+        },
+        {
+          "name": "chunks/3uqfs0k_q2ft5.js",
+          "bytes": 5921
+        },
+        {
+          "name": "chunks/2xqgmn_vmo6lv.js",
+          "bytes": 45638
+        },
+        {
+          "name": "chunks/1wxbrda6wu7oj.js",
+          "bytes": 37123
+        },
+        {
+          "name": "chunks/4172ssl2kzr-4.js",
+          "bytes": 72241
+        },
+        {
+          "name": "chunks/37c9kkjhpa4wf.js",
+          "bytes": 10705
+        },
+        {
+          "name": "_next/image?url=%2Fgardenplus-work%2Fcreative%2Fhero-portrait.webp&w=640&q=75",
+          "bytes": 61334
+        },
+        {
+          "name": "_next/image?url=%2Fgardenplus-work%2Fcreative%2Fresidential-garden.webp&w=384&q=75",
+          "bytes": 23792
+        },
+        {
+          "name": "_next/image?url=%2Fgardenplus-work%2Fcreative%2Fcommercial-concept.webp&w=384&q=75",
+          "bytes": 24220
+        },
+        {
+          "name": "_next/image?url=%2Fgardenplus-work%2Fwater-bodies.jpg&w=384&q=75",
+          "bytes": 25814
+        },
+        {
+          "name": "127.0.0.1:4190/icon.svg",
+          "bytes": 858
+        },
+        {
+          "name": "127.0.0.1:4190/icon-light-32x32.png",
+          "bytes": 2117
+        }
+      ]
+    },
+    "after": {
+      "label": "after",
+      "renderer": true,
+      "events": 2177,
+      "scopes": {
+        "RunTask": 0,
+        "EvaluateScript": 81,
+        "FunctionCall": 161,
+        "ParseHTML": 41,
+        "UpdateLayoutTree": 141,
+        "Layout": 131,
+        "Paint": 26,
+        "AnimationFrame": 0
+      },
+      "longTasks": [],
+      "resources": [
+        {
+          "name": "media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+          "bytes": 48732
+        },
+        {
+          "name": "chunks/16_ypgbu7puns.css",
+          "bytes": 1415
+        },
+        {
+          "name": "chunks/1uxvnh2dzjjwe.css",
+          "bytes": 1626
+        },
+        {
+          "name": "chunks/3g3x60c4b6q_d.css",
+          "bytes": 23291
+        },
+        {
+          "name": "media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2",
+          "bytes": 38076
+        },
+        {
+          "name": "chunks/0a1lopogkrjst.css",
+          "bytes": 3068
+        },
+        {
+          "name": "chunks/23nrc8ithf32s.css",
+          "bytes": 4438
+        },
+        {
+          "name": "chunks/0r7y2vdw5ly14.js",
+          "bytes": 4350
+        },
+        {
+          "name": "chunks/1xucwbih0mtfa.js",
+          "bytes": 8501
+        },
+        {
+          "name": "chunks/turbopack-27u243h3tbor7.js",
+          "bytes": 4911
+        },
+        {
+          "name": "chunks/10gl4w1dphy88.js",
+          "bytes": 10888
+        },
+        {
+          "name": "chunks/2xqgmn_vmo6lv.js",
+          "bytes": 45638
+        },
+        {
+          "name": "chunks/4172ssl2kzr-4.js",
+          "bytes": 72241
+        },
+        {
+          "name": "chunks/12zzghlqdi8c5.js",
+          "bytes": 3815
+        },
+        {
+          "name": "chunks/2pf2aygu-viq1.js",
+          "bytes": 5980
+        },
+        {
+          "name": "chunks/3k7b0psvz1uwf.js",
+          "bytes": 10574
+        },
+        {
+          "name": "chunks/1pbzlab8tvvno.js",
+          "bytes": 37130
+        },
+        {
+          "name": "_next/image?url=%2Fgardenplus-work%2Fcreative%2Fhero-portrait.webp&w=640&q=75",
+          "bytes": 61334
+        },
+        {
+          "name": "_next/image?url=%2Fgardenplus-work%2Fcreative%2Fresidential-garden.webp&w=384&q=75",
+          "bytes": 23792
+        },
+        {
+          "name": "_next/image?url=%2Fgardenplus-work%2Fwater-bodies.jpg&w=384&q=75",
+          "bytes": 25814
+        },
+        {
+          "name": "_next/image?url=%2Fgardenplus-work%2Fcreative%2Fcommercial-concept.webp&w=384&q=75",
+          "bytes": 24220
+        },
+        {
+          "name": "127.0.0.1:4191/icon.svg",
+          "bytes": 858
+        },
+        {
+          "name": "127.0.0.1:4191/icon-light-32x32.png",
+          "bytes": 2117
+        }
+      ]
+    }
+  }
+}

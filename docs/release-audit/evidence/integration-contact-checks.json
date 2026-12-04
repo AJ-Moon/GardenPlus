@@ -1,0 +1,63 @@
+{
+  "checks": [
+    "Desktop navigation, hero control and homepage quote/collection destinations",
+    "Mobile navigation Escape/focus and 11 page/category paths including Shop and service specifics",
+    "Unconfigured provider 503, private editable WhatsApp draft, validation, honeypot, cross-site guard, request cap and click-only analytics",
+    "JavaScript-free mobile navigation, contact routes and Living Garden links; without IntersectionObserver copy stays visible",
+    "Simulated provider acceptance, pending guard, reused idempotency key, safe HTML and plain-text payload, and invalid/failure fallback"
+  ],
+  "mock": [
+    {
+      "marker": "ok",
+      "duplicate": false,
+      "keyPresent": true,
+      "replyMatches": true,
+      "destinationMatches": true,
+      "hasFrom": true,
+      "sanitizedHtml": true,
+      "plainText": true
+    },
+    {
+      "marker": "ok",
+      "duplicate": false,
+      "keyPresent": true,
+      "replyMatches": true,
+      "destinationMatches": true,
+      "hasFrom": true,
+      "sanitizedHtml": true,
+      "plainText": true
+    },
+    {
+      "marker": "ok",
+      "duplicate": true,
+      "keyPresent": true,
+      "replyMatches": true,
+      "destinationMatches": true,
+      "hasFrom": true,
+      "sanitizedHtml": true,
+      "plainText": true
+    },
+    {
+      "marker": "error",
+      "duplicate": false,
+      "keyPresent": false,
+      "replyMatches": true,
+      "destinationMatches": true,
+      "hasFrom": true,
+      "sanitizedHtml": true,
+      "plainText": true
+    },
+    {
+      "marker": "no-receipt",
+      "duplicate": false,
+      "keyPresent": false,
+      "replyMatches": true,
+      "destinationMatches": true,
+      "hasFrom": true,
+      "sanitizedHtml": true,
+      "plainText": true
+    }
+  ],
+  "emailDelivery": "unverified",
+  "whatsAppMessageSent": false
+}

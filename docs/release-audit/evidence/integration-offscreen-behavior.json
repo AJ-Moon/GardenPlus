@@ -1,0 +1,15 @@
+[
+  {
+    "name": "preserved",
+    "initialSlide": "Show slide 1",
+    "after7200msOffscreen": "Show slide 2",
+    "marqueeOffscreen": "running"
+  },
+  {
+    "name": "integrated",
+    "initialSlide": "Show slide 1",
+    "after7200msOffscreen": "Show slide 1",
+    "marqueeOffscreen": "paused",
+    "resumedWhenVisible": "Show slide 2"
+  }
+]

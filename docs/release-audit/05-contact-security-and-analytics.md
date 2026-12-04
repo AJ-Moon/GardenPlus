@@ -1,5 +1,7 @@
 # Contact, security and analytics
 
+Historical baseline and earlier candidate evidence. [See the final integration](06-final-integration.md).
+
 ## Contact and WhatsApp
 
 The production business number remains `+92 300 8450025`. The browser checks covered the desktop quote link, mobile navigation and ten general, Shop and service-specific inquiry entry points. The Shop inquiry uses the same dialog and number, with Pots and planters selected. Drafts contain the requested service and a website source marker. A WhatsApp click and a dialog opening are distinct analytics events, and neither confirms a message was sent or received.

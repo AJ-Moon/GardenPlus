@@ -1,5 +1,7 @@
 # Search regression
 
+Historical baseline and earlier candidate evidence. [See the final integration](06-final-integration.md).
+
 The original Git baseline was `6202289d43b4f38484d2c0704fbda7572fa401a0`. The original locally built commit, the initial live response and the release candidate were crawled using the 83 URLs in [the original SEO inventory](../site-audit/02-routes-and-seo.md). A later live crawl captured the expanded 132-URL release and is reported separately below. Live checks were GET and HEAD requests to publicly accessible pages.
 
 | Search signal | Result |

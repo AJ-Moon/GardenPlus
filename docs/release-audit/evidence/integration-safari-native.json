@@ -1,0 +1,13 @@
+{
+  "browser": "Apple Safari 17.5 on macOS 14.5",
+  "method": "Native browser UI, local integrated build",
+  "routeChecks": [
+    "Opened Plants and followed Palms to the Areca Palm information page",
+    "Opened Shop and verified the Pots and planters inquiry and the WhatsApp draft destination",
+    "Panned Living Garden using the right arrow",
+    "Switched to Night and back to Day at the settled slider position of 776",
+    "Entered fullscreen and returned to the page using Escape"
+  ],
+  "automationNotes": "Safari WebDriver was disabled in the browser settings. Settings were left as they were. Selective native desktop UI checks were performed instead.",
+  "physicalDeviceChecksRemaining": ["iOS Safari swipe gestures", "iOS native portrait video autoplay and inline playback", "iOS fullscreen behavior"]
+}

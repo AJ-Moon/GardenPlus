@@ -1,0 +1,303 @@
+{
+  "audited_old_route_count": 132,
+  "current_live_routes": 132,
+  "candidate_sitemap_routes": 132,
+  "total_candidate_public_content": 133,
+  "restored_from_older_candidate": 49,
+  "new_since_previous_audit": [],
+  "no_longer_in_live_sitemap": [],
+  "missing_candidate_sitemap": [],
+  "candidate_sitemap_extras": [],
+  "sitemap_image_or_lastmod_differences": [],
+  "seo_field_differences": [],
+  "unresolved_internal_links": [],
+  "important_copy_or_heading_review": {
+    "/": {
+      "missing_original_headings": [],
+      "missing_original_paragraphs": [
+        "About Us",
+        "What We Do",
+        "Gulberg Office: 22, 2nd Floor, Center Point Plaza, Main Boulevard, Gulberg, Lahore.",
+        "Mustafa Abad: Half Km Main Canal Road, Mustafa Abad, Ferozepur Road, Near Toll Plaza & Barki Road, Lahore.",
+        "Our Work"
+      ],
+      "added_paragraphs": [
+        "Every space has green potential.",
+        "From a private garden to a commercial development, find the landscaping service that suits your space.",
+        "Residential gardens",
+        "Design, planting and outdoor living for your home.",
+        "Commercial landscapes",
+        "Welcoming outdoor spaces for offices and businesses.",
+        "Farmhouse landscaping",
+        "Water, planting and paths for larger grounds.",
+        "About GardenPlus",
+        "The GardenPlus experience",
+        "Step into a living garden.",
+        "Explore how flowing water, stone paths and layered planting bring an outdoor space together. Drag or swipe to look around.",
+        "Illustrated garden and lighting concept inspired by the GardenPlus media archive.",
+        "From the first idea to ongoing care",
+        "Hard & Semi-Hard Landscaping",
+        "Landscape layouts, paving patterns, material specifications, and related hardscape work.",
+        "Gulberg Office 22, 2nd Floor, Center Point Plaza, Main Boulevard, Gulberg, Lahore.",
+        "Mustafa Abad Half Km Main Canal Road, Mustafa Abad, Ferozepur Road, Near Toll Plaza & Barki Road, Lahore.",
+        "Beauty in the details.",
+        "A closer look at the planting, stonework and spaces that bring a garden together.",
+        "Online shop coming soon",
+        "The GardenPlus Collection",
+        "Contemporary fibreglass pots and planters for gardens, courtyards and terraces."
+      ]
+    }
+  },
+  "utilities": {
+    "/robots.txt": {
+      "live": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 145,
+        "digest": "f5d9003a39a92819"
+      },
+      "candidate": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/plain",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 145,
+        "digest": "f5d9003a39a92819"
+      }
+    },
+    "/llms.txt": {
+      "live": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\", <https://gardenplus.pk/llms-full.txt>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        "bytes": 12731,
+        "digest": "b70c227ab3f0ff5d"
+      },
+      "candidate": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 12731,
+        "digest": "b70c227ab3f0ff5d"
+      }
+    },
+    "/llms-full.txt": {
+      "live": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\", <https://gardenplus.pk/llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 15817,
+        "digest": "e19311c56daaf132"
+      },
+      "candidate": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 15817,
+        "digest": "e19311c56daaf132"
+      }
+    },
+    "/f49bdd1098dfab5e6d83e3d9c2ede3ba.txt": {
+      "live": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/plain; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 32,
+        "digest": "7430a7331fc83fa2"
+      },
+      "candidate": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/plain; charset=UTF-8",
+          "cache-control": "public, max-age=0",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 32,
+        "digest": "7430a7331fc83fa2"
+      }
+    },
+    "/opengraph-image": {
+      "live": {
+        "status": 200,
+        "headers": {
+          "content-type": "image/png",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 115533,
+        "digest": null
+      },
+      "candidate": {
+        "status": 200,
+        "headers": {
+          "content-type": "image/png",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 67884,
+        "digest": null
+      }
+    },
+    "/residential": {
+      "live": {
+        "status": 308,
+        "headers": {
+          "location": "/services#residential",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 15,
+        "digest": "7c040f8633b8823d"
+      },
+      "candidate": {
+        "status": 308,
+        "headers": {
+          "location": "/services#residential"
+        },
+        "bytes": 21,
+        "digest": "d849abe5a4fa43f0"
+      }
+    },
+    "/commercial": {
+      "live": {
+        "status": 308,
+        "headers": {
+          "location": "/services#commercial",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 15,
+        "digest": "7c040f8633b8823d"
+      },
+      "candidate": {
+        "status": 308,
+        "headers": {
+          "location": "/services#commercial"
+        },
+        "bytes": 20,
+        "digest": "c8479690ea8a8e58"
+      }
+    },
+    "/corporate": {
+      "live": {
+        "status": 308,
+        "headers": {
+          "location": "/services#corporate",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 15,
+        "digest": "7c040f8633b8823d"
+      },
+      "candidate": {
+        "status": 308,
+        "headers": {
+          "location": "/services#corporate"
+        },
+        "bytes": 19,
+        "digest": "7b6c6b3e16189d93"
+      }
+    },
+    "/mega-projects": {
+      "live": {
+        "status": 308,
+        "headers": {
+          "location": "/services#large-scale",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 15,
+        "digest": "7c040f8633b8823d"
+      },
+      "candidate": {
+        "status": 308,
+        "headers": {
+          "location": "/services#large-scale"
+        },
+        "bytes": 21,
+        "digest": "e6ca750ce3de4673"
+      }
+    },
+    "/services/": {
+      "live": {
+        "status": 308,
+        "headers": {
+          "location": "/services",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate"
+        },
+        "bytes": 15,
+        "digest": "7c040f8633b8823d"
+      },
+      "candidate": {
+        "status": 308,
+        "headers": {
+          "location": "/services"
+        },
+        "bytes": 9,
+        "digest": "3b1aeccb742dd4e6"
+      }
+    },
+    "/api/contact": {
+      "live": {
+        "status": 405,
+        "headers": {
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "MISS",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 0,
+        "digest": "e3b0c44298fc1c14"
+      },
+      "candidate": {
+        "status": 405,
+        "headers": {
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "bytes": 0,
+        "digest": "e3b0c44298fc1c14"
+      }
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Page, interaction and media verification
 
+Historical baseline and earlier candidate evidence. [See the final integration](06-final-integration.md).
+
 The responsive sweep covered 19 representative entries at 320, 375, 390, 768, 1024, 1440 and 1920 px, including the three dynamic template families and the recovery page. It also opened the remaining original sitemap pages at desktop width. The 199 pass records list viewport measurements, exact selectors reported by axe, resource errors and console findings. The browser was Chromium on macOS with mobile touch emulation. Separate interaction checks used motion enabled and disabled.
 
 ## Page review

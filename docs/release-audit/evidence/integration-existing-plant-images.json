@@ -1,0 +1,38 @@
+[
+  {
+    "label": "desktop",
+    "path": "/plants/palms",
+    "loaded": true,
+    "dimensions": [
+      1200,
+      961
+    ]
+  },
+  {
+    "label": "desktop",
+    "path": "/plants/palms/areca-palm",
+    "loaded": true,
+    "dimensions": [
+      1200,
+      961
+    ]
+  },
+  {
+    "label": "mobile",
+    "path": "/plants/palms",
+    "loaded": true,
+    "dimensions": [
+      390,
+      312
+    ]
+  },
+  {
+    "label": "mobile",
+    "path": "/plants/palms/areca-palm",
+    "loaded": true,
+    "dimensions": [
+      390,
+      312
+    ]
+  }
+]

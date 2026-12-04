@@ -1,5 +1,7 @@
 # Measured performance
 
+Historical baseline and earlier candidate evidence. [See the final integration](07-integration-performance.md).
+
 This is a Chromium browser lab comparison with actual timings, rather than a Lighthouse score or a field Core Web Vitals report. The original audited commit and candidate ran as independent production builds on localhost with their respective framework versions. Each row uses three cold browser contexts, 150 ms emulated latency, 1.6 Mbps download, 0.75 Mbps upload and 4× CPU throttling. Mobile used a 390 × 844 touch viewport. The homepage was also measured at 1440 × 900. The comparison blocked third-party images and tracking, making it suitable for comparing local app paths and reducing unrelated variability.
 
 | Mode | Page | LCP original → candidate | CLS original → candidate | Blocking time original → candidate | JS transfer original → candidate |
