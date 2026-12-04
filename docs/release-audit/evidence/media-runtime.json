@@ -1,0 +1,78 @@
+{
+  "videos": [
+    {
+      "source": "/gardenplus-work/garden-pond.mp4",
+      "w": 848,
+      "h": 480,
+      "duration": 13.33,
+      "differentSeekFrame": true
+    },
+    {
+      "source": "/gardenplus-work/garden-walkthrough.mp4",
+      "w": 464,
+      "h": 832,
+      "duration": 21.83,
+      "differentSeekFrame": true
+    },
+    {
+      "source": "/gardenplus-work/garden-water-wall.mp4",
+      "w": 832,
+      "h": 464,
+      "duration": 14.33,
+      "differentSeekFrame": true
+    },
+    {
+      "source": "/gardenplus-work/landscape-design-3d.mp4",
+      "w": 1280,
+      "h": 720,
+      "duration": 40,
+      "differentSeekFrame": true
+    },
+    {
+      "source": "/gardenplus-work/landscape-pathway.mp4",
+      "w": 480,
+      "h": 848,
+      "duration": 7.27,
+      "differentSeekFrame": true
+    },
+    {
+      "source": "/gardenplus-work/our-story-reel.mp4",
+      "w": 468,
+      "h": 832,
+      "duration": 6.23,
+      "differentSeekFrame": true
+    }
+  ],
+  "posters": [
+    {
+      "source": "/gardenplus-work/garden-pond-poster.jpg",
+      "w": 848,
+      "h": 480
+    },
+    {
+      "source": "/gardenplus-work/garden-walkthrough-poster.jpg",
+      "w": 464,
+      "h": 832
+    },
+    {
+      "source": "/gardenplus-work/garden-water-wall-poster.jpg",
+      "w": 832,
+      "h": 464
+    },
+    {
+      "source": "/gardenplus-work/landscape-design-3d-poster.jpg",
+      "w": 2560,
+      "h": 1440
+    },
+    {
+      "source": "/gardenplus-work/landscape-pathway-poster.jpg",
+      "w": 480,
+      "h": 848
+    },
+    {
+      "source": "/gardenplus-work/our-story-poster.webp",
+      "w": 640,
+      "h": 480
+    }
+  ]
+}

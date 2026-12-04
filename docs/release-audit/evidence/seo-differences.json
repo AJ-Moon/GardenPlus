@@ -1,0 +1,4790 @@
+{
+  "compared_routes": 83,
+  "differences_by_check": {
+    "headings": 1,
+    "bodyText": 83,
+    "images": 15,
+    "mainLinks": 83
+  },
+  "routes": {
+    "/": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "GardenPlus: Landscaping Company in Lahore, Pakistan"
+        ],
+        "live": [
+          "GardenPlus: Landscaping Company in Lahore, Pakistan"
+        ],
+        "candidate": [
+          "GardenPlus: Landscaping Company in Lahore, Pakistan"
+        ]
+      },
+      "headings": {
+        "removed": [
+          [
+            "h2",
+            "Company"
+          ],
+          [
+            "h2",
+            "Popular Services"
+          ],
+          [
+            "h2",
+            "Service Area"
+          ],
+          [
+            "h2",
+            "Services"
+          ]
+        ],
+        "added": [
+          [
+            "h2",
+            "Beauty in the details."
+          ],
+          [
+            "h2",
+            "Every space has green potential."
+          ],
+          [
+            "h2",
+            "Step into a living garden."
+          ],
+          [
+            "h2",
+            "The GardenPlus Collection"
+          ],
+          [
+            "h3",
+            "Commercial landscapes"
+          ],
+          [
+            "h3",
+            "Farmhouse landscaping"
+          ],
+          [
+            "h3",
+            "Hard & Semi-Hard Landscaping"
+          ],
+          [
+            "h3",
+            "Residential gardens"
+          ]
+        ]
+      },
+      "body_chars": [
+        7212,
+        7212,
+        7129
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/design-planning.jpg",
+            "GardenPlus residential landscape with a broad lawn and planted borders"
+          ],
+          [
+            "/gardenplus-work/homepage-hero.jpg",
+            "GardenPlus residential landscape with a timber gazebo, lawn and mature planting"
+          ],
+          [
+            "/gardenplus-work/irrigation.jpg",
+            "Healthy GardenPlus lawn and established planting supported by irrigation"
+          ],
+          [
+            "/gardenplus-work/maintenance.jpg",
+            "Maintained GardenPlus flower beds beside a healthy lawn"
+          ],
+          [
+            "/gardenplus-work/soft-landscaping.jpg",
+            "GardenPlus lawn edged with shrubs, palms and flowering plants"
+          ],
+          [
+            "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=2000&auto=format&fit=crop",
+            ""
+          ]
+        ],
+        "added": [
+          [
+            "/experiences/living-garden.webp",
+            "Garden concept with a timber pavilion, a stone waterfall, planted borders, and a bridge over a pond"
+          ],
+          [
+            "/gardenplus-work/creative/commercial-concept.webp",
+            "Concept illustration of a landscaped office courtyard"
+          ],
+          [
+            "/gardenplus-work/creative/fountain-garden.webp",
+            "A GardenPlus stone fountain surrounded by flower beds and palms"
+          ],
+          [
+            "/gardenplus-work/creative/hardscape-concept.webp",
+            "Concept illustration of sandstone paving and brick planters"
+          ],
+          [
+            "/gardenplus-work/creative/hero-garden.webp",
+            "GardenPlus residential landscape with a timber gazebo, lawn and mature planting"
+          ],
+          [
+            "/gardenplus-work/creative/irrigation-concept.webp",
+            "Concept illustration of drip irrigation beside an ornamental planting"
+          ],
+          [
+            "/gardenplus-work/creative/maintenance-concept.webp",
+            "Concept illustration of a garden border and pruning shears"
+          ],
+          [
+            "/gardenplus-work/creative/planter-collection-concept.webp",
+            "Matte beige, white, charcoal and clay-coloured planters on a landscaped stone terrace"
+          ],
+          [
+            "/gardenplus-work/creative/poolside-pavilion.webp",
+            "Limestone pavilion with planters overlooking a reflecting pool"
+          ],
+          [
+            "/gardenplus-work/creative/residential-garden.webp",
+            "A real GardenPlus garden with stepping stones and timber seating"
+          ],
+          [
+            "/gardenplus-work/design-planning.jpg",
+            "A lawn with layered planting and a raised bed"
+          ],
+          [
+            "/gardenplus-work/flower-beds.jpg",
+            ""
+          ],
+          [
+            "/gardenplus-work/flower-beds.jpg",
+            "Dense pink flowering borders along a garden path"
+          ],
+          [
+            "/gardenplus-work/garden-pergola.jpg",
+            "Timber garden pavilion overlooking a planted water feature"
+          ],
+          [
+            "/gardenplus-work/pool-landscape.jpg",
+            "Long pool alongside lush border planting"
+          ],
+          [
+            "/gardenplus-work/soft-landscaping.jpg",
+            "Curving path with stepping stones, lawn and garden beds"
+          ],
+          [
+            "/gardenplus-work/water-bodies.jpg",
+            "An existing GardenPlus landscape with a pond, bridge and planted banks"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [
+          [
+            "/",
+            "",
+            "G GardenPlus"
+          ],
+          [
+            "/",
+            "",
+            "Home"
+          ],
+          [
+            "/about",
+            "",
+            "About"
+          ],
+          [
+            "/blog",
+            "",
+            "Blog"
+          ],
+          [
+            "/clients",
+            "",
+            "Clients"
+          ],
+          [
+            "/contact",
+            "",
+            "Contact"
+          ],
+          [
+            "/contact",
+            "",
+            "Get a Quote"
+          ],
+          [
+            "/faqs",
+            "",
+            "FAQs"
+          ],
+          [
+            "/landscaping-cost-lahore",
+            "",
+            "Landscaping Costs"
+          ],
+          [
+            "/landscaping-pakistan",
+            "",
+            "Landscaping Services in Pakistan"
+          ],
+          [
+            "/landscaping/bahria-town-lahore",
+            "",
+            "Bahria Town Lahore"
+          ],
+          [
+            "/landscaping/bedian-road-lahore",
+            "",
+            "Bedian Road"
+          ],
+          [
+            "/landscaping/cantt-lahore",
+            "",
+            "Lahore Cantt"
+          ],
+          [
+            "/landscaping/dha-lahore",
+            "",
+            "DHA Lahore"
+          ],
+          [
+            "/landscaping/faisalabad",
+            "",
+            "Faisalabad"
+          ],
+          [
+            "/landscaping/gujranwala",
+            "",
+            "Gujranwala"
+          ],
+          [
+            "/landscaping/gulberg-lahore",
+            "",
+            "Gulberg"
+          ],
+          [
+            "/landscaping/islamabad",
+            "",
+            "Islamabad"
+          ],
+          [
+            "/landscaping/johar-town-lahore",
+            "",
+            "Johar Town"
+          ],
+          [
+            "/landscaping/karachi",
+            "",
+            "Karachi"
+          ],
+          [
+            "/landscaping/model-town-lahore",
+            "",
+            "Model Town"
+          ],
+          [
+            "/landscaping/multan",
+            "",
+            "Multan"
+          ],
+          [
+            "/landscaping/peshawar",
+            "",
+            "Peshawar"
+          ],
+          [
+            "/landscaping/quetta",
+            "",
+            "Quetta"
+          ],
+          [
+            "/landscaping/raiwind-road-lahore",
+            "",
+            "Raiwind Road"
+          ],
+          [
+            "/landscaping/rawalpindi",
+            "",
+            "Rawalpindi"
+          ],
+          [
+            "/landscaping/sabzazar-and-iqbal-town-lahore",
+            "",
+            "Iqbal Town and Sabzazar"
+          ],
+          [
+            "/landscaping/sheikhupura",
+            "",
+            "Sheikhupura"
+          ],
+          [
+            "/landscaping/sialkot",
+            "",
+            "Sialkot"
+          ],
+          [
+            "/landscaping/wapda-town-lahore",
+            "",
+            "Wapda Town"
+          ],
+          [
+            "/portfolio",
+            "",
+            "Portfolio"
+          ],
+          [
+            "/services",
+            "",
+            "Services"
+          ],
+          [
+            "/services",
+            "",
+            "View All Services"
+          ],
+          [
+            "/services/garden-design-lahore",
+            "",
+            ""
+          ],
+          [
+            "/services/garden-design-lahore",
+            "",
+            "Landscape Design & Planning"
+          ],
+          [
+            "/services/garden-design-lahore",
+            "",
+            "View service : Landscape Design & Planning"
+          ],
+          [
+            "/services/hardscaping-lahore",
+            "",
+            "Hard & Semi-Hard Landscaping"
+          ],
+          [
+            "/services/irrigation-systems-pakistan",
+            "",
+            ""
+          ],
+          [
+            "/services/irrigation-systems-pakistan",
+            "",
+            "Irrigation Systems"
+          ],
+          [
+            "/services/irrigation-systems-pakistan",
+            "",
+            "View service : Irrigation Systems"
+          ],
+          [
+            "/services/landscape-boq-lahore",
+            "",
+            "Bill of Quantities (BOQ)"
+          ],
+          [
+            "/services/landscape-civil-works-lahore",
+            "",
+            "Landscape Civil Works"
+          ],
+          [
+            "/services/landscape-development-lahore",
+            "",
+            "Landscape Development"
+          ],
+          [
+            "/services/landscape-lighting-lahore",
+            "",
+            "Landscape Lighting"
+          ],
+          [
+            "/services/lawn-maintenance-lahore",
+            "",
+            ""
+          ],
+          [
+            "/services/lawn-maintenance-lahore",
+            "",
+            "Landscape Maintenance"
+          ],
+          [
+            "/services/lawn-maintenance-lahore",
+            "",
+            "View service : Landscape Maintenance"
+          ],
+          [
+            "/services/pergolas-gazebos-lahore",
+            "",
+            "Garden Structures & Special Effects"
+          ],
+          [
+            "/services/plant-supply-lahore",
+            "",
+            ""
+          ],
+          [
+            "/services/plant-supply-lahore",
+            "",
+            "Soft Landscaping"
+          ],
+          [
+            "/services/plant-supply-lahore",
+            "",
+            "View service : Soft Landscaping"
+          ],
+          [
+            "/services/water-features-fountains-lahore",
+            "",
+            "Water Bodies & Water Play"
+          ]
+        ],
+        "added": [
+          [
+            "/portfolio",
+            "",
+            "Explore our portfolio"
+          ],
+          [
+            "/services",
+            "",
+            "Explore our services"
+          ],
+          [
+            "/services",
+            "",
+            "View all services"
+          ],
+          [
+            "/services/commercial-landscaping-pakistan",
+            "",
+            "Concept illustration Commercial landscapes Welcoming outdoor spaces for offices and businesses."
+          ],
+          [
+            "/services/farmhouse-landscaping-lahore",
+            "",
+            "Farmhouse landscaping Water, planting and paths for larger grounds."
+          ],
+          [
+            "/services/garden-design-lahore",
+            "",
+            "Landscape Design & Planning Site visits, 3D landscape design proposals, execution planning, and detailed quotations—with a one-year service warranty/guarantee."
+          ],
+          [
+            "/services/garden-design-lahore",
+            "",
+            "Residential gardens Design, planting and outdoor living for your home."
+          ],
+          [
+            "/services/hardscaping-lahore",
+            "",
+            "Concept illustration Hard & Semi-Hard Landscaping Landscape layouts, paving patterns, material specifications, and related hardscape work."
+          ],
+          [
+            "/services/hardscaping-lahore",
+            "",
+            "Hardscaping"
+          ],
+          [
+            "/services/irrigation-systems-pakistan",
+            "",
+            "Concept illustration Irrigation Systems Design and installation planning for automated sprinkler and drip-irrigation systems, including pipelines, valves, controls, pumps, motors, and electrical accessories. Concept illustration"
+          ],
+          [
+            "/services/landscape-lighting-lahore",
+            "",
+            "Landscape lighting"
+          ],
+          [
+            "/services/lawn-maintenance-lahore",
+            "",
+            "Concept illustration Landscape Maintenance Day-to-day maintenance of landscapes, water bodies, irrigation equipment, plants, pest control, fertilization, and general garden upkeep. Concept illustration"
+          ],
+          [
+            "/services/lawn-maintenance-lahore",
+            "",
+            "Garden care"
+          ],
+          [
+            "/services/pergolas-gazebos-lahore",
+            "",
+            "Garden structures"
+          ],
+          [
+            "/services/plant-supply-lahore",
+            "",
+            "Planting"
+          ],
+          [
+            "/services/plant-supply-lahore",
+            "",
+            "Soft Landscaping Placement of lawns, shrubs, trees, ground-cover plants, and specimen plants, including soil conditioning, organic and inorganic manuring, transplantation, and follow-up maintenance."
+          ],
+          [
+            "/services/water-features-fountains-lahore",
+            "",
+            "Pond & bridge"
+          ],
+          [
+            "/services/water-features-fountains-lahore",
+            "",
+            "Water features"
+          ],
+          [
+            "/shop",
+            "",
+            "Preview the collection"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping Services in Lahore"
+        ],
+        "live": [
+          "Landscaping Services in Lahore"
+        ],
+        "candidate": [
+          "Landscaping Services in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        6146,
+        6146,
+        6285
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping-pakistan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping Services in Pakistan"
+        ],
+        "live": [
+          "Landscaping Services in Pakistan"
+        ],
+        "candidate": [
+          "Landscaping Services in Pakistan"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5474,
+        5474,
+        5613
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Our Services"
+        ],
+        "live": [
+          "Our Services"
+        ],
+        "candidate": [
+          "Our Services"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5790,
+        5790,
+        5929
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/boq.jpg",
+            "Wide GardenPlus landscape showing coordinated lawn, paths and planting"
+          ],
+          [
+            "/gardenplus-work/civil-works.jpg",
+            "GardenPlus paved courtyard with grass-joint grid detailing"
+          ],
+          [
+            "/gardenplus-work/design-planning.jpg",
+            "GardenPlus residential landscape with a broad lawn and planted borders"
+          ],
+          [
+            "/gardenplus-work/development.jpg",
+            "Developed GardenPlus lawn with mature trees and garden lighting"
+          ],
+          [
+            "/gardenplus-work/garden-structures.jpg",
+            "Timber GardenPlus gazebo set within a landscaped garden"
+          ],
+          [
+            "/gardenplus-work/hardscape.jpg",
+            "GardenPlus hardscape with geometric paving and water features"
+          ],
+          [
+            "/gardenplus-work/irrigation.jpg",
+            "Healthy GardenPlus lawn and established planting supported by irrigation"
+          ],
+          [
+            "/gardenplus-work/lighting.jpg",
+            "GardenPlus planted courtyard with integrated landscape features"
+          ],
+          [
+            "/gardenplus-work/maintenance.jpg",
+            "Maintained GardenPlus flower beds beside a healthy lawn"
+          ],
+          [
+            "/gardenplus-work/services-hero.jpg",
+            "GardenPlus fountain garden with flowering borders and mature planting"
+          ],
+          [
+            "/gardenplus-work/soft-landscaping.jpg",
+            "GardenPlus lawn edged with shrubs, palms and flowering plants"
+          ],
+          [
+            "/gardenplus-work/water-bodies.jpg",
+            "GardenPlus pond bordered by flowering ground cover and a garden bridge"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/creative/fountain-garden.webp",
+            "GardenPlus fountain garden with flowering borders and mature planting"
+          ],
+          [
+            "/gardenplus-work/service-cards/boq.webp",
+            "Wide GardenPlus landscape showing coordinated lawn, paths and planting"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/coral_flowering_hedge_along_garden_path.webp",
+            "Maintained GardenPlus flowering borders beside a paved garden path"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/elegant_pool_pavilion_garden.webp",
+            "GardenPlus hardscape with geometric paving and water features"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/garden_path_through_lush_lawn.webp",
+            "GardenPlus lawn edged with shrubs, palms and flowering plants"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/golden_marigold_garden_walkway.webp",
+            "GardenPlus garden at dusk with uplighting around trees and planted borders"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/mediterranean_terrace_with_silver_fan_palms.webp",
+            "Healthy GardenPlus lawn and established planting supported by irrigation"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/mediterranean_villa_garden_in_soft_daylight.webp",
+            "GardenPlus residential landscape with a broad lawn and planted borders"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/serene_garden_bench_under_woven_nests.webp",
+            "Developed GardenPlus lawn with mature trees and garden lighting"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/serene_gazebo_pond_garden.webp",
+            "GardenPlus pond bordered by flowering ground cover and a garden bridge"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/serene_tropical_garden_gazebo_lounge.webp",
+            "Timber GardenPlus gazebo set within a landscaped garden"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/symmetrical_courtyard_with_yellow_blooms.webp",
+            "GardenPlus paved courtyard with grass-joint grid detailing"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping-cost-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "What Landscaping Costs in Lahore"
+        ],
+        "live": [
+          "What Landscaping Costs in Lahore"
+        ],
+        "candidate": [
+          "What Landscaping Costs in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        12245,
+        12245,
+        12384
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/faqs": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping Questions, Answered"
+        ],
+        "live": [
+          "Landscaping Questions, Answered"
+        ],
+        "candidate": [
+          "Landscaping Questions, Answered"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        8986,
+        8986,
+        9125
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/portfolio": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Our Portfolio"
+        ],
+        "live": [
+          "Our Portfolio"
+        ],
+        "candidate": [
+          "Our Portfolio"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        3403,
+        3403,
+        3542
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/contact": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Contact Us"
+        ],
+        "live": [
+          "Contact Us"
+        ],
+        "candidate": [
+          "Contact Us"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        2897,
+        2897,
+        3104
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/about": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "About GardenPlus"
+        ],
+        "live": [
+          "About GardenPlus"
+        ],
+        "candidate": [
+          "About GardenPlus"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4184,
+        4184,
+        4323
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/clients": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Our Valued Clients"
+        ],
+        "live": [
+          "Our Valued Clients"
+        ],
+        "candidate": [
+          "Our Valued Clients"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        3262,
+        3262,
+        3401
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "GardenPlus Blog"
+        ],
+        "live": [
+          "GardenPlus Blog"
+        ],
+        "candidate": [
+          "GardenPlus Blog"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        8605,
+        8605,
+        8744
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/garden-design-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Garden and Landscape Design in Lahore"
+        ],
+        "live": [
+          "Garden and Landscape Design in Lahore"
+        ],
+        "candidate": [
+          "Garden and Landscape Design in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5215,
+        5215,
+        5354
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/design-planning.jpg",
+            "GardenPlus residential landscape with a broad lawn and planted borders"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/mediterranean_villa_garden_in_soft_daylight.webp",
+            "GardenPlus residential landscape with a broad lawn and planted borders"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/landscape-development-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscape Development in Lahore"
+        ],
+        "live": [
+          "Landscape Development in Lahore"
+        ],
+        "candidate": [
+          "Landscape Development in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5094,
+        5094,
+        5233
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/design-planning.jpg",
+            "Completed residential landscape with lawn and layered planting"
+          ],
+          [
+            "/gardenplus-work/development.jpg",
+            "Developed GardenPlus lawn with mature trees and garden lighting"
+          ],
+          [
+            "/gardenplus-work/soft-landscaping.jpg",
+            "Completed GardenPlus lawn with curved planting beds"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/garden_path_through_lush_lawn.webp",
+            "Completed GardenPlus lawn with curved planting beds"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/mediterranean_villa_garden_in_soft_daylight.webp",
+            "Completed residential landscape with lawn and layered planting"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/serene_garden_bench_under_woven_nests.webp",
+            "Developed GardenPlus lawn with mature trees and garden lighting"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/landscape-civil-works-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscape Civil Works in Lahore"
+        ],
+        "live": [
+          "Landscape Civil Works in Lahore"
+        ],
+        "candidate": [
+          "Landscape Civil Works in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5284,
+        5284,
+        5423
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/civil-works.jpg",
+            "GardenPlus paved courtyard with grass-joint grid detailing"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/symmetrical_courtyard_with_yellow_blooms.webp",
+            "GardenPlus paved courtyard with grass-joint grid detailing"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/landscape-lighting-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscape and Garden Lighting in Lahore"
+        ],
+        "live": [
+          "Landscape and Garden Lighting in Lahore"
+        ],
+        "candidate": [
+          "Landscape and Garden Lighting in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5304,
+        5304,
+        5443
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/lighting.jpg",
+            "GardenPlus planted courtyard with integrated landscape features"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/golden_marigold_garden_walkway.webp",
+            "GardenPlus garden at dusk with uplighting around trees and planted borders"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/hardscaping-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Hardscaping and Paving in Lahore"
+        ],
+        "live": [
+          "Hardscaping and Paving in Lahore"
+        ],
+        "candidate": [
+          "Hardscaping and Paving in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4747,
+        4747,
+        4886
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/civil-works.jpg",
+            "Large grass-joint paved courtyard completed by GardenPlus"
+          ],
+          [
+            "/gardenplus-work/hardscape.jpg",
+            "GardenPlus hardscape with geometric paving and water features"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/elegant_pool_pavilion_garden.webp",
+            "GardenPlus hardscape with geometric paving and water features"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/symmetrical_courtyard_with_yellow_blooms.webp",
+            "Large grass-joint paved courtyard completed by GardenPlus"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/plant-supply-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Plant Nursery, Plant Delivery and Soft Landscaping in Lahore"
+        ],
+        "live": [
+          "Plant Nursery, Plant Delivery and Soft Landscaping in Lahore"
+        ],
+        "candidate": [
+          "Plant Nursery, Plant Delivery and Soft Landscaping in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5940,
+        5940,
+        6079
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/flower-beds.jpg",
+            "Dense flowering beds planted along a GardenPlus garden path"
+          ],
+          [
+            "/gardenplus-work/maintenance.jpg",
+            "Flower borders and lawn within a maintained GardenPlus landscape"
+          ],
+          [
+            "/gardenplus-work/soft-landscaping.jpg",
+            "GardenPlus lawn edged with shrubs, palms and flowering plants"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/coral_flowering_hedge_along_garden_path.webp",
+            "Dense flowering beds planted along a GardenPlus garden path"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/garden_path_through_lush_lawn.webp",
+            "GardenPlus lawn edged with shrubs, palms and flowering plants"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/golden_marigold_garden_walkway.webp",
+            "Flower borders and lawn within a maintained GardenPlus landscape"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/water-features-fountains-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Water Features and Fountains in Lahore"
+        ],
+        "live": [
+          "Water Features and Fountains in Lahore"
+        ],
+        "candidate": [
+          "Water Features and Fountains in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4883,
+        4883,
+        5022
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/water-bodies.jpg",
+            "GardenPlus pond bordered by flowering ground cover and a garden bridge"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/serene_gazebo_pond_garden.webp",
+            "GardenPlus pond bordered by flowering ground cover and a garden bridge"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/irrigation-systems-pakistan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Drip and Sprinkler Irrigation Systems"
+        ],
+        "live": [
+          "Drip and Sprinkler Irrigation Systems"
+        ],
+        "candidate": [
+          "Drip and Sprinkler Irrigation Systems"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5788,
+        5788,
+        5927
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/development.jpg",
+            "Large maintained lawn with trees and perimeter planting"
+          ],
+          [
+            "/gardenplus-work/irrigation.jpg",
+            "Healthy GardenPlus lawn and established planting supported by irrigation"
+          ],
+          [
+            "/gardenplus-work/soft-landscaping.jpg",
+            "Even green lawn with established planted borders"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/garden_path_through_lush_lawn.webp",
+            "Even green lawn with established planted borders"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/mediterranean_terrace_with_silver_fan_palms.webp",
+            "Healthy GardenPlus lawn and established planting supported by irrigation"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/serene_garden_bench_under_woven_nests.webp",
+            "Large maintained lawn with trees and perimeter planting"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/pergolas-gazebos-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Pergolas, Gazebos and Garden Structures in Lahore"
+        ],
+        "live": [
+          "Pergolas, Gazebos and Garden Structures in Lahore"
+        ],
+        "candidate": [
+          "Pergolas, Gazebos and Garden Structures in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4755,
+        4755,
+        4894
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/garden-structures.jpg",
+            "Timber GardenPlus gazebo set within a landscaped garden"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/serene_tropical_garden_gazebo_lounge.webp",
+            "Timber GardenPlus gazebo set within a landscaped garden"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/landscape-boq-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscape BOQ and Cost Estimates"
+        ],
+        "live": [
+          "Landscape BOQ and Cost Estimates"
+        ],
+        "candidate": [
+          "Landscape BOQ and Cost Estimates"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4888,
+        4888,
+        5027
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/design-planning.jpg",
+            "Completed residential garden planned around lawn and planted edges"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/mediterranean_villa_garden_in_soft_daylight.webp",
+            "Completed residential garden planned around lawn and planted edges"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/lawn-maintenance-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Lawn Care and Landscape Maintenance in Lahore"
+        ],
+        "live": [
+          "Lawn Care and Landscape Maintenance in Lahore"
+        ],
+        "candidate": [
+          "Lawn Care and Landscape Maintenance in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5727,
+        5727,
+        5866
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/development.jpg",
+            "Mature lawn, trees and garden beds under ongoing care"
+          ],
+          [
+            "/gardenplus-work/flower-beds.jpg",
+            "Maintained flowering border beside a paved garden route"
+          ],
+          [
+            "/gardenplus-work/maintenance.jpg",
+            "Maintained GardenPlus flower beds beside a healthy lawn"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/coral_flowering_hedge_along_garden_path.webp",
+            "Maintained GardenPlus flowering borders beside a paved garden path"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/golden_marigold_garden_walkway.webp",
+            "GardenPlus garden at dusk with uplighting around trees and planted borders"
+          ],
+          [
+            "/gardenplus-work/service-cards/refined/serene_garden_bench_under_woven_nests.webp",
+            "Mature lawn, trees and garden beds under ongoing care"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/artificial-grass-pakistan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Artificial Grass for Homes and Commercial Spaces"
+        ],
+        "live": [
+          "Artificial Grass for Homes and Commercial Spaces"
+        ],
+        "candidate": [
+          "Artificial Grass for Homes and Commercial Spaces"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4899,
+        4899,
+        5038
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/commercial-landscaping-pakistan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Commercial Landscaping for Businesses and Developments"
+        ],
+        "live": [
+          "Commercial Landscaping for Businesses and Developments"
+        ],
+        "candidate": [
+          "Commercial Landscaping for Businesses and Developments"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4863,
+        4863,
+        5002
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/vertical-gardens-pakistan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Vertical Gardens and Green Walls"
+        ],
+        "live": [
+          "Vertical Gardens and Green Walls"
+        ],
+        "candidate": [
+          "Vertical Gardens and Green Walls"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4798,
+        4798,
+        4937
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/lawn-grass-installation-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Lawn Grass Installation in Lahore"
+        ],
+        "live": [
+          "Lawn Grass Installation in Lahore"
+        ],
+        "candidate": [
+          "Lawn Grass Installation in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        6688,
+        6688,
+        6827
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/rooftop-garden-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Rooftop and Terrace Gardens in Lahore"
+        ],
+        "live": [
+          "Rooftop and Terrace Gardens in Lahore"
+        ],
+        "candidate": [
+          "Rooftop and Terrace Gardens in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        6033,
+        6033,
+        6172
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/kitchen-gardening-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Kitchen Gardening in Lahore"
+        ],
+        "live": [
+          "Kitchen Gardening in Lahore"
+        ],
+        "candidate": [
+          "Kitchen Gardening in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5685,
+        5685,
+        5824
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/tree-pruning-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Tree Pruning, Trimming and Removal"
+        ],
+        "live": [
+          "Tree Pruning, Trimming and Removal"
+        ],
+        "candidate": [
+          "Tree Pruning, Trimming and Removal"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5608,
+        5608,
+        5747
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/indoor-plants-office-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Indoor Plants and Office Plant Care"
+        ],
+        "live": [
+          "Indoor Plants and Office Plant Care"
+        ],
+        "candidate": [
+          "Indoor Plants and Office Plant Care"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5729,
+        5729,
+        5868
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/swimming-pool-landscaping-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Swimming Pool Landscaping"
+        ],
+        "live": [
+          "Swimming Pool Landscaping"
+        ],
+        "candidate": [
+          "Swimming Pool Landscaping"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5654,
+        5654,
+        5793
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/farmhouse-landscaping-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Farmhouse and Estate Landscaping"
+        ],
+        "live": [
+          "Farmhouse and Estate Landscaping"
+        ],
+        "candidate": [
+          "Farmhouse and Estate Landscaping"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5784,
+        5784,
+        5923
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/garden-maintenance-contracts-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Garden Maintenance Contracts in Lahore"
+        ],
+        "live": [
+          "Garden Maintenance Contracts in Lahore"
+        ],
+        "candidate": [
+          "Garden Maintenance Contracts in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5657,
+        5657,
+        5796
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/mali-gardener-service-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Mali and Gardener Service in Lahore"
+        ],
+        "live": [
+          "Mali and Gardener Service in Lahore"
+        ],
+        "candidate": [
+          "Mali and Gardener Service in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        6449,
+        6449,
+        6588
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/tree-plantation-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Tree Plantation Services in Lahore"
+        ],
+        "live": [
+          "Tree Plantation Services in Lahore"
+        ],
+        "candidate": [
+          "Tree Plantation Services in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        6423,
+        6423,
+        6562
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/development.jpg",
+            "Completed GardenPlus lawn with mature trees and landscape planting"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/serene_garden_bench_under_woven_nests.webp",
+            "Completed GardenPlus lawn with mature trees and landscape planting"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/garden-hose-pipes-watering-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Garden Hose Pipes and Watering Accessories in Lahore"
+        ],
+        "live": [
+          "Garden Hose Pipes and Watering Accessories in Lahore"
+        ],
+        "candidate": [
+          "Garden Hose Pipes and Watering Accessories in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        6284,
+        6284,
+        6423
+      ],
+      "images": {
+        "removed": [
+          [
+            "/gardenplus-work/irrigation.jpg",
+            "Healthy GardenPlus lawn and established planting supported by irrigation"
+          ]
+        ],
+        "added": [
+          [
+            "/gardenplus-work/service-cards/refined/mediterranean_terrace_with_silver_fan_palms.webp",
+            "Healthy GardenPlus lawn and established planting supported by irrigation"
+          ]
+        ]
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/services/garden-accessories-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Garden Accessories in Lahore"
+        ],
+        "live": [
+          "Garden Accessories in Lahore"
+        ],
+        "candidate": [
+          "Garden Accessories in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5636,
+        5636,
+        5775
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/dha-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in DHA Lahore"
+        ],
+        "live": [
+          "Landscaping in DHA Lahore"
+        ],
+        "candidate": [
+          "Landscaping in DHA Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5697,
+        5697,
+        5836
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/bahria-town-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Bahria Town Lahore"
+        ],
+        "live": [
+          "Landscaping in Bahria Town Lahore"
+        ],
+        "candidate": [
+          "Landscaping in Bahria Town Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5527,
+        5527,
+        5666
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/gulberg-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Gulberg, Lahore"
+        ],
+        "live": [
+          "Landscaping in Gulberg, Lahore"
+        ],
+        "candidate": [
+          "Landscaping in Gulberg, Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5700,
+        5700,
+        5839
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/model-town-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Model Town, Lahore"
+        ],
+        "live": [
+          "Landscaping in Model Town, Lahore"
+        ],
+        "candidate": [
+          "Landscaping in Model Town, Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5556,
+        5556,
+        5695
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/johar-town-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Johar Town, Lahore"
+        ],
+        "live": [
+          "Landscaping in Johar Town, Lahore"
+        ],
+        "candidate": [
+          "Landscaping in Johar Town, Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5561,
+        5561,
+        5700
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/cantt-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Lahore Cantt"
+        ],
+        "live": [
+          "Landscaping in Lahore Cantt"
+        ],
+        "candidate": [
+          "Landscaping in Lahore Cantt"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5406,
+        5406,
+        5545
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/bedian-road-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping on Bedian Road, Lahore"
+        ],
+        "live": [
+          "Landscaping on Bedian Road, Lahore"
+        ],
+        "candidate": [
+          "Landscaping on Bedian Road, Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5611,
+        5611,
+        5750
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/raiwind-road-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping on Raiwind Road, Lahore"
+        ],
+        "live": [
+          "Landscaping on Raiwind Road, Lahore"
+        ],
+        "candidate": [
+          "Landscaping on Raiwind Road, Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5392,
+        5392,
+        5531
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/wapda-town-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Wapda Town, Lahore"
+        ],
+        "live": [
+          "Landscaping in Wapda Town, Lahore"
+        ],
+        "candidate": [
+          "Landscaping in Wapda Town, Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5295,
+        5295,
+        5434
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/sabzazar-and-iqbal-town-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Iqbal Town and Sabzazar"
+        ],
+        "live": [
+          "Landscaping in Iqbal Town and Sabzazar"
+        ],
+        "candidate": [
+          "Landscaping in Iqbal Town and Sabzazar"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5387,
+        5387,
+        5526
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/islamabad": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Islamabad"
+        ],
+        "live": [
+          "Landscaping in Islamabad"
+        ],
+        "candidate": [
+          "Landscaping in Islamabad"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5362,
+        5362,
+        5501
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/rawalpindi": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Rawalpindi"
+        ],
+        "live": [
+          "Landscaping in Rawalpindi"
+        ],
+        "candidate": [
+          "Landscaping in Rawalpindi"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5011,
+        5011,
+        5150
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/karachi": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Karachi"
+        ],
+        "live": [
+          "Landscaping in Karachi"
+        ],
+        "candidate": [
+          "Landscaping in Karachi"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5081,
+        5081,
+        5220
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/faisalabad": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Faisalabad"
+        ],
+        "live": [
+          "Landscaping in Faisalabad"
+        ],
+        "candidate": [
+          "Landscaping in Faisalabad"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5072,
+        5072,
+        5211
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/multan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Multan"
+        ],
+        "live": [
+          "Landscaping in Multan"
+        ],
+        "candidate": [
+          "Landscaping in Multan"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5039,
+        5039,
+        5178
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/peshawar": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Peshawar"
+        ],
+        "live": [
+          "Landscaping in Peshawar"
+        ],
+        "candidate": [
+          "Landscaping in Peshawar"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4973,
+        4973,
+        5112
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/quetta": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Quetta"
+        ],
+        "live": [
+          "Landscaping in Quetta"
+        ],
+        "candidate": [
+          "Landscaping in Quetta"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5020,
+        5020,
+        5159
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/sialkot": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Sialkot"
+        ],
+        "live": [
+          "Landscaping in Sialkot"
+        ],
+        "candidate": [
+          "Landscaping in Sialkot"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5101,
+        5101,
+        5240
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/gujranwala": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Gujranwala"
+        ],
+        "live": [
+          "Landscaping in Gujranwala"
+        ],
+        "candidate": [
+          "Landscaping in Gujranwala"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4960,
+        4960,
+        5099
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/landscaping/sheikhupura": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping in Sheikhupura"
+        ],
+        "live": [
+          "Landscaping in Sheikhupura"
+        ],
+        "candidate": [
+          "Landscaping in Sheikhupura"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5124,
+        5124,
+        5263
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/do-plants-clean-smog-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Do Plants Clean Lahore's Smog? An Honest Answer for Homeowners"
+        ],
+        "live": [
+          "Do Plants Clean Lahore's Smog? An Honest Answer for Homeowners"
+        ],
+        "candidate": [
+          "Do Plants Clean Lahore's Smog? An Honest Answer for Homeowners"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        12606,
+        12606,
+        12745
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/landscaping-cost-by-plot-size-marla-kanal": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscaping a 5-Marla, 10-Marla or 1-Kanal Home: What Drives the Cost"
+        ],
+        "live": [
+          "Landscaping a 5-Marla, 10-Marla or 1-Kanal Home: What Drives the Cost"
+        ],
+        "candidate": [
+          "Landscaping a 5-Marla, 10-Marla or 1-Kanal Home: What Drives the Cost"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        12695,
+        12695,
+        12834
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/lawn-ready-for-wedding-at-home-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Getting Your Lawn Ready for a Wedding at Home: A Lahore Winter Checklist"
+        ],
+        "live": [
+          "Getting Your Lawn Ready for a Wedding at Home: A Lahore Winter Checklist"
+        ],
+        "candidate": [
+          "Getting Your Lawn Ready for a Wedding at Home: A Lahore Winter Checklist"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        11569,
+        11569,
+        11708
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/landscape-boq-pakistan-quotation-checklist": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscape BOQ in Pakistan: How to Compare Quotations"
+        ],
+        "live": [
+          "Landscape BOQ in Pakistan: How to Compare Quotations"
+        ],
+        "candidate": [
+          "Landscape BOQ in Pakistan: How to Compare Quotations"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5252,
+        5252,
+        5391
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/landscape-site-visit-lahore-checklist": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Planning a Landscape Site Visit in Lahore"
+        ],
+        "live": [
+          "Planning a Landscape Site Visit in Lahore"
+        ],
+        "candidate": [
+          "Planning a Landscape Site Visit in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5179,
+        5179,
+        5318
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/garden-drainage-lahore-monsoon": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Garden Drainage in Lahore: What to Check Before the Monsoon"
+        ],
+        "live": [
+          "Garden Drainage in Lahore: What to Check Before the Monsoon"
+        ],
+        "candidate": [
+          "Garden Drainage in Lahore: What to Check Before the Monsoon"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5187,
+        5187,
+        5326
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/small-garden-design-lahore-homes": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Small Garden Design for Lahore Homes"
+        ],
+        "live": [
+          "Small Garden Design for Lahore Homes"
+        ],
+        "candidate": [
+          "Small Garden Design for Lahore Homes"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5085,
+        5085,
+        5224
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/drip-vs-sprinkler-irrigation-pakistan-gardens": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Drip or Sprinkler Irrigation for a Garden in Pakistan?"
+        ],
+        "live": [
+          "Drip or Sprinkler Irrigation for a Garden in Pakistan?"
+        ],
+        "candidate": [
+          "Drip or Sprinkler Irrigation for a Garden in Pakistan?"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5241,
+        5241,
+        5380
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/landscape-lighting-lahore-planning-guide": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscape Lighting in Lahore: Plan the Light Before the Fixtures"
+        ],
+        "live": [
+          "Landscape Lighting in Lahore: Plan the Light Before the Fixtures"
+        ],
+        "candidate": [
+          "Landscape Lighting in Lahore: Plan the Light Before the Fixtures"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5234,
+        5234,
+        5373
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/garden-water-features-pakistan-planning-maintenance": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Planning a Garden Fountain or Waterfall in Pakistan"
+        ],
+        "live": [
+          "Planning a Garden Fountain or Waterfall in Pakistan"
+        ],
+        "candidate": [
+          "Planning a Garden Fountain or Waterfall in Pakistan"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5252,
+        5252,
+        5391
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/pergola-gazebo-lahore-garden-planning": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Pergola or Gazebo? Planning a Garden Sitting Area in Lahore"
+        ],
+        "live": [
+          "Pergola or Gazebo? Planning a Garden Sitting Area in Lahore"
+        ],
+        "candidate": [
+          "Pergola or Gazebo? Planning a Garden Sitting Area in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5243,
+        5243,
+        5382
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/soil-preparation-new-garden-pakistan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Soil Preparation Before Planting a New Garden in Pakistan"
+        ],
+        "live": [
+          "Soil Preparation Before Planting a New Garden in Pakistan"
+        ],
+        "candidate": [
+          "Soil Preparation Before Planting a New Garden in Pakistan"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5507,
+        5507,
+        5646
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/commercial-landscape-handover-pakistan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Landscape Handover for Factories and Offices in Pakistan"
+        ],
+        "live": [
+          "Landscape Handover for Factories and Offices in Pakistan"
+        ],
+        "candidate": [
+          "Landscape Handover for Factories and Offices in Pakistan"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5534,
+        5534,
+        5673
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/designing-a-lawn-that-stays-green-all-year": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "How to Design a Lawn That Stays Green All Year in Lahore"
+        ],
+        "live": [
+          "How to Design a Lawn That Stays Green All Year in Lahore"
+        ],
+        "candidate": [
+          "How to Design a Lawn That Stays Green All Year in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        6363,
+        6363,
+        6502
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/outdoor-plants-for-lahore-homes": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Ten Outdoor Plants That Genuinely Thrive in Lahore"
+        ],
+        "live": [
+          "Ten Outdoor Plants That Genuinely Thrive in Lahore"
+        ],
+        "candidate": [
+          "Ten Outdoor Plants That Genuinely Thrive in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4839,
+        4839,
+        4978
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/smart-irrigation-save-water": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Smart Irrigation: Cutting Water Use Without Losing Greenery"
+        ],
+        "live": [
+          "Smart Irrigation: Cutting Water Use Without Losing Greenery"
+        ],
+        "candidate": [
+          "Smart Irrigation: Cutting Water Use Without Losing Greenery"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5287,
+        5287,
+        5426
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/what-a-full-landscape-build-involves": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "From Empty Plot to Finished Garden: What a Full Build Involves"
+        ],
+        "live": [
+          "From Empty Plot to Finished Garden: What a Full Build Involves"
+        ],
+        "candidate": [
+          "From Empty Plot to Finished Garden: What a Full Build Involves"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5602,
+        5602,
+        5741
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/design-elements-that-elevate-any-garden": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Five Design Elements That Instantly Elevate Any Garden"
+        ],
+        "live": [
+          "Five Design Elements That Instantly Elevate Any Garden"
+        ],
+        "candidate": [
+          "Five Design Elements That Instantly Elevate Any Garden"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4578,
+        4578,
+        4717
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/commercial-landscape-maintenance-checklist": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "A Commercial Landscape Maintenance Checklist"
+        ],
+        "live": [
+          "A Commercial Landscape Maintenance Checklist"
+        ],
+        "candidate": [
+          "A Commercial Landscape Maintenance Checklist"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4526,
+        4526,
+        4665
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/seasonal-flowers-for-year-round-colour": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Choosing Seasonal Flowers for Year-Round Colour"
+        ],
+        "live": [
+          "Choosing Seasonal Flowers for Year-Round Colour"
+        ],
+        "candidate": [
+          "Choosing Seasonal Flowers for Year-Round Colour"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        4378,
+        4378,
+        4517
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/best-grass-for-lawns-in-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Which Grass Is Best for a Lawn in Lahore?"
+        ],
+        "live": [
+          "Which Grass Is Best for a Lawn in Lahore?"
+        ],
+        "candidate": [
+          "Which Grass Is Best for a Lawn in Lahore?"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        6610,
+        6610,
+        6749
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/lahore-gardening-calendar-month-by-month": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "A Month-by-Month Gardening Calendar for Lahore"
+        ],
+        "live": [
+          "A Month-by-Month Gardening Calendar for Lahore"
+        ],
+        "candidate": [
+          "A Month-by-Month Gardening Calendar for Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        6385,
+        6385,
+        6524
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/artificial-grass-vs-natural-grass-pakistan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Artificial Grass vs Natural Grass in Pakistan"
+        ],
+        "live": [
+          "Artificial Grass vs Natural Grass in Pakistan"
+        ],
+        "candidate": [
+          "Artificial Grass vs Natural Grass in Pakistan"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5788,
+        5788,
+        5927
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/starting-a-rooftop-garden-in-lahore": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "How to Start a Rooftop Garden in Lahore"
+        ],
+        "live": [
+          "How to Start a Rooftop Garden in Lahore"
+        ],
+        "candidate": [
+          "How to Start a Rooftop Garden in Lahore"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5532,
+        5532,
+        5671
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/best-indoor-plants-for-pakistani-homes-and-offices": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Indoor Plants That Actually Survive Pakistani Homes and Offices"
+        ],
+        "live": [
+          "Indoor Plants That Actually Survive Pakistani Homes and Offices"
+        ],
+        "candidate": [
+          "Indoor Plants That Actually Survive Pakistani Homes and Offices"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5371,
+        5371,
+        5510
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    },
+    "/blog/starting-a-kitchen-garden-in-pakistan": {
+      "baseline_vs_live_content": true,
+      "changed_metadata": {},
+      "h1": {
+        "baseline": [
+          "Starting a Kitchen Garden in Pakistan: A Practical Guide"
+        ],
+        "live": [
+          "Starting a Kitchen Garden in Pakistan: A Practical Guide"
+        ],
+        "candidate": [
+          "Starting a Kitchen Garden in Pakistan: A Practical Guide"
+        ]
+      },
+      "headings": {
+        "removed": [],
+        "added": []
+      },
+      "body_chars": [
+        5652,
+        5652,
+        5791
+      ],
+      "images": {
+        "removed": [],
+        "added": []
+      },
+      "in_content_links": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            "",
+            "Shop"
+          ]
+        ]
+      },
+      "lost_ids": [],
+      "other_crawlable_destinations": {
+        "removed": [],
+        "added": [
+          [
+            "/shop",
+            ""
+          ]
+        ]
+      }
+    }
+  }
+}

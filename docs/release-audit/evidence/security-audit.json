@@ -1,0 +1,29 @@
+{
+  "registry": "https://registry.npmjs.org",
+  "afterAll": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "afterProduction": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "dependencies": {
+    "prod": 176,
+    "dev": 367,
+    "optional": 92,
+    "peer": 0,
+    "peerOptional": 0,
+    "total": 590
+  },
+  "next": "16.5.0",
+  "zod": "4.6.7"
+}

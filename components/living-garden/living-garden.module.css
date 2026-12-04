@@ -67,6 +67,7 @@
 .tool[aria-pressed="true"], .zones button[aria-pressed="true"] { border-color: #e6ebd5; background: #e6ebd5; color: #183827; }
 .panel :is(button, input, [tabindex]):focus-visible { outline: 2px solid #f6e1ae; outline-offset: 2px; }
 .panel .viewport:focus-visible { outline-offset: -4px; }
+.status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .placeholder {
   display: grid;
   min-height: calc(var(--scene-height) + var(--garden-controls-height));
@@ -90,81 +91,51 @@
   user-select: none;
 }
 .viewport[data-dragging="true"] { cursor: grabbing; }
-.scene { position: absolute; top: 50%; left: 0; width: calc(var(--scene-height) * 3); aspect-ratio: 3; transform: translate3d(0, -50%, 0); }
+.scene { position: absolute; top: 50%; left: 0; width: calc(var(--scene-height) * 3); transform: translate3d(0, -50%, 0); }
+.landscape, .night { position: absolute; inset: 0; }
+.night { opacity: 0; pointer-events: none; }
+.panel[data-evening="true"] .night { opacity: 1; }
 .panorama { pointer-events: none; object-fit: cover; }
-.water { position: absolute; opacity: .94; pointer-events: none; }
-.shade { position: absolute; z-index: 2; inset: 0; box-shadow: inset 0 -50px 70px -38px #071a1180; pointer-events: none; }
-.lampGlow {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse 3.7% 7% at 44% 54.2%, #ffc77e89, transparent 90%),
-    radial-gradient(ellipse 3.7% 7% at 63% 54.4%, #ffbd7282, transparent 90%),
-    linear-gradient(180deg, #46597d70, transparent 50%);
-  opacity: 0;
-  pointer-events: none;
-}
-.panel[data-evening="true"] :is(.panorama, .water) { filter: brightness(.69) saturate(.83); }
-.panel[data-evening="true"] .lampGlow { opacity: .85; }
-.hotspot, .arrow {
+.water { position: absolute; opacity: .87; pointer-events: none; }
+.shade { position: absolute; z-index: 2; inset: 0 -10px; box-shadow: inset 0 -50px 70px -38px #071a1178; pointer-events: none; }
+.arrow {
   position: absolute;
   z-index: 4;
   display: grid;
   width: 40px;
   height: 40px;
   place-items: center;
-  border: 1px solid #fff9;
+  border: 1px solid #ffffff77;
   border-radius: 50%;
-  background: #173b29e8;
+  background: #153226cc;
   color: #fbf9ef;
   cursor: pointer;
   touch-action: manipulation;
+  top: 50%;
+  transform: translateY(-50%);
 }
-.hotspot { transform: translate(-50%, -50%); box-shadow: 0 0 0 4px #ffffff35, 0 3px 14px #15261d6e; }
-.hotspot:hover, .hotspot[aria-pressed="true"] { background: #f3ebcf; color: #173b29; box-shadow: 0 0 0 5px #f3ebcf52; }
-.hotspot span {
-  position: absolute;
-  bottom: calc(100% + 9px);
-  left: 50%;
-  width: max-content;
-  max-width: 140px;
-  transform: translateX(-50%);
-  border-radius: 3px;
-  padding: 5px 8px;
-  background: #173b29;
-  color: #fff;
-  font-size: .73rem;
-  opacity: 0;
-  pointer-events: none;
-}
-.hotspot:hover span, .hotspot:focus-visible span { opacity: 1; }
-.arrow { z-index: 5; top: 50%; transform: translateY(-50%); }
 .arrow:hover { background: #244f39; }
 .arrow:disabled { opacity: .42; cursor: default; }
 .left { left: 11px; }
 .right { right: 11px; }
-.hint {
-  position: absolute;
-  z-index: 3;
-  bottom: 15px;
-  left: 50%;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  transform: translateX(-50%);
-  border: 1px solid #ffffff66;
-  border-radius: 999px;
-  padding: 7px 12px;
-  background: #102b20e6;
-  color: #f7faef;
-  font-size: .72rem;
-  white-space: nowrap;
-  pointer-events: none;
-}
 
-.controls { display: grid; min-height: 47px; grid-template-columns: 1fr 1fr; align-items: center; gap: 20px; border-bottom: 1px solid #d1e2cf28; padding: 7px 14px; }
-.controlHint, .track span { color: #dbe8d9; font-size: .72rem; }
-.track { display: flex; min-width: 0; align-items: center; gap: 9px; }
-.track input { width: 100%; min-width: 0; min-height: 26px; accent-color: #cbd9b3; cursor: ew-resize; }
+.controls { display: grid; min-height: 47px; place-items: center; border-bottom: 1px solid #d1e2cf28; padding-inline: 12px; }
+.track { display: flex; width: min(100%, 276px); align-items: center; gap: 4px; color: #d8e1cc; }
+.track > svg { flex: none; }
+.compass { position: relative; flex: 1; min-width: 0; padding-block: 5px 3px; }
+.compass svg { display: block; width: 100%; max-height: 31px; overflow: visible; }
+.compass path { fill: none; stroke: #a5b69c; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.compass circle { fill: #f2e2b6; stroke: #172e23; stroke-width: 1; }
+.compass input { position: absolute; inset: 0; width: 100%; height: 100%; appearance: none; background: transparent; cursor: ew-resize; }
+.compass input::-webkit-slider-thumb { width: 18px; height: 30px; appearance: none; background: transparent; }
+.compass input::-moz-range-thumb { width: 18px; height: 30px; border: 0; background: transparent; }
+.compass input:disabled { cursor: default; }
+@media (forced-colors: active) {
+  .compass svg { visibility: hidden; }
+  .compass input { appearance: auto; }
+  .compass input::-webkit-slider-thumb { appearance: auto; }
+  .compass input::-moz-range-thumb { appearance: auto; }
+}
 .zones { display: flex; min-height: 59px; flex-wrap: wrap; align-content: center; gap: 6px; padding: 10px 14px; }
 .zones button { padding-inline: 11px; }
 .detail {
@@ -219,9 +190,13 @@
 .viewerSlot:has(.panel[data-expanded="true"]) { min-height: calc(var(--scene-height) + var(--garden-controls-height) + 55px); }
 
 @media (prefers-reduced-motion: no-preference) {
-  .panorama, .water { transition: filter .5s ease; }
-  .lampGlow { transition: opacity .5s ease; }
-  .hotspot { transition: background-color .2s ease, box-shadow .2s ease; }
+  .landscape {
+    transform: perspective(2200px) rotateY(var(--turn, 0deg)) scale(1.024);
+    transform-origin: var(--gaze, 50%) 50%;
+  }
+  .shade { transform: translateX(var(--shade-shift, 0)); }
+  .night { transition: opacity .7s ease-in-out; }
+  .arrow { transition: background-color .2s ease; }
 }
 
 @media (max-width: 760px) {
@@ -229,8 +204,6 @@
   .intro > p { max-width: 42ch; font-size: .89rem; }
   .viewerSlot { --scene-height: clamp(310px, 52svh, 440px); --garden-controls-height: 278px; }
   .toolbar { padding-inline: 9px; }
-  .controls { grid-template-columns: minmax(0, 1fr); padding-inline: 11px; }
-  .controlHint { display: none; }
   .zones { min-height: 103px; padding: 10px; }
   .zones button { min-height: 35px; padding-inline: 8px; }
   .detail { min-height: 130px; grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 12px 13px; }

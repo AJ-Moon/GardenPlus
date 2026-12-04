@@ -11,18 +11,18 @@ export function AboutPreview() {
       <div className="home-shell home-story-grid">
         <Reveal from="left" duration={0.8} className="home-story-media">
           <figure className="home-story-film">
-            <LazyVideo
-              ambient
-              rootMargin="0px"
-              src="/gardenplus-work/garden-walkthrough.mp4"
-              poster="/gardenplus-work/garden-walkthrough-poster.jpg"
-              label="Completed GardenPlus residential landscape"
-              className="h-full w-full object-cover"
-            />
+            <div className="home-story-reel">
+              <LazyVideo
+                ambient
+                src="/gardenplus-work/our-story-reel.mp4"
+                poster="/gardenplus-work/our-story-poster.webp"
+                label="Completed GardenPlus residential landscape"
+              />
+            </div>
             <figcaption>A walkthrough of a GardenPlus garden</figcaption>
           </figure>
           <div className="home-story-picture">
-            <Image fill sizes="(min-width: 1280px) 260px, (min-width: 900px) 24vw, 35vw" src="/gardenplus-work/garden-pergola.jpg" alt="Timber garden pavilion overlooking a planted water feature" />
+            <Image fill sizes="(min-width: 1200px) 188px, (min-width: 700px) 16vw, 29vw" src="/gardenplus-work/garden-pergola.jpg" alt="Timber garden pavilion overlooking a planted water feature" />
           </div>
         </Reveal>
         <Reveal from="right" delay={0.15} duration={0.8} className="home-story-copy">

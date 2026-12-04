@@ -69,6 +69,11 @@ body:has(.gp-modal[open]) { overflow: hidden; }
   .gp-hero-content div:has(> a) { margin-top: 1.25rem; gap: .5rem; }
 }
 
+html:not([data-gp-motion-ready]) [data-gp-motion] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   [data-gp-motion] { opacity: 1 !important; transform: none !important; }
   .gp-modal[open] { animation: none; }

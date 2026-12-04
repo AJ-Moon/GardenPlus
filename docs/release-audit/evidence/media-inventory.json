@@ -1,0 +1,1680 @@
+{
+  "unique": 92,
+  "local": 71,
+  "baseline": 55,
+  "remote": 21,
+  "newRemote": [],
+  "photos": 65,
+  "videoCount": 6,
+  "issues": [],
+  "duplicates": [
+    [
+      "/gardenplus-work/boq.jpg",
+      "/gardenplus-work/homepage-hero.jpg"
+    ],
+    [
+      "/gardenplus-work/fountain-garden.jpg",
+      "/gardenplus-work/services-hero.jpg"
+    ]
+  ],
+  "assets": [
+    {
+      "src": "/blog/do-plants-clean-smog-lahore.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/do-plants-clean-smog-lahore"
+      ],
+      "alt": [
+        "Tree-lined Lahore street on a hazy winter afternoon (AI illustration)"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 380073,
+      "hash": "c3f6644127f285b6dbd1dfe95984396694e3bcb3950c9dc02014582f1f32bfa8",
+      "width": 1600,
+      "height": 900,
+      "format": "jpeg"
+    },
+    {
+      "src": "/blog/landscaping-cost-by-plot-size-marla-kanal.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/landscaping-cost-by-plot-size-marla-kanal"
+      ],
+      "alt": [
+        "Three Lahore homes with front yards at different stages (AI illustration)"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 257055,
+      "hash": "ade959aedef29eaac904c263497b03ed4efd8d6a508e4161cc7cf86675f1681a",
+      "width": 1600,
+      "height": 900,
+      "format": "jpeg"
+    },
+    {
+      "src": "/blog/lawn-ready-for-wedding-at-home-lahore.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/lawn-ready-for-wedding-at-home-lahore"
+      ],
+      "alt": [
+        "Lahore family garden at dusk readied for a home function (AI illustration)"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 366365,
+      "hash": "91963401fc5546d87c93ac4881fa4d8bdc4f2e288bafba30dfa83263b7225ff6",
+      "width": 1600,
+      "height": 900,
+      "format": "jpeg"
+    },
+    {
+      "src": "/experiences/living-garden-night.webp",
+      "kind": "interactive image",
+      "routes": [
+        "/"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 501894,
+      "hash": "feb0ee496808d022bf5542ab2e7d123e4f555944f0a8d57cdfea554e8e1e6357",
+      "width": 2912,
+      "height": 724,
+      "format": "webp"
+    },
+    {
+      "src": "/experiences/living-garden-wide.webp",
+      "kind": "interactive image",
+      "routes": [
+        "/"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 539404,
+      "hash": "fc0c403c1c20cc6d76cc60fc90521c27625045a76e2044315cfaa419ef4a2872",
+      "width": 2912,
+      "height": 724,
+      "format": "webp"
+    },
+    {
+      "src": "/experiences/living-garden.webp",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "Garden concept with a timber pavilion, a stone waterfall, planted borders, and a bridge over a pond"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 566580,
+      "hash": "e1d88432a8179bfa656493898ace2ccf02f0c576f93c7a2e31aa024fc7757ff7",
+      "width": 2172,
+      "height": 724,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/boq.jpg",
+      "kind": "image",
+      "routes": [
+        "/services/landscape-boq-lahore"
+      ],
+      "alt": [
+        "Wide GardenPlus landscape showing coordinated lawn, paths and planting"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 112446,
+      "hash": "ab7b3fc7ecf2483e2e82001572acc34c5df62751a4aa23ce893ff75693b2019c",
+      "width": 1024,
+      "height": 576,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/civil-works.jpg",
+      "kind": "image",
+      "routes": [
+        "/landscaping/sheikhupura"
+      ],
+      "alt": [
+        "Completed GardenPlus landscape with lawn, planting and built garden features"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 417892,
+      "hash": "3b18a0594047e9d8100f314e1c2c18804cd47171f090d68e0afafb04fd0cf412",
+      "width": 1600,
+      "height": 1200,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/creative/commercial-concept.webp",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "Concept illustration of a landscaped office courtyard"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 251854,
+      "hash": "b1a8a77914ed5c08d61e67de17e13a01b1a4c1049edfd4153fb11db54f77a06e",
+      "width": 1080,
+      "height": 810,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/fountain-garden.webp",
+      "kind": "image",
+      "routes": [
+        "/",
+        "/services"
+      ],
+      "alt": [
+        "A GardenPlus stone fountain surrounded by flower beds and palms",
+        "GardenPlus fountain garden with flowering borders and mature planting"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 267470,
+      "hash": "b8186e3327876bc9b307e6c4a63f131774ad3227bbc0e7220fd1d2a59239c7f0",
+      "width": 1120,
+      "height": 745,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/hardscape-concept.webp",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "Concept illustration of sandstone paving and brick planters"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 213610,
+      "hash": "27d7999610b108368ee38822d584778a979c1a41a14f6e682a5d4ee10094f36d",
+      "width": 1080,
+      "height": 810,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/hero-garden.webp",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "GardenPlus residential landscape with a timber gazebo, lawn and mature planting"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 313172,
+      "hash": "5fae4074e574714ca46a0e4a0e7b97f72d62843be484f72587ffae4d9a378361",
+      "width": 1728,
+      "height": 973,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/hero-portrait.webp",
+      "kind": "responsive image",
+      "routes": [
+        "/"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 77816,
+      "hash": "1122a084eb7efa93f735d159d2b48646d04381ae3cc44093d322ffb0f1e6a666",
+      "width": 480,
+      "height": 941,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/irrigation-concept.webp",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "Concept illustration of drip irrigation beside an ornamental planting"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 116010,
+      "hash": "54f5d1fbd9ba2b8c095e05136602567c08a0559f71f7dd7d74ca89c54a8ce8f6",
+      "width": 720,
+      "height": 540,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/maintenance-concept.webp",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "Concept illustration of a garden border and pruning shears"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 118078,
+      "hash": "eb36a41aec395159de945b83ea2829a48228e1bd5879e249a0ebb2f1c6fec307",
+      "width": 720,
+      "height": 540,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/planter-collection-concept.webp",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "Matte beige, white, charcoal and clay-coloured planters on a landscaped stone terrace"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 232164,
+      "hash": "24f35ef0e0f9fe3c46a251a53a8758fd067ab8f383370a5354260ba10a357681",
+      "width": 1440,
+      "height": 960,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/planter-reveal.webp",
+      "kind": "image",
+      "routes": [
+        "/shop"
+      ],
+      "alt": [
+        "A ribbed sand-coloured planter with an airy olive tree"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 238560,
+      "hash": "530e36d48e5075cdeb4d072dc031a1f75919c8bbc39f07ee7c4f1cb687c74dac",
+      "width": 673,
+      "height": 1100,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/poolside-pavilion.webp",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "Limestone pavilion with planters overlooking a reflecting pool"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 403736,
+      "hash": "ec3159885974a7a5e9729c89b0fa5b16157e9e42e78a7d1c9da64ac1ded4a427",
+      "width": 1280,
+      "height": 960,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/creative/residential-garden.webp",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "A real GardenPlus garden with stepping stones and timber seating"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 196018,
+      "hash": "086e874022a283ff10de84e4b73347321308e2b5aa4a8b320f2202a87357c3c5",
+      "width": 1040,
+      "height": 780,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/design-planning.jpg",
+      "kind": "image",
+      "routes": [
+        "/",
+        "/landscaping-lahore"
+      ],
+      "alt": [
+        "A lawn with layered planting and a raised bed",
+        "GardenPlus residential landscape with a broad lawn and planted borders"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 68099,
+      "hash": "57c7e189be72efff07459832de1f9c7590f278d44c02535c0a8396fe89100533",
+      "width": 640,
+      "height": 480,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/development.jpg",
+      "kind": "image",
+      "routes": [
+        "/clients",
+        "/landscaping/rawalpindi"
+      ],
+      "alt": [
+        "Completed GardenPlus landscape with lawn, planting and built garden features",
+        "Completed GardenPlus lawn with mature trees and garden planting"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 496911,
+      "hash": "1e4498ed62dc692e3ea35915289f0e51a1fb3e5a93f7e6f910d1a9ac602676bb",
+      "width": 1600,
+      "height": 1200,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/flower-beds.jpg",
+      "kind": "image",
+      "routes": [
+        "/",
+        "/faqs"
+      ],
+      "alt": [
+        "Dense pink flowering borders along a garden path",
+        "GardenPlus flowering border beside a paved garden path"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 705735,
+      "hash": "765c4597402d4f68d87de9c1bc051a822b2d64187d8b9ab787c4e29014882789",
+      "width": 1600,
+      "height": 1200,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/fountain-garden.jpg",
+      "kind": "image",
+      "routes": [
+        "/about",
+        "/landscaping-lahore",
+        "/landscaping/sialkot",
+        "/services/garden-design-lahore",
+        "/services/landscape-lighting-lahore"
+      ],
+      "alt": [
+        "Completed GardenPlus landscape with lawn, planting and built garden features",
+        "Formal GardenPlus garden with feature planting and fountain",
+        "GardenPlus fountain garden framed by flowering borders",
+        "GardenPlus fountain garden with flowering borders",
+        "GardenPlus fountain garden with flowering borders in Lahore"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 190248,
+      "hash": "55e64c99181d2b62932eaffa771fffb5f6a7826c3e5af65e03fbbd6021bbb6d5",
+      "width": 1024,
+      "height": 681,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/garden-pergola.jpg",
+      "kind": "image",
+      "routes": [
+        "/",
+        "/contact",
+        "/services/landscape-lighting-lahore",
+        "/services/pergolas-gazebos-lahore"
+      ],
+      "alt": [
+        "Contemporary garden pavilion surrounded by clipped planting",
+        "Garden pavilion surrounded by lawn and planting",
+        "GardenPlus garden pavilion surrounded by lawn and planting",
+        "Timber garden pavilion overlooking a planted water feature"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 210658,
+      "hash": "fe9271a0b5cd63b59d97a154f1c0821e7001cf5350228d2f6c6d6a990b6689b9",
+      "width": 1280,
+      "height": 960,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/garden-pond-poster.jpg",
+      "kind": "poster",
+      "routes": [
+        "/",
+        "/portfolio",
+        "/services",
+        "/services/pergolas-gazebos-lahore",
+        "/services/water-features-fountains-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 96258,
+      "hash": "3ddd7f3e75b184ffe8e58bf2760604af5c66bcfb35e4a3de529a9cc686a89140",
+      "width": 848,
+      "height": 480,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/garden-pond.jpg",
+      "kind": "image",
+      "routes": [
+        "/services/water-features-fountains-lahore"
+      ],
+      "alt": [
+        "Garden pond with water plants and stepping stones"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 476598,
+      "hash": "da2ec6e2d19cc8574397cc5317ea527aeb2687ff92fe6f63b80f6dbd0baa710f",
+      "width": 1280,
+      "height": 1165,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/garden-pond.mp4",
+      "kind": "video",
+      "routes": [
+        "/",
+        "/portfolio",
+        "/services",
+        "/services/pergolas-gazebos-lahore",
+        "/services/water-features-fountains-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 1572821,
+      "hash": "f656bcfed569f981c181050f6c490d2f72061c7308dfdaaf9f777a605c20c7c6"
+    },
+    {
+      "src": "/gardenplus-work/garden-seating.jpg",
+      "kind": "image",
+      "routes": [
+        "/landscaping/gujranwala",
+        "/services/landscape-civil-works-lahore",
+        "/services/pergolas-gazebos-lahore"
+      ],
+      "alt": [
+        "Built-in garden seating and timber structures within a lawn",
+        "Completed GardenPlus landscape with lawn, planting and built garden features",
+        "Timber garden seating structures arranged on a lawn"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 296368,
+      "hash": "c6e74b14db196b74be4ddfa8443125a83744a77db12861e64feb2df9e96e0c5b",
+      "width": 1280,
+      "height": 960,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/garden-structures.jpg",
+      "kind": "image",
+      "routes": [
+        "/about",
+        "/landscaping/peshawar"
+      ],
+      "alt": [
+        "Completed GardenPlus landscape with lawn, planting and built garden features",
+        "GardenPlus timber gazebo surrounded by a completed landscape"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 395809,
+      "hash": "cba89d32ba105c16358eabcf53e3ac1d8d3e03481187415f512d65ecb1b92546",
+      "width": 1600,
+      "height": 1200,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/garden-walkthrough-poster.jpg",
+      "kind": "poster",
+      "routes": [
+        "/portfolio",
+        "/services",
+        "/services/lawn-maintenance-lahore",
+        "/services/plant-supply-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 81761,
+      "hash": "66bbef1760a6189113cab5d7cbf2ff9677d453ac7c93740e31101791e8035106",
+      "width": 464,
+      "height": 832,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/garden-walkthrough.mp4",
+      "kind": "video",
+      "routes": [
+        "/portfolio",
+        "/services",
+        "/services/lawn-maintenance-lahore",
+        "/services/plant-supply-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 2455514,
+      "hash": "81e280f79c1e3f640f309b534e4b711620839e1d9ad7e4396b4af060e11d0296"
+    },
+    {
+      "src": "/gardenplus-work/garden-water-wall-poster.jpg",
+      "kind": "poster",
+      "routes": [
+        "/",
+        "/portfolio",
+        "/services",
+        "/services/landscape-civil-works-lahore",
+        "/services/pergolas-gazebos-lahore",
+        "/services/water-features-fountains-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 96561,
+      "hash": "e037438be8933ab4a1ca25443cc60cbc8e729415037c7731baa025d364d991eb",
+      "width": 832,
+      "height": 464,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/garden-water-wall.mp4",
+      "kind": "video",
+      "routes": [
+        "/",
+        "/portfolio",
+        "/services",
+        "/services/landscape-civil-works-lahore",
+        "/services/pergolas-gazebos-lahore",
+        "/services/water-features-fountains-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 2131230,
+      "hash": "0492cc42852a76a66628a3accd3358930b5b2425a3402564c6622f5f1490692d"
+    },
+    {
+      "src": "/gardenplus-work/hardscape.jpg",
+      "kind": "image",
+      "routes": [
+        "/landscaping/quetta"
+      ],
+      "alt": [
+        "Completed GardenPlus landscape with lawn, planting and built garden features"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 245802,
+      "hash": "e88dc86e1dd71a8ed38fbdafab222f7b6f04ff34a9efa1468678ff2087a08449",
+      "width": 1280,
+      "height": 960,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/homepage-hero.jpg",
+      "kind": "image",
+      "routes": [
+        "/landscaping-pakistan",
+        "/landscaping/islamabad"
+      ],
+      "alt": [
+        "Completed GardenPlus landscape with lawn, planting and built garden features",
+        "GardenPlus residential landscape with a timber gazebo, lawn and mature planting"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 112446,
+      "hash": "ab7b3fc7ecf2483e2e82001572acc34c5df62751a4aa23ce893ff75693b2019c",
+      "width": 1024,
+      "height": 576,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/irrigation.jpg",
+      "kind": "image",
+      "routes": [
+        "/landscaping-lahore",
+        "/landscaping/multan"
+      ],
+      "alt": [
+        "Completed GardenPlus landscape with lawn, planting and built garden features",
+        "Healthy GardenPlus lawn and established planting supported by irrigation"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 232386,
+      "hash": "d8769e7362475dd39bf38d9768c32569eb7911ca1393c2e6307b329a46e0ca37",
+      "width": 1280,
+      "height": 960,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/landscape-courtyard.jpg",
+      "kind": "image",
+      "routes": [
+        "/portfolio",
+        "/services/garden-design-lahore",
+        "/services/landscape-boq-lahore"
+      ],
+      "alt": [
+        "Completed courtyard showing hardscape, water and planting elements",
+        "GardenPlus courtyard landscape with a pavilion and water feature",
+        "GardenPlus courtyard landscape with geometric paving and a pavilion"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 286817,
+      "hash": "8c34453df303784a0c104d562f589fd7c8f976af769c626010d83cc69f863505",
+      "width": 1280,
+      "height": 960,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/landscape-design-3d-poster.jpg",
+      "kind": "poster",
+      "routes": [
+        "/",
+        "/portfolio",
+        "/services",
+        "/services/garden-design-lahore",
+        "/services/landscape-boq-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 375713,
+      "hash": "ae5a538030ec104bbc4c25b6a9883b122ff9d0ede59636c7235f03a65a7b0660",
+      "width": 2560,
+      "height": 1440,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/landscape-design-3d.mp4",
+      "kind": "video",
+      "routes": [
+        "/",
+        "/portfolio",
+        "/services",
+        "/services/garden-design-lahore",
+        "/services/landscape-boq-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 9099704,
+      "hash": "2b6ac3651b90d67f81145e808c8d608f7c32bc276c7c86590c57975604fd0446"
+    },
+    {
+      "src": "/gardenplus-work/landscape-pathway-poster.jpg",
+      "kind": "poster",
+      "routes": [
+        "/portfolio",
+        "/services",
+        "/services/hardscaping-lahore",
+        "/services/landscape-civil-works-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 36497,
+      "hash": "48a8cbd194d317f9da75f383d19e17479e752c339baf25d2d86fa8c365c273d4",
+      "width": 480,
+      "height": 848,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/landscape-pathway.mp4",
+      "kind": "video",
+      "routes": [
+        "/portfolio",
+        "/services",
+        "/services/hardscaping-lahore",
+        "/services/landscape-civil-works-lahore"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 400268,
+      "hash": "a1d6917d865289a69c271d07604c046712e15ee0b7dbba410f50e67a04c1f2da"
+    },
+    {
+      "src": "/gardenplus-work/maintenance.jpg",
+      "kind": "image",
+      "routes": [
+        "/landscaping-lahore"
+      ],
+      "alt": [
+        "Maintained GardenPlus flower beds beside a healthy lawn"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 226586,
+      "hash": "586b10a6ec4f4f933ff7cb1c77c817c6ae48211a4fadc7b000c9b5cea0023448",
+      "width": 1024,
+      "height": 768,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/our-story-poster.webp",
+      "kind": "poster",
+      "routes": [
+        "/"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 53226,
+      "hash": "7be91a76e96a72d7dabc5286e38f7067d522b0e407266464419d577adc861dff",
+      "width": 640,
+      "height": 480,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/our-story-reel.mp4",
+      "kind": "video",
+      "routes": [
+        "/"
+      ],
+      "alt": [],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 2134348,
+      "hash": "b39161a1b67d8079fc37b9afdcf8770d17710713eb328a97f2cf9e4dafed9b3d"
+    },
+    {
+      "src": "/gardenplus-work/pool-landscape.jpg",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "Long pool alongside lush border planting"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 224481,
+      "hash": "29fceac4170411fd68c802f40aa7591bb5e4d7822e1d16980f4c7b38d96e1125",
+      "width": 1024,
+      "height": 768,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/boq.webp",
+      "kind": "image",
+      "routes": [
+        "/services"
+      ],
+      "alt": [
+        "Wide GardenPlus landscape showing coordinated lawn, paths and planting"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 88212,
+      "hash": "4a4fe27f9ed427687940e9c4d2ccaff4993e7a51f8b065810f65588b33570df2",
+      "width": 768,
+      "height": 576,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/coral_flowering_hedge_along_garden_path.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/lawn-maintenance-lahore",
+        "/services/plant-supply-lahore"
+      ],
+      "alt": [
+        "Dense flowering beds planted along a GardenPlus garden path",
+        "Maintained GardenPlus flowering borders beside a paved garden path"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 431740,
+      "hash": "60c51890e523351a4242775f7e4652ba1925cc1dfb80e9bb9eae75350e405419",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/elegant_pool_pavilion_garden.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/hardscaping-lahore"
+      ],
+      "alt": [
+        "GardenPlus hardscape with geometric paving and water features"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 263732,
+      "hash": "0c18aaf8f8598e39d86b5f3048663493bba051e48513574a93b6c50b889438a5",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/garden_path_through_lush_lawn.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/irrigation-systems-pakistan",
+        "/services/landscape-development-lahore",
+        "/services/plant-supply-lahore"
+      ],
+      "alt": [
+        "Completed GardenPlus lawn with curved planting beds",
+        "Even green lawn with established planted borders",
+        "GardenPlus lawn edged with shrubs, palms and flowering plants"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 379434,
+      "hash": "734e4cf8503a089e57175d5e76dd6088871994747dc5fc40924a144d36175a42",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/golden_marigold_garden_walkway.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/landscape-lighting-lahore",
+        "/services/lawn-maintenance-lahore",
+        "/services/plant-supply-lahore"
+      ],
+      "alt": [
+        "Flower borders and lawn within a maintained GardenPlus landscape",
+        "GardenPlus garden at dusk with uplighting around trees and planted borders"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 409298,
+      "hash": "7d4e933b8dc65c1bb589d978af20f99e2f5d6cd723f1f9c121b3761e58907806",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/mediterranean_terrace_with_silver_fan_palms.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/garden-hose-pipes-watering-lahore",
+        "/services/irrigation-systems-pakistan"
+      ],
+      "alt": [
+        "Healthy GardenPlus lawn and established planting supported by irrigation"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 326102,
+      "hash": "512521c372c9bc81cda1f97f8821e37971241e7b17be08b207061005332b40df",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/mediterranean_villa_garden_in_soft_daylight.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/garden-design-lahore",
+        "/services/landscape-boq-lahore",
+        "/services/landscape-development-lahore"
+      ],
+      "alt": [
+        "Completed residential garden planned around lawn and planted edges",
+        "Completed residential landscape with lawn and layered planting",
+        "GardenPlus residential landscape with a broad lawn and planted borders"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 344306,
+      "hash": "78e7aae1e04e5cb1f1944fc64e836d662ff2c8676322633838aecdb6af634a4d",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/serene_garden_bench_under_woven_nests.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/irrigation-systems-pakistan",
+        "/services/landscape-development-lahore",
+        "/services/lawn-maintenance-lahore",
+        "/services/tree-plantation-lahore"
+      ],
+      "alt": [
+        "Completed GardenPlus lawn with mature trees and landscape planting",
+        "Developed GardenPlus lawn with mature trees and garden lighting",
+        "Large maintained lawn with trees and perimeter planting",
+        "Mature lawn, trees and garden beds under ongoing care"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 421256,
+      "hash": "50406ffea72d5770a3188dc57b923b5422a3445090b6e3f87e4d2b9361d0ba45",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/serene_gazebo_pond_garden.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/water-features-fountains-lahore"
+      ],
+      "alt": [
+        "GardenPlus pond bordered by flowering ground cover and a garden bridge"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 339326,
+      "hash": "dfa64c10927339b42d13411cb0104442df59d79e5808918952a68fa59b334249",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/serene_tropical_garden_gazebo_lounge.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/pergolas-gazebos-lahore"
+      ],
+      "alt": [
+        "Timber GardenPlus gazebo set within a landscaped garden"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 286976,
+      "hash": "5bd9d2b461f2a88c8f71b8ee5798133648466e31bcef7f18b8d569eb4726b878",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/service-cards/refined/symmetrical_courtyard_with_yellow_blooms.webp",
+      "kind": "image",
+      "routes": [
+        "/services",
+        "/services/hardscaping-lahore",
+        "/services/landscape-civil-works-lahore"
+      ],
+      "alt": [
+        "GardenPlus paved courtyard with grass-joint grid detailing",
+        "Large grass-joint paved courtyard completed by GardenPlus"
+      ],
+      "originalReference": false,
+      "liveReference": false,
+      "bytes": 265450,
+      "hash": "f7fd8d8c3c2ce39d39aec28867a86d7f3bcf8e1061037d2c7d98adf40ef5c2e1",
+      "width": 1120,
+      "height": 840,
+      "format": "webp"
+    },
+    {
+      "src": "/gardenplus-work/services-hero.jpg",
+      "kind": "image",
+      "routes": [
+        "/landscaping/faisalabad"
+      ],
+      "alt": [
+        "Completed GardenPlus landscape with lawn, planting and built garden features"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 190248,
+      "hash": "55e64c99181d2b62932eaffa771fffb5f6a7826c3e5af65e03fbbd6021bbb6d5",
+      "width": 1024,
+      "height": 681,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/soft-landscaping.jpg",
+      "kind": "image",
+      "routes": [
+        "/",
+        "/landscaping-lahore",
+        "/landscaping/karachi"
+      ],
+      "alt": [
+        "Completed GardenPlus landscape with lawn, planting and built garden features",
+        "Curving path with stepping stones, lawn and garden beds",
+        "GardenPlus lawn edged with shrubs, palms and flowering plants"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 156828,
+      "hash": "feb787df503960d35fcca4626c6e23997e8b67c22d4471ccf79ffc7f71fe71df",
+      "width": 1040,
+      "height": 780,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/stepping-stones.jpg",
+      "kind": "image",
+      "routes": [
+        "/services/hardscaping-lahore",
+        "/services/landscape-civil-works-lahore"
+      ],
+      "alt": [
+        "Irregular stepping-stone path installed through a planted garden",
+        "Stepping-stone route through a compact planted garden"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 166027,
+      "hash": "cd5abaee44f6f37131a43250ae179d90a39d2bf75aad8f896c5781fbf3589325",
+      "width": 1024,
+      "height": 768,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/water-bodies.jpg",
+      "kind": "image",
+      "routes": [
+        "/"
+      ],
+      "alt": [
+        "An existing GardenPlus landscape with a pond, bridge and planted banks"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 529395,
+      "hash": "47c16a0e9daabba7d830e53dd9ff51480adef5e187d31b394a51c6ba6d900bfc",
+      "width": 1600,
+      "height": 1200,
+      "format": "jpeg"
+    },
+    {
+      "src": "/gardenplus-work/water-fountain.jpg",
+      "kind": "image",
+      "routes": [
+        "/services/water-features-fountains-lahore"
+      ],
+      "alt": [
+        "Circular fountain constructed within a formal courtyard"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 133560,
+      "hash": "4bfb778ef54305cf4973dd6bde5aa4d3789130264f4a252baec34f5f392ff636",
+      "width": 1280,
+      "height": 719,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/design.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/landscape-site-visit-lahore-checklist"
+      ],
+      "alt": [
+        "Garden layout with planting beds and a central path"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 263565,
+      "hash": "c8babcdd8b0b38d4cefa07db4a3a0cd9ce5fe42f9b23fa4bb3e8c828dbacb895",
+      "width": 1200,
+      "height": 675,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/development.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/garden-drainage-lahore-monsoon"
+      ],
+      "alt": [
+        "Bulldozer working on exposed ground"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 427117,
+      "hash": "957289b9d44cca566345123cfc71cd76304d566c674a667ba9b104c450499e85",
+      "width": 1200,
+      "height": 1800,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/hardscape.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/small-garden-design-lahore-homes"
+      ],
+      "alt": [
+        "Stone garden steps bordered by planting"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 223273,
+      "hash": "3e31fb2cfb147e452581cceafc78cb106232776746e98762b9e37546bac515af",
+      "width": 1200,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/irrigation.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/drip-vs-sprinkler-irrigation-pakistan-gardens"
+      ],
+      "alt": [
+        "Sprinkler watering flowering plants"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 93431,
+      "hash": "a983c60f10a0984e8228fc572b358ab4969f91977b2dc42b2d00f60ab538ee9a",
+      "width": 1200,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/lighting.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/landscape-lighting-lahore-planning-guide"
+      ],
+      "alt": [
+        "Garden light illuminating flowers and a tree beside a path"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 416550,
+      "hash": "d4db185e1ced8f95d6909ed105c3dfd5af3b8c6745b8dfe9e13b74a011be38a9",
+      "width": 1200,
+      "height": 1600,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/maintenance.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/commercial-landscape-handover-pakistan"
+      ],
+      "alt": [
+        "Lawn mower maintaining a grassed area"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 172659,
+      "hash": "bed5bad4bfb23cb3187d02c02e2ec7fba056167de27dc1e33bb49f8d991f61e9",
+      "width": 1200,
+      "height": 801,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/planning.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/landscape-boq-pakistan-quotation-checklist"
+      ],
+      "alt": [
+        "Drawings and project documents beside a hard hat"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 98635,
+      "hash": "c2a11e95aee1ff3f43519b3bfa3acce6858d0d01d22e789673dc5a152617f678",
+      "width": 1200,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/planting.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/soil-preparation-new-garden-pakistan"
+      ],
+      "alt": [
+        "Hands preparing soil around garden plants"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 401077,
+      "hash": "0084d04908452b7f0d4cb1416e31d722c2047392e63921b6bf1fbb7a85c21f95",
+      "width": 1200,
+      "height": 1800,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/structures.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/pergola-gazebo-lahore-garden-planning"
+      ],
+      "alt": [
+        "A planted pergola forming a shaded garden structure"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 226954,
+      "hash": "f0ef370f2a0608096ffaefda57d64247ea9c95f8353adce3269ec76b76f4192b",
+      "width": 1200,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "src": "/services/water-features.jpg",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/garden-water-features-pakistan-planning-maintenance"
+      ],
+      "alt": [
+        "A fountain and water channel between planted garden beds"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "bytes": 505828,
+      "hash": "c6eacbfa20910d88784269da8f8b61134e704dc01c9e4d5aab2ba7616da903fd",
+      "width": 1200,
+      "height": 1800,
+      "format": "jpeg"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=2000&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/about",
+        "/blog/artificial-grass-vs-natural-grass-pakistan",
+        "/blog/best-grass-for-lawns-in-lahore",
+        "/blog/best-indoor-plants-for-pakistani-homes-and-offices",
+        "/blog/commercial-landscape-handover-pakistan",
+        "/blog/commercial-landscape-maintenance-checklist",
+        "/blog/design-elements-that-elevate-any-garden",
+        "/blog/designing-a-lawn-that-stays-green-all-year",
+        "/blog/do-plants-clean-smog-lahore",
+        "/blog/drip-vs-sprinkler-irrigation-pakistan-gardens",
+        "/blog/garden-drainage-lahore-monsoon",
+        "/blog/garden-water-features-pakistan-planning-maintenance",
+        "/blog/lahore-gardening-calendar-month-by-month",
+        "/blog/landscape-boq-pakistan-quotation-checklist",
+        "/blog/landscape-lighting-lahore-planning-guide",
+        "/blog/landscape-site-visit-lahore-checklist",
+        "/blog/landscaping-cost-by-plot-size-marla-kanal",
+        "/blog/lawn-ready-for-wedding-at-home-lahore",
+        "/blog/outdoor-plants-for-lahore-homes",
+        "/blog/pergola-gazebo-lahore-garden-planning",
+        "/blog/seasonal-flowers-for-year-round-colour",
+        "/blog/small-garden-design-lahore-homes",
+        "/blog/smart-irrigation-save-water",
+        "/blog/soil-preparation-new-garden-pakistan",
+        "/blog/starting-a-kitchen-garden-in-pakistan",
+        "/blog/starting-a-rooftop-garden-in-lahore",
+        "/blog/what-a-full-landscape-build-involves",
+        "/clients",
+        "/faqs",
+        "/landscaping-cost-lahore",
+        "/landscaping-lahore",
+        "/landscaping-pakistan",
+        "/landscaping/bahria-town-lahore",
+        "/landscaping/bedian-road-lahore",
+        "/landscaping/cantt-lahore",
+        "/landscaping/dha-lahore",
+        "/landscaping/faisalabad",
+        "/landscaping/gujranwala",
+        "/landscaping/gulberg-lahore",
+        "/landscaping/islamabad",
+        "/landscaping/johar-town-lahore",
+        "/landscaping/karachi",
+        "/landscaping/model-town-lahore",
+        "/landscaping/multan",
+        "/landscaping/peshawar",
+        "/landscaping/quetta",
+        "/landscaping/raiwind-road-lahore",
+        "/landscaping/rawalpindi",
+        "/landscaping/sabzazar-and-iqbal-town-lahore",
+        "/landscaping/sheikhupura",
+        "/landscaping/sialkot",
+        "/landscaping/wapda-town-lahore",
+        "/services",
+        "/services/artificial-grass-pakistan",
+        "/services/commercial-landscaping-pakistan",
+        "/services/farmhouse-landscaping-lahore",
+        "/services/garden-accessories-lahore",
+        "/services/garden-design-lahore",
+        "/services/garden-hose-pipes-watering-lahore",
+        "/services/garden-maintenance-contracts-lahore",
+        "/services/hardscaping-lahore",
+        "/services/indoor-plants-office-lahore",
+        "/services/irrigation-systems-pakistan",
+        "/services/kitchen-gardening-lahore",
+        "/services/landscape-boq-lahore",
+        "/services/landscape-civil-works-lahore",
+        "/services/landscape-development-lahore",
+        "/services/landscape-lighting-lahore",
+        "/services/lawn-grass-installation-lahore",
+        "/services/lawn-maintenance-lahore",
+        "/services/mali-gardener-service-lahore",
+        "/services/pergolas-gazebos-lahore",
+        "/services/plant-supply-lahore",
+        "/services/rooftop-garden-lahore",
+        "/services/swimming-pool-landscaping-lahore",
+        "/services/tree-plantation-lahore",
+        "/services/tree-pruning-lahore",
+        "/services/vertical-gardens-pakistan",
+        "/services/water-features-fountains-lahore"
+      ],
+      "alt": [],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog"
+      ],
+      "alt": [],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1458245201577-fc8a130b8829?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/artificial-grass-vs-natural-grass-pakistan",
+        "/blog/designing-a-lawn-that-stays-green-all-year"
+      ],
+      "alt": [
+        "Lawn mower cutting a strip through healthy green grass"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1468327768560-75b778cbb551?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/seasonal-flowers-for-year-round-colour"
+      ],
+      "alt": [
+        "Bedding display of tulips in full flower"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1503149779833-1de50ebe5f8a?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/services/vertical-gardens-pakistan"
+      ],
+      "alt": [
+        "Dense tropical foliage with large glossy leaves"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1512699355324-f07e3106dae5?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/landscaping/raiwind-road-lahore"
+      ],
+      "alt": [
+        "Aerial view of a residential neighbourhood with gardens and street trees"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1520302630591-fd1c66edc19d?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/outdoor-plants-for-lahore-homes",
+        "/blog/starting-a-rooftop-garden-in-lahore",
+        "/services/rooftop-garden-lahore"
+      ],
+      "alt": [
+        "Mixed succulent planting in a drought-tolerant scheme"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1524247108137-732e0f642303?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/landscaping/johar-town-lahore"
+      ],
+      "alt": [
+        "Gardener planting flowering plants into a bed beside a wall"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1534710961216-75c88202f43e?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/landscaping/gulberg-lahore",
+        "/services/garden-maintenance-contracts-lahore"
+      ],
+      "alt": [
+        "Layered perennial border with purple flowering plants"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1555955208-94f6fafea771?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/lahore-gardening-calendar-month-by-month"
+      ],
+      "alt": [
+        "Hands planting young flowering plants into prepared soil"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/commercial-landscape-maintenance-checklist",
+        "/landscaping/cantt-lahore",
+        "/services/commercial-landscaping-pakistan"
+      ],
+      "alt": [
+        "Wide mown lawn in front of a large institutional building"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1568393691622-c7ba131d63b4?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/best-grass-for-lawns-in-lahore",
+        "/landscaping/wapda-town-lahore",
+        "/services/artificial-grass-pakistan",
+        "/services/lawn-grass-installation-lahore"
+      ],
+      "alt": [
+        "Dog resting on a well-kept green family lawn"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1571939228382-b2f2b585ce15?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/landscaping/bahria-town-lahore",
+        "/services/farmhouse-landscaping-lahore"
+      ],
+      "alt": [
+        "Large house with a landscaped front lawn and mature planting"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1584479898061-15742e14f50d?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/smart-irrigation-save-water",
+        "/blog/starting-a-kitchen-garden-in-pakistan",
+        "/services/kitchen-gardening-lahore"
+      ],
+      "alt": [
+        "Raised vegetable beds planted with leafy crops"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/design-elements-that-elevate-any-garden",
+        "/landscaping/model-town-lahore"
+      ],
+      "alt": [
+        "Garden path lined with flowering rose bushes and clipped hedging"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1592150621744-aca64f48394a?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/best-indoor-plants-for-pakistani-homes-and-offices",
+        "/landscaping/sabzazar-and-iqbal-town-lahore",
+        "/services/garden-accessories-lahore",
+        "/services/indoor-plants-office-lahore"
+      ],
+      "alt": [
+        "Indoor plants in decorative pots beside a window"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1596436889106-be35e843f974?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/services/swimming-pool-landscaping-lahore"
+      ],
+      "alt": [
+        "Resort swimming pool surrounded by planting and lit at dusk"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1598902108854-10e335adac99?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/landscaping/bedian-road-lahore"
+      ],
+      "alt": [
+        "Green garden with mature trees and dense underplanting"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/landscaping/dha-lahore"
+      ],
+      "alt": [
+        "Modern house with a level lawn and a mature feature tree"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1605117882932-f9e32b03fea9?q=80&w=1600&auto=format&fit=crop",
+      "kind": "image",
+      "routes": [
+        "/blog",
+        "/blog/what-a-full-landscape-build-involves",
+        "/landscaping-cost-lahore",
+        "/services/mali-gardener-service-lahore",
+        "/services/tree-pruning-lahore"
+      ],
+      "alt": [
+        "Gardener mowing a lawn outside a house"
+      ],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    },
+    {
+      "src": "https://maps.google.com/maps?q=22%2C%202nd%20Floor%2C%20Center%20Point%20Plaza%2C%20Main%20Boulevard%2C%20Gulberg%2C%20Lahore.&z=15&output=embed",
+      "kind": "embed",
+      "routes": [
+        "/contact"
+      ],
+      "alt": [],
+      "originalReference": true,
+      "liveReference": true,
+      "external": true
+    }
+  ]
+}

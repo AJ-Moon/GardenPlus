@@ -1,21 +1,21 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { motion, useInView, useReducedMotion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { stats } from "@/lib/site-content";
 
 function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
   const prefersReducedMotion = useReducedMotion();
   const [displayValue, setDisplayValue] = useState(value);
 
   useEffect(() => {
-    if (!isInView || prefersReducedMotion) return;
+    const counter = ref.current;
+    if (!counter || prefersReducedMotion || typeof IntersectionObserver === "undefined") return;
 
     const duration = 2000;
-    const start = performance.now();
-    let frame: number;
+    let start = 0;
+    let frame = 0;
 
     const tick = (now: number) => {
       const progress = Math.min((now - start) / duration, 1);
@@ -25,9 +25,18 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
       if (progress < 1) frame = requestAnimationFrame(tick);
     };
 
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
-  }, [isInView, value, prefersReducedMotion]);
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      start = performance.now();
+      frame = requestAnimationFrame(tick);
+    }, { rootMargin: "-100px" });
+    observer.observe(counter);
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+    };
+  }, [value, prefersReducedMotion]);
 
   return (
     <span ref={ref}>

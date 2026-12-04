@@ -395,7 +395,7 @@ export default function LandscapingCostPage() {
             you need, or call{" "}
             <a
               href={`tel:${siteConfig.phoneHref}`}
-              className="text-primary hover:underline"
+              className="text-primary underline underline-offset-4"
             >
               {siteConfig.phone}
             </a>{" "}

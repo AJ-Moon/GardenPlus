@@ -1,0 +1,36 @@
+{
+  "surface": "Chrome, 390 × 844 touch emulation, main-thread metrics only",
+  "resource": [
+    {
+      "status": "day, waterfall in view",
+      "seconds": 5.01,
+      "mainThreadTaskMs": 216,
+      "jsHeapUsedMiB": 10.61,
+      "heapDeltaMiB": 0.62
+    },
+    {
+      "status": "night, waterfall in view",
+      "seconds": 5.01,
+      "mainThreadTaskMs": 197,
+      "jsHeapUsedMiB": 9.38,
+      "heapDeltaMiB": 0.4
+    },
+    {
+      "status": "garden offscreen",
+      "seconds": 5,
+      "mainThreadTaskMs": 54,
+      "jsHeapUsedMiB": 9.52,
+      "heapDeltaMiB": 0
+    }
+  ],
+  "request": [
+    {
+      "url": "/experiences/living-garden-wide.webp",
+      "bytes": 194810
+    },
+    {
+      "url": "/experiences/living-garden-night.webp",
+      "bytes": 172752
+    }
+  ]
+}

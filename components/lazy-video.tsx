@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { useReducedMotion } from "framer-motion";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { Pause, Play } from "lucide-react";
 
 type LazyVideoProps = {
   src: string;
@@ -10,9 +10,17 @@ type LazyVideoProps = {
   className?: string;
   /** Muted, looping background-style playback (no controls). */
   ambient?: boolean;
-  /** How far outside the viewport to start loading. */
+  /** How far outside the viewport to load a manually played video. */
   rootMargin?: string;
 };
+
+const motionQuery = "(prefers-reduced-motion: reduce)";
+
+function subscribeToMotion(notify: () => void) {
+  const preference = window.matchMedia(motionQuery);
+  preference.addEventListener("change", notify);
+  return () => preference.removeEventListener("change", notify);
+}
 
 /**
  * Video that downloads nothing (not even its poster) until it is near the
@@ -20,11 +28,8 @@ type LazyVideoProps = {
  * hero's stylesheet, fonts and image on first load, which pushed homepage
  * mobile LCP to 5.7–6.5 s in Lighthouse (21 Nov 2026).
  *
- * Ambient videos (2.4 MB on the homepage) should use rootMargin="0px" so a
- * visitor who never scrolls never downloads them.
- *
- * Ambient videos autoplay muted once visible, unless the visitor prefers
- * reduced motion; they then get the poster and native controls instead.
+ * Ambient videos wait until visible, pause offscreen, and offer the poster
+ * and native controls when reduced motion is enabled.
  */
 export function LazyVideo({
   src,
@@ -36,35 +41,68 @@ export function LazyVideo({
 }: LazyVideoProps) {
   const ref = useRef<HTMLVideoElement>(null);
   const [near, setNear] = useState(false);
-  const reducedMotion = useReducedMotion();
+  const [visible, setVisible] = useState(false);
+  const [userPaused, setUserPaused] = useState(false);
+  const reducedMotion = useSyncExternalStore(
+    subscribeToMotion,
+    () => window.matchMedia(motionQuery).matches,
+    () => true,
+  );
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    if (!("IntersectionObserver" in window)) {
-      const frame = requestAnimationFrame(() => setNear(true));
-      return () => cancelAnimationFrame(frame);
+
+    function update(inView: boolean) {
+      if (inView) setNear(true);
+      if (ambient) setVisible(inView);
+    }
+
+    if (typeof IntersectionObserver === "undefined") {
+      const measure = () => {
+        if (!ambient) {
+          update(true);
+          return;
+        }
+        const { top, bottom } = el.getBoundingClientRect();
+        update(bottom > 0 && top < window.innerHeight);
+      };
+      const frame = requestAnimationFrame(measure);
+      if (ambient) {
+        window.addEventListener("scroll", measure, { passive: true });
+        window.addEventListener("resize", measure);
+      }
+      return () => {
+        cancelAnimationFrame(frame);
+        window.removeEventListener("scroll", measure);
+        window.removeEventListener("resize", measure);
+      };
     }
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          setNear(true);
-          observer.disconnect();
-        }
+        update(entry.isIntersecting);
+        if (entry.isIntersecting && !ambient) observer.disconnect();
       },
-      { rootMargin },
+      { rootMargin: ambient ? "0px" : rootMargin },
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, [rootMargin]);
+  }, [ambient, rootMargin]);
 
-  const autoplay = ambient && reducedMotion === false;
+  const autoplay = ambient && !reducedMotion && !userPaused;
 
   useEffect(() => {
-    if (!near || !ambient) return;
-    if (autoplay) ref.current?.play().catch(() => {});
-    else ref.current?.pause();
-  }, [near, ambient, autoplay]);
+    const video = ref.current;
+    if (!near || !ambient || !video) return;
+
+    const syncPlayback = () => {
+      if (autoplay && visible && !document.hidden) void video.play().catch(() => {});
+      else video.pause();
+    };
+    syncPlayback();
+    document.addEventListener("visibilitychange", syncPlayback);
+    return () => document.removeEventListener("visibilitychange", syncPlayback);
+  }, [near, ambient, autoplay, visible]);
 
   return (
     <>
@@ -76,12 +114,24 @@ export function LazyVideo({
         playsInline
         muted={ambient}
         loop={ambient}
-        autoPlay={near && autoplay}
-        controls={!autoplay}
+        autoPlay={near && visible && autoplay}
+        controls={!ambient || reducedMotion}
         preload={near && autoplay ? "auto" : "none"}
         poster={near ? poster : undefined}
         src={near ? src : undefined}
       />
+      {ambient && near && !reducedMotion && (
+        <button
+          type="button"
+          data-gp-js
+          data-video-playback
+          aria-label={userPaused ? "Play garden video" : "Pause garden video"}
+          title={userPaused ? "Play garden video" : "Pause garden video"}
+          onClick={() => setUserPaused(!userPaused)}
+        >
+          {userPaused ? <Play aria-hidden="true" size={16} /> : <Pause aria-hidden="true" size={16} />}
+        </button>
+      )}
       <noscript>
         <video
           aria-label={label}

@@ -21,14 +21,14 @@ export function LivingGarden() {
         <noscript>
           <figure className={styles.fallback}>
             <div className={styles.fallbackImage}>
-              <Image src={panorama.src} alt={panorama.alt} fill sizes="(max-width: 760px) 100vw, 1192px" />
+              <Image src={panorama.stillSrc} alt={panorama.alt} fill sizes="(max-width: 760px) 100vw, 1192px" />
             </div>
             <figcaption>Explore the services featured in this garden concept</figcaption>
             <ul>{gardenFeatures.map(({ name, path }) => <li key={name}><Link href={path}>{name}</Link></li>)}</ul>
           </figure>
         </noscript>
         <div className={styles.footer}>
-          <p>Illustrated landscape concept inspired by the GardenPlus media archive. Evening mode shows a stylized lighting treatment.</p>
+          <p>Illustrated garden and lighting concept inspired by the GardenPlus media archive.</p>
           <a
             className={styles.quote}
             href={whatsappUrl("Assalam o Alaikum! I explored the Living Garden on the GardenPlus website and would like to discuss my space.\n\nSource: GardenPlus website / Living Garden")}

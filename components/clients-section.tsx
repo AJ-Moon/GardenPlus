@@ -40,6 +40,12 @@ export function ClientsSection() {
           ))}
         </div>
       </div>
+      <div className="home-shell mt-3 flex justify-end motion-reduce:hidden">
+        <label className="home-clients-pause inline-flex min-h-6 cursor-pointer items-center gap-1.5 text-xs text-muted-foreground">
+          <input type="checkbox" className="accent-primary" />
+          Pause client scroll
+        </label>
+      </div>
     </section>
   );
 }

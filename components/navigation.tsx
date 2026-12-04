@@ -27,6 +27,7 @@ export function Navigation({ solid = false }: { solid?: boolean } = {}) {
   const scrolled = useSyncExternalStore(subscribeToScroll, () => window.scrollY > 50, () => false);
   const opaque = solid || scrolled;
   const pathname = usePathname();
+  const prefetch = pathname === "/" ? false : undefined;
   const drawer = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const drawerId = useId();
@@ -52,6 +53,7 @@ export function Navigation({ solid = false }: { solid?: boolean } = {}) {
             {/* Logo */}
             <Link
               href="/"
+              prefetch={prefetch}
               className="flex shrink-0 items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             >
               <motion.span
@@ -81,6 +83,7 @@ export function Navigation({ solid = false }: { solid?: boolean } = {}) {
                   <Link
                     key={link.href}
                     href={link.href}
+                    prefetch={prefetch}
                     aria-current={active ? "page" : undefined}
                     className={`relative py-1 text-sm font-medium tracking-wide transition-colors rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary ${
                       opaque
@@ -105,6 +108,7 @@ export function Navigation({ solid = false }: { solid?: boolean } = {}) {
               })}
               <Link
                 href="/contact"
+                prefetch={prefetch}
                 className="shrink-0 rounded-sm bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
               >
                 Get a Quote

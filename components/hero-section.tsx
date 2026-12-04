@@ -214,12 +214,14 @@ export function HeroSection() {
           <div className="mt-12 flex animate-rise-in flex-col items-center justify-center gap-4 [animation-delay:480ms] sm:flex-row">
             <Link
               href="/contact"
+              prefetch={false}
               className="bg-white px-8 py-4 font-medium tracking-wide text-foreground transition-all hover:bg-accent hover:shadow-xl hover:shadow-black/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               Get a Free Quote
             </Link>
             <Link
               href="/portfolio"
+              prefetch={false}
               className="border border-white/40 px-8 py-4 font-medium tracking-wide text-white transition-all hover:border-white/60 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               View Our Work

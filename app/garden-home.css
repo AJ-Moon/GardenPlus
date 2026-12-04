@@ -139,19 +139,76 @@
 
 .garden-home .home-story { background: var(--home-sage); }
 .garden-home .home-story-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .9fr); align-items: center; gap: clamp(34px, 7vw, 110px); }
-.garden-home .home-story-media { position: relative; min-width: 0; padding: 0 12% 24px 0; }
-.garden-home .home-story-film { position: relative; overflow: hidden; background: var(--home-forest); }
-.garden-home .home-story-film video { display: block; aspect-ratio: 1.28; object-fit: cover; }
-.garden-home .home-story-film figcaption { padding: 10px 12px; color: #f1f5eb; font-size: .75rem; }
+.garden-home .home-story-media {
+  --story-reel-width: min(68%, 17.5rem);
+  --story-photo-width: clamp(5.5rem, 35%, 11.75rem);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-width: 0;
+  justify-items: center;
+}
+.garden-home .home-story-film { width: var(--story-reel-width); }
+.garden-home .home-story-reel {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border-radius: 9px;
+  background: var(--home-forest);
+  box-shadow: 0 17px 35px -13px #20372a48, 0 4px 11px #20372a16;
+}
+.garden-home .home-story-reel video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.garden-home .home-story-reel [data-video-playback] {
+  position: absolute;
+  inset: 8px 8px auto auto;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid #f7f5ee70;
+  border-radius: 50%;
+  background: var(--home-forest);
+  color: var(--home-cream);
+  cursor: pointer;
+}
+.garden-home .home-story-reel [data-video-playback]:focus-visible {
+  outline: 2px solid var(--home-cream);
+  outline-offset: 2px;
+}
+.garden-home .home-story-film figcaption {
+  position: relative;
+  left: 50%;
+  width: max-content;
+  max-width: calc(100vw - 40px);
+  margin-top: 11px;
+  border-radius: 3px;
+  padding: 5px 9px;
+  transform: translateX(-50%);
+  background: var(--home-forest);
+  color: #f1f5eb;
+  font-size: .75rem;
+  text-align: center;
+}
 .garden-home .home-story-picture {
   position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 33%;
-  aspect-ratio: 1.15;
+  inset-inline-end: max(0px, calc((100% - var(--story-reel-width)) / 2 - var(--story-photo-width) * .79));
+  inset-block-end: clamp(5.75rem, 19%, 6.75rem);
+  width: var(--story-photo-width);
+  aspect-ratio: 1.26;
   overflow: hidden;
-  border: 6px solid var(--home-sage);
+  border: 5px solid var(--home-sage);
+  border-radius: 6px;
   background: var(--home-forest);
+  box-shadow: 0 8px 18px #20372a27;
+  pointer-events: none;
 }
 .garden-home .home-story-picture img { object-fit: cover; }
 .garden-home .home-story-copy p:not(.home-label) { margin-top: 13px; }
@@ -255,6 +312,9 @@
 .garden-home .home-register-head .home-action { margin-top: 0; }
 .garden-home .home-clients { padding-block: 28px; background: #e9ecdf; }
 .garden-home .home-clients > p { margin-bottom: 13px; }
+.garden-home .home-clients:has(.home-clients-pause input:checked) .animate-marquee {
+  animation-play-state: paused;
+}
 .garden-home :is(.home-stats, .home-films) { padding-block: clamp(52px, 6.5vw, 91px); }
 .garden-home .home-stats { background: var(--home-forest); }
 .garden-home .home-stats > div > div:first-child { margin-bottom: 32px; }
@@ -332,8 +392,12 @@
   .garden-home .home-journeys { grid-template-columns: 1fr; }
   .garden-home .home-journey { min-height: 0; aspect-ratio: 1.38; }
   .garden-home .home-journey h3 { font-size: clamp(1.75rem, 7.5vw, 2.3rem); }
-  .garden-home .home-story-media { grid-row: 2; }
-  .garden-home .home-story-film video { aspect-ratio: 1.43; }
+  .garden-home .home-story-media {
+    --story-reel-width: min(62%, 17.5rem);
+    --story-photo-width: clamp(5.5rem, 29%, 9rem);
+    grid-row: 2;
+  }
+  .garden-home .home-story-picture { border-width: 4px; }
   .garden-home .home-specialties { grid-template-rows: auto; }
   .garden-home .home-specialty-feature { grid-row: auto; }
   .garden-home .home-specialty-feature .home-specialty-link { min-height: clamp(235px, 72vw, 350px); }

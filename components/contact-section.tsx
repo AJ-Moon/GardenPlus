@@ -1,7 +1,7 @@
 "use client";
 
 import { trackLead } from "@/lib/analytics";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { MapPin, Phone, Mail, Clock, Send, AlertCircle } from "lucide-react";
 import {
@@ -51,29 +51,40 @@ export function ContactSection() {
   const [formData, setFormData] = useState(emptyForm);
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState("");
+  const submitting = useRef(false);
+  const requestId = useRef<string | null>(null);
 
   const handleChange = (
     e: React.ChangeEvent<
       HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
     >,
   ) => {
+    requestId.current = null;
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (submitting.current) return;
+    submitting.current = true;
+    requestId.current ??= globalThis.crypto?.randomUUID?.() ?? null;
     setStatus("sending");
     setErrorMessage("");
+    if (!formData.company) trackLead("quote_form_submit", { method: "quote_form" });
 
     try {
       const response = await fetch("/api/contact", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          ...(requestId.current ? { "Idempotency-Key": requestId.current } : {}),
+        },
         body: JSON.stringify(formData),
       });
 
       if (response.ok) {
-        trackLead("generate_lead", { method: "quote_form" });
+        if (!formData.company) trackLead("generate_lead", { method: "quote_form" });
+        requestId.current = null;
         setStatus("sent");
         setFormData(emptyForm);
         return;
@@ -94,6 +105,8 @@ export function ContactSection() {
     } catch {
       trackLead("quote_whatsapp_fallback");
       setStatus("fallback");
+    } finally {
+      submitting.current = false;
     }
   };
 
@@ -146,7 +159,7 @@ export function ContactSection() {
                   Thank You!
                 </h3>
                 <p className="text-muted-foreground">
-                  We&apos;ve received your message and will get back to you with
+                  Your request was accepted. We&apos;ll get back to you with
                   a free quote within 24 hours.
                 </p>
                 <button
@@ -176,10 +189,16 @@ export function ContactSection() {
                 </p>
                 <div className="flex flex-col gap-3 sm:flex-row">
                   <a
-                    href={whatsappUrl(fallbackMessage)}
+                    href={whatsappUrl("Hi GardenPlus, I'd like a quote.\n\nSource: GardenPlus website / Contact form fallback")}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center bg-[#25D366] px-6 py-3 font-medium text-white transition-opacity hover:opacity-90"
+                    onClick={(event) => {
+                      event.preventDefault();
+                      trackLead("click_whatsapp", { entry_point: "contact-fallback" });
+                      // Keep the personal draft out of the link URL that analytics can read.
+                      window.open(whatsappUrl(fallbackMessage), "_blank", "noopener,noreferrer");
+                    }}
+                    className="inline-flex items-center justify-center bg-[#25D366] px-6 py-3 font-medium text-[#123322] transition-opacity hover:opacity-90"
                   >
                     Open WhatsApp draft
                   </a>
@@ -198,7 +217,7 @@ export function ContactSection() {
                 </button>
               </motion.div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-6" noValidate>
+              <form onSubmit={handleSubmit} method="post" className="space-y-6" data-gp-js noValidate>
                 <div className="grid gap-6 md:grid-cols-2">
                   <div>
                     <label
@@ -348,6 +367,12 @@ export function ContactSection() {
                 </button>
               </form>
             )}
+            <noscript>
+              <p>
+                Request a quote by <a className="underline underline-offset-4" href={`tel:${siteConfig.phoneHref}`}>calling GardenPlus</a>{" "}
+                or <a className="underline underline-offset-4" href={whatsappUrl("Hi GardenPlus, I'd like a quote.\n\nSource: GardenPlus website / Contact")}>opening a WhatsApp draft</a>.
+              </p>
+            </noscript>
           </motion.div>
 
           {/* Details & map */}
