@@ -20,7 +20,7 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function BlogPage() {
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogIndexJsonLd) }}

@@ -8,6 +8,7 @@ import Link from "next/link";
 import { createPageMetadata, servicesPageJsonLd } from "@/lib/seo";
 import { popularServiceLinks } from "@/lib/service-links";
 import { seoServicePageLinks } from "@/lib/seo-service-pages";
+import "./services-page.css";
 
 // SEO 2026-11-30: /services linked to none of the specialist service pages.
 // List every one so the hub passes authority to them.
@@ -38,7 +39,7 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function ServicesPage() {
   return (
-    <main>
+    <main id="main" tabIndex={-1} className="services-page">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesPageJsonLd) }}
@@ -49,8 +50,9 @@ export default function ServicesPage() {
         title="Our Services"
         subtitle="What We Do"
         description="Landscape design, development and maintenance for homes, businesses and larger projects across Pakistan."
-        backgroundImage="/gardenplus-work/services-hero.jpg"
+        backgroundImage="/gardenplus-work/creative/fountain-garden.webp"
         imageAlt="GardenPlus fountain garden with flowering borders and mature planting"
+        className="services-banner"
       />
 
       <ServiceSegments />

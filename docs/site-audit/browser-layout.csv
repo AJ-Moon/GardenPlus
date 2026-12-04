@@ -1,0 +1,37 @@
+capture,route,status,viewport_width,scroll_height,document_scroll_width,image_elements,failed_images_due_to_remote_block,other_broken_image_sources,uncaught_errors,local_navigation_ms,local_dom_content_loaded_ms,script_requests,loaded_fonts
+about-desktop,/about,200,1440,5490,1440,3,1,,,359,348,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+home-desktop,/,200,1440,7720,1440,6,1,,,397,367,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+portfolio-desktop,/portfolio,200,1440,4698,1440,1,0,,,148,133,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+services-desktop,/services,200,1440,6582,1440,13,1,,,298,289,13,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+clients-desktop,/clients,200,1440,4035,1440,2,1,,,58,39,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+blog-desktop,/blog,200,1440,8150,1440,27,14,,,114,65,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+lahore-desktop,/landscaping-lahore,200,1440,6669,1440,6,1,,,91,46,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+contact-desktop,/contact,200,1440,3217,1440,1,0,,,698,45,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+pakistan-desktop,/landscaping-pakistan,200,1440,6359,1440,2,1,,,56,48,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+cost-desktop,/landscaping-cost-lahore,200,1440,8871,1440,2,2,,,48,32,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+faq-desktop,/faqs,200,1440,7838,1440,2,1,,,55,47,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+service-design-desktop,/services/garden-design-lahore,200,1440,6557,1440,4,1,,,84,53,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+service-maintenance-desktop,/services/lawn-maintenance-lahore,200,1440,6718,1440,4,1,,,60,51,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+service-planters-desktop,/services/garden-accessories-lahore,200,1440,5550,1440,2,2,,,61,38,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+location-city-desktop,/landscaping/islamabad,200,1440,5579,1440,2,1,,,87,64,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+location-neighbourhood-desktop,/landscaping/dha-lahore,200,1440,5787,1440,2,2,,,118,65,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+not-found-desktop,/gardenplus-audit-nonexistent,404,1440,1901,1440,0,0,,,170,158,20,Inter | Inter Fallback | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+article-desktop,/blog/landscaping-cost-by-plot-size-marla-kanal,200,1440,9424,1440,2,1,,,158,62,19,Inter | Inter Fallback | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+about-mobile,/about,200,390,8071,390,3,1,,,465,437,16,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+home-mobile,/,200,390,13218,390,8,1,,,509,509,19,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+portfolio-mobile,/portfolio,200,390,8554,390,1,0,,,561,521,15,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+services-mobile,/services,200,390,13693,390,13,1,,,5841,5841,17,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+clients-mobile,/clients,200,390,7955,390,2,1,,,5954,5952,16,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+blog-mobile,/blog,200,390,18981,390,27,14,,,6425,6405,16,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+lahore-mobile,/landscaping-lahore,200,390,12827,390,6,1,,,676,667,15,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+pakistan-mobile,/landscaping-pakistan,200,390,10759,390,2,1,,,4841,4839,16,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+contact-mobile,/contact,200,390,5818,390,1,0,,,13073,587,13,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+faq-mobile,/faqs,200,390,13643,390,2,1,,,1900,1756,14,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+cost-mobile,/landscaping-cost-lahore,200,390,16469,390,2,2,,,2015,1834,14,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+service-design-mobile,/services/garden-design-lahore,200,390,10418,390,4,1,,,4359,4357,15,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+service-maintenance-mobile,/services/lawn-maintenance-lahore,200,390,11087,390,4,1,,,851,803,16,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+location-city-mobile,/landscaping/islamabad,200,390,9208,390,2,1,,,329,264,16,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+service-planters-mobile,/services/garden-accessories-lahore,200,390,9583,390,2,2,,,556,440,17,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+location-neighbourhood-mobile,/landscaping/dha-lahore,200,390,10016,390,2,2,,,258,242,17,Inter | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+article-mobile,/blog/landscaping-cost-by-plot-size-marla-kanal,200,390,15143,390,2,1,,,356,338,13,Inter | Inter Fallback | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond
+not-found-mobile,/gardenplus-audit-nonexistent,404,390,3501,390,0,0,,,3407,2975,16,Inter | Inter Fallback | Cormorant Garamond | Cormorant Garamond | Cormorant Garamond

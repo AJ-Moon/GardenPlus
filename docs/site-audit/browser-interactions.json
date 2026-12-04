@@ -1,0 +1,29 @@
+{
+  "skip": {
+    "active": "Skip to content",
+    "href": "#main",
+    "target": "DIV",
+    "tabIndex": -1
+  },
+  "dialogOpen": true,
+  "menuFocus": "Open menu",
+  "dialogAfterEscape": true,
+  "formStatus": 503,
+  "fallbackUrlCarriesFormData": true,
+  "fallbackHeading": 1,
+  "hiddenWithoutJS": [
+    "Over Three Decades ofGreen Excellence",
+    "Numbers That Speak",
+    "See GardenPlus in Action",
+    "3D Landscape Design Walkthrough",
+    "Garden Pond and Gazebo Landscape",
+    "Garden Water Wall and Bridge",
+    "Ready to TransformYour Outdoor Space?"
+  ],
+  "homedesktop": {
+    "hiddenH2": []
+  },
+  "homemobile": {
+    "hiddenH2": []
+  }
+}

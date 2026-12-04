@@ -10,8 +10,10 @@ import { track } from "@vercel/analytics";
  * emails or message text here: only the page path and coarse labels.
  */
 export type LeadEvent =
+  | "quote_form_submit" // a visitor submitted the quote form
   | "generate_lead" // quote form accepted by /api/contact
   | "quote_whatsapp_fallback" // form could not email; visitor offered WhatsApp
+  | "inquiry_panel_open"
   | "click_whatsapp"
   | "click_call"
   | "click_email";

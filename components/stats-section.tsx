@@ -1,27 +1,21 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { motion, useInView, useReducedMotion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { stats } from "@/lib/site-content";
 
 function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
   const prefersReducedMotion = useReducedMotion();
   const [displayValue, setDisplayValue] = useState(value);
 
   useEffect(() => {
-    if (!isInView) return;
-
-    // Respect reduced-motion preferences — show the final number immediately.
-    if (prefersReducedMotion) {
-      setDisplayValue(value);
-      return;
-    }
+    const counter = ref.current;
+    if (!counter || prefersReducedMotion || typeof IntersectionObserver === "undefined") return;
 
     const duration = 2000;
-    const start = performance.now();
-    let frame: number;
+    let start = 0;
+    let frame = 0;
 
     const tick = (now: number) => {
       const progress = Math.min((now - start) / duration, 1);
@@ -31,14 +25,22 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
       if (progress < 1) frame = requestAnimationFrame(tick);
     };
 
-    setDisplayValue(0);
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
-  }, [isInView, value, prefersReducedMotion]);
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      start = performance.now();
+      frame = requestAnimationFrame(tick);
+    }, { rootMargin: "-100px" });
+    observer.observe(counter);
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+    };
+  }, [value, prefersReducedMotion]);
 
   return (
     <span ref={ref}>
-      {displayValue.toLocaleString()}
+      {(prefersReducedMotion ? value : displayValue).toLocaleString()}
       {suffix}
     </span>
   );
@@ -46,9 +48,10 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
 
 export function StatsSection() {
   return (
-    <section className="bg-primary py-24 text-primary-foreground md:py-32">
+    <section className="home-stats bg-primary py-24 text-primary-foreground md:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <motion.div
+          data-gp-motion
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -67,6 +70,7 @@ export function StatsSection() {
           {stats.map((stat, index) => (
             <motion.div
               key={stat.label}
+              data-gp-motion
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}

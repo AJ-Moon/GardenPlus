@@ -76,126 +76,128 @@ const jsonLd = {
 
 export default function PlantsPage() {
   return (
-    <main>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+    <>
       <Navigation />
-
-      <header className="relative min-h-[60vh] overflow-hidden pt-28 md:pt-32">
-        <Image
-          src="/gardenplus-work/flower-beds.jpg"
-          alt="Flowering beds planted by GardenPlus beside a garden path"
-          fill
-          sizes="100vw"
-          priority
-          fetchPriority="high"
-          className="object-cover"
+      <main id="main" tabIndex={-1}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/75" />
-        <div className="relative z-10 mx-auto flex min-h-[calc(60vh-7rem)] max-w-7xl items-center px-6 pb-16 lg:px-8">
-          <div className="max-w-3xl">
-            <p className="mb-4 text-xs font-medium uppercase tracking-[0.24em] text-white/75">
-              Plant supply
-            </p>
-            <h1 className="font-serif text-5xl font-light leading-tight text-white md:text-6xl">
-              Plants for Lahore Homes and Gardens
-            </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
-              Indoor plants, palms, shade and flowering trees, fruit plants,
-              climbers, succulents and herbs, chosen for Lahore&apos;s heat,
-              monsoon and winters, with delivery and planting from GardenPlus.
-            </p>
-            <a
-              href={whatsappUrl(
-                "Hi GardenPlus, I'd like to order plants. Please share availability and prices.",
-              )}
-              className="mt-8 inline-flex items-center gap-2 bg-white px-7 py-4 text-sm font-medium text-foreground transition-colors hover:bg-accent"
-            >
-              Ask for plants on WhatsApp
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </a>
+
+        <header className="relative min-h-[60vh] overflow-hidden pt-28 md:pt-32">
+          <Image
+            src="/gardenplus-work/flower-beds.jpg"
+            alt="Flowering beds planted by GardenPlus beside a garden path"
+            fill
+            sizes="100vw"
+            priority
+            fetchPriority="high"
+            className="object-cover"
+          />
+          <div className="page-banner-shade absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
+          <div className="relative z-10 mx-auto flex min-h-[calc(60vh-7rem)] max-w-7xl items-center px-6 pb-16 lg:px-8">
+            <div className="max-w-3xl">
+              <p className="mb-4 text-xs font-medium uppercase tracking-[0.24em] text-white/75">
+                Plant supply
+              </p>
+              <h1 className="animate-rise-in-visible font-serif text-5xl font-light leading-tight text-white [animation-delay:160ms] md:text-6xl lg:text-7xl">
+                Plants for Lahore Homes and Gardens
+              </h1>
+              <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
+                Indoor plants, palms, shade and flowering trees, fruit plants,
+                climbers, succulents and herbs, chosen for Lahore&apos;s heat,
+                monsoon and winters, with delivery and planting from GardenPlus.
+              </p>
+              <a
+                href={whatsappUrl(
+                  "Hi GardenPlus, I'd like to order plants. Please share availability and prices.",
+                )}
+                className="mt-8 inline-flex items-center gap-2 bg-white px-8 py-4 text-sm font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                Ask for plants on WhatsApp
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+            </div>
           </div>
-        </div>
-      </header>
+        </header>
 
-      <section className="bg-background py-20">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <h2 className="font-serif text-4xl font-light text-foreground">
-            Shop by plant type
-          </h2>
-          <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {plantCategories.map((category) => (
-              <li key={category.slug} className="border border-border p-6">
-                <Link
-                  href={`/plants/${category.slug}`}
-                  className="font-serif text-2xl text-primary hover:underline"
-                >
-                  {category.name}
-                </Link>
-                <p className="mt-3 text-sm leading-6 text-muted-foreground">
-                  {category.intro[0].split(". ")[0]}.
-                </p>
-              </li>
-            ))}
-          </ul>
+        <section className="bg-background py-20">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <h2 className="font-serif text-4xl font-light text-foreground">
+              Shop by plant type
+            </h2>
+            <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {plantCategories.map((category) => (
+                <li key={category.slug} className="border border-border p-6">
+                  <Link
+                    href={`/plants/${category.slug}`}
+                    className="font-serif text-2xl text-primary hover:underline"
+                  >
+                    {category.name}
+                  </Link>
+                  <p className="mt-3 text-sm leading-6 text-muted-foreground">
+                    {category.intro[0].split(". ")[0]}.
+                  </p>
+                </li>
+              ))}
+            </ul>
 
-          <h2 className="mt-20 font-serif text-4xl font-light text-foreground">
-            Plant care guides
-          </h2>
-          <ul className="mt-8 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
-            {plants.map((plant) => (
-              <li key={plant.slug}>
-                <Link
-                  href={plantPath(plant)}
-                  className="text-sm text-muted-foreground transition-colors hover:text-primary hover:underline"
-                >
-                  {plant.name}
-                </Link>
-              </li>
-            ))}
-          </ul>
+            <h2 className="mt-20 font-serif text-4xl font-light text-foreground">
+              Plant care guides
+            </h2>
+            <ul className="mt-8 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
+              {plants.map((plant) => (
+                <li key={plant.slug}>
+                  <Link
+                    href={plantPath(plant)}
+                    className="text-sm text-muted-foreground transition-colors hover:text-primary hover:underline"
+                  >
+                    {plant.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
 
-          <div className="mt-14 flex flex-wrap gap-x-8 gap-y-3 text-sm font-medium">
-            <Link href="/services/plant-supply-lahore" className="text-primary hover:underline">
-              Plant nursery &amp; plant delivery in Lahore
-            </Link>
-            <Link href="/services/plant-pots-planters-lahore" className="text-primary hover:underline">
-              Plant pots &amp; planters
-            </Link>
-            <Link href="/services/fertilizer-compost-lahore" className="text-primary hover:underline">
-              Fertiliser, compost &amp; potting soil
-            </Link>
-            <Link href="/services/tree-plantation-lahore" className="text-primary hover:underline">
-              Tree plantation service
-            </Link>
+            <div className="mt-14 flex flex-wrap gap-x-8 gap-y-3 text-sm font-medium">
+              <Link href="/services/plant-supply-lahore" className="text-primary hover:underline">
+                Plant nursery &amp; plant delivery in Lahore
+              </Link>
+              <Link href="/services/plant-pots-planters-lahore" className="text-primary hover:underline">
+                Plant pots &amp; planters
+              </Link>
+              <Link href="/services/fertilizer-compost-lahore" className="text-primary hover:underline">
+                Fertiliser, compost &amp; potting soil
+              </Link>
+              <Link href="/services/tree-plantation-lahore" className="text-primary hover:underline">
+                Tree plantation service
+              </Link>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section className="bg-secondary py-20">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <h2 className="text-center font-serif text-4xl font-light text-foreground">
-            Plant supply FAQ
-          </h2>
-          <div className="mt-10 divide-y divide-border">
-            {faqs.map((faq) => (
-              <article key={faq.question} className="py-6">
-                <h3 className="font-serif text-2xl text-foreground">
-                  {faq.question}
-                </h3>
-                <p className="mt-3 leading-7 text-muted-foreground">
-                  {faq.answer}
-                </p>
-              </article>
-            ))}
+        <section className="bg-secondary py-20">
+          <div className="mx-auto max-w-4xl px-6 lg:px-8">
+            <h2 className="text-center font-serif text-4xl font-light text-foreground">
+              Plant supply FAQ
+            </h2>
+            <div className="mt-10 divide-y divide-border">
+              {faqs.map((faq) => (
+                <article key={faq.question} className="py-6">
+                  <h3 className="font-serif text-2xl text-foreground">
+                    {faq.question}
+                  </h3>
+                  <p className="mt-3 leading-7 text-muted-foreground">
+                    {faq.answer}
+                  </p>
+                </article>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <CTASection />
+        <CTASection />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }

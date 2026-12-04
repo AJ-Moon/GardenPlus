@@ -5,12 +5,12 @@ import { segments, videos } from "@/lib/site-content";
 export function ServiceSegments() {
   return (
     <>
-      <section className="bg-background py-16 md:py-24">
+      <section className="services-card-section bg-background py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <h2 className="mb-10 font-serif text-3xl font-light text-foreground md:text-4xl">
+          <h2 className="services-card-heading mb-10 font-serif text-3xl font-light text-foreground md:text-4xl">
             Landscaping Services
           </h2>
-          <ServiceCards />
+          <ServiceCards refined />
         </div>
       </section>
       <section className="bg-secondary py-16 md:py-20">

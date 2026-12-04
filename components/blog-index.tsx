@@ -27,6 +27,7 @@ export function BlogIndex() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* Featured post */}
         <motion.article
+          data-gp-motion
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
@@ -109,6 +110,7 @@ export function BlogIndex() {
               <motion.article
                 key={post.slug}
                 layout
+                data-gp-motion
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: index * 0.05 }}

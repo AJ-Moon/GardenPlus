@@ -73,7 +73,7 @@ const journey = [
 
 export default function AboutPage() {
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <Navigation />
 
       <PageBanner

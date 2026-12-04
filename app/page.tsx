@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Navigation } from "@/components/navigation";
 import { HeroSection } from "@/components/hero-section";
+import { HomeDiscovery } from "@/components/home-discovery";
 import { AboutPreview } from "@/components/about-preview";
+import { LivingGarden } from "@/components/living-garden/living-garden";
 import { ClientsSection } from "@/components/clients-section";
 import { ServicesOverview } from "@/components/services-overview";
 import { HomeSeoSection } from "@/components/seo-content";
@@ -10,8 +12,10 @@ import { StatsSection } from "@/components/stats-section";
 import { VideoShowcase } from "@/components/video-showcase";
 import { TestimonialsSection } from "@/components/testimonials-section";
 import { CTASection } from "@/components/cta-section";
+import { ShopCollectionPreview } from "@/components/shop-collection";
 import { Footer } from "@/components/footer";
 import { createPageMetadata, homePageJsonLd } from "@/lib/seo";
+import "./garden-home.css";
 
 export const metadata: Metadata = createPageMetadata({
   // The root layout's title template does not apply to app/page.tsx (same
@@ -36,24 +40,29 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function HomePage() {
   return (
-    <main>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageJsonLd) }}
-      />
+    <>
       <Navigation />
-      <HeroSection />
-      <AboutPreview />
-      <ClientsSection />
-      <ServicesOverview />
-      <HomeSeoSection />
-      <RecentProjects />
-      <StatsSection />
-      {/* Hidden until videos are added in lib/site-content.ts */}
-      <VideoShowcase />
-      <TestimonialsSection />
-      <CTASection />
+      <main id="main" tabIndex={-1} className="garden-home">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageJsonLd) }}
+        />
+        <HeroSection />
+        <HomeDiscovery />
+        <AboutPreview />
+        <LivingGarden />
+        <ClientsSection />
+        <ServicesOverview />
+        <HomeSeoSection />
+        <RecentProjects />
+        <StatsSection />
+        {/* Hidden until videos are added in lib/site-content.ts */}
+        <VideoShowcase />
+        <TestimonialsSection />
+        <ShopCollectionPreview />
+        <CTASection image="/gardenplus-work/flower-beds.jpg" atmospheric />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }

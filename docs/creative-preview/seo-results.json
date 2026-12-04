@@ -1,0 +1,44 @@
+{
+  "comparison": "Live production HTML and local creative preview; no production images fetched",
+  "sitemap_entries_and_image_urls_matched": 83,
+  "metadata_canonicals_hreflang_json_ld_matched": 83,
+  "non_home_heading_sequences_matched": 82,
+  "home_original_headings_retained": 27,
+  "home_new_headings": [
+    [
+      "h2",
+      "Beauty in the details."
+    ],
+    [
+      "h2",
+      "Every space has green potential."
+    ],
+    [
+      "h3",
+      "Commercial landscapes"
+    ],
+    [
+      "h3",
+      "Farmhouse landscaping"
+    ],
+    [
+      "h3",
+      "Hard & Semi-Hard Landscaping"
+    ],
+    [
+      "h3",
+      "Residential gardens"
+    ]
+  ],
+  "robots_matched": true,
+  "internal_page_link_target_pairs": 4853,
+  "missing_original_internal_targets": 0,
+  "broken_internal_targets": 0,
+  "legacy_redirects_unchanged": 4,
+  "home_original_link_targets": 57,
+  "home_creative_link_targets": 57,
+  "original_local_home_image_urls_returning_200": 5,
+  "lahore_directory_links": 23,
+  "pakistan_city_links": 6,
+  "lahore_addresses_retained": 2
+}

@@ -1,0 +1,519 @@
+{
+  "sitemap_full_content_matches": true,
+  "checks": {
+    "/shop": {
+      "baseline": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "canonical": [
+          "https://gardenplus.pk"
+        ],
+        "robots": "index, follow"
+      },
+      "live": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "canonical": [
+          "https://gardenplus.pk"
+        ],
+        "robots": "index, follow"
+      },
+      "candidate": {
+        "status": 200,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "s-maxage=31536000",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        },
+        "canonical": [
+          "https://gardenplus.pk/shop"
+        ],
+        "robots": "noindex, follow"
+      }
+    },
+    "/robots.txt": {
+      "baseline": {
+        "status": 200,
+        "digest": "f5d9003a39a92819",
+        "headers": {
+          "content-type": "text/plain",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 200,
+        "digest": "f5d9003a39a92819",
+        "headers": {
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 200,
+        "digest": "f5d9003a39a92819",
+        "headers": {
+          "content-type": "text/plain",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/sitemap.xml": {
+      "baseline": {
+        "status": 200,
+        "digest": "9cc516addae30ca3",
+        "headers": {
+          "content-type": "application/xml",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 200,
+        "digest": "9cc516addae30ca3",
+        "headers": {
+          "content-type": "application/xml",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 200,
+        "digest": "9cc516addae30ca3",
+        "headers": {
+          "content-type": "application/xml",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/llms.txt": {
+      "baseline": {
+        "status": 200,
+        "digest": "b70c227ab3f0ff5d",
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 200,
+        "digest": "b70c227ab3f0ff5d",
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\", <https://gardenplus.pk/llms-full.txt>; rel=\"alternate\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 200,
+        "digest": "b70c227ab3f0ff5d",
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "baseline": {
+        "status": 200,
+        "digest": "e19311c56daaf132",
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 200,
+        "digest": "e19311c56daaf132",
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\", <https://gardenplus.pk/llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 200,
+        "digest": "e19311c56daaf132",
+        "headers": {
+          "content-type": "text/markdown; charset=utf-8",
+          "cache-control": "public, max-age=3600, s-maxage=86400",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/f49bdd1098dfab5e6d83e3d9c2ede3ba.txt": {
+      "baseline": {
+        "status": 200,
+        "digest": "7430a7331fc83fa2",
+        "headers": {
+          "content-type": "text/plain; charset=UTF-8",
+          "cache-control": "public, max-age=0",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 200,
+        "digest": "7430a7331fc83fa2",
+        "headers": {
+          "content-type": "text/plain; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "MISS",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 200,
+        "digest": "7430a7331fc83fa2",
+        "headers": {
+          "content-type": "text/plain; charset=UTF-8",
+          "cache-control": "public, max-age=0",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/opengraph-image": {
+      "baseline": {
+        "status": 200,
+        "digest": null,
+        "headers": {
+          "content-type": "image/png",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 200,
+        "digest": null,
+        "headers": {
+          "content-type": "image/png",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 200,
+        "digest": null,
+        "headers": {
+          "content-type": "image/png",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/residential": {
+      "baseline": {
+        "status": 308,
+        "digest": "d849abe5a4fa43f0",
+        "headers": {
+          "location": "/services#residential"
+        }
+      },
+      "live": {
+        "status": 308,
+        "digest": "7c040f8633b8823d",
+        "headers": {
+          "location": "/services#residential",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 308,
+        "digest": "d849abe5a4fa43f0",
+        "headers": {
+          "location": "/services#residential"
+        }
+      }
+    },
+    "/commercial": {
+      "baseline": {
+        "status": 308,
+        "digest": "c8479690ea8a8e58",
+        "headers": {
+          "location": "/services#commercial"
+        }
+      },
+      "live": {
+        "status": 308,
+        "digest": "7c040f8633b8823d",
+        "headers": {
+          "location": "/services#commercial",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 308,
+        "digest": "c8479690ea8a8e58",
+        "headers": {
+          "location": "/services#commercial"
+        }
+      }
+    },
+    "/corporate": {
+      "baseline": {
+        "status": 308,
+        "digest": "7b6c6b3e16189d93",
+        "headers": {
+          "location": "/services#corporate"
+        }
+      },
+      "live": {
+        "status": 308,
+        "digest": "7c040f8633b8823d",
+        "headers": {
+          "location": "/services#corporate",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 308,
+        "digest": "7b6c6b3e16189d93",
+        "headers": {
+          "location": "/services#corporate"
+        }
+      }
+    },
+    "/mega-projects": {
+      "baseline": {
+        "status": 308,
+        "digest": "e6ca750ce3de4673",
+        "headers": {
+          "location": "/services#large-scale"
+        }
+      },
+      "live": {
+        "status": 308,
+        "digest": "7c040f8633b8823d",
+        "headers": {
+          "location": "/services#large-scale",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 308,
+        "digest": "e6ca750ce3de4673",
+        "headers": {
+          "location": "/services#large-scale"
+        }
+      }
+    },
+    "/services/": {
+      "baseline": {
+        "status": 308,
+        "digest": "3b1aeccb742dd4e6",
+        "headers": {
+          "location": "/services"
+        }
+      },
+      "live": {
+        "status": 308,
+        "digest": "7c040f8633b8823d",
+        "headers": {
+          "location": "/services",
+          "content-type": "text/plain",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "candidate": {
+        "status": 308,
+        "digest": "3b1aeccb742dd4e6",
+        "headers": {
+          "location": "/services"
+        }
+      }
+    },
+    "/services/qa-invalid-slug": {
+      "baseline": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "s-maxage=31536000",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "MISS",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "s-maxage=31536000",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/landscaping/qa-invalid-area": {
+      "baseline": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "s-maxage=31536000",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "MISS",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "s-maxage=31536000",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/blog/qa-invalid-slug": {
+      "baseline": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "s-maxage=31536000",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "MISS",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "s-maxage=31536000",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/qa-nonexistent-path": {
+      "baseline": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "HIT",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 404,
+        "digest": null,
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    },
+    "/api/contact": {
+      "baseline": {
+        "status": 405,
+        "digest": "e3b0c44298fc1c14",
+        "headers": {
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "live": {
+        "status": 405,
+        "digest": "e3b0c44298fc1c14",
+        "headers": {
+          "server": "Vercel",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "x-vercel-cache": "MISS",
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      },
+      "candidate": {
+        "status": 405,
+        "digest": "e3b0c44298fc1c14",
+        "headers": {
+          "link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        }
+      }
+    }
+  },
+  "unresolved_internal_links": []
+}

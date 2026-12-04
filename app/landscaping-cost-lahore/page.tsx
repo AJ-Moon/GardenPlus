@@ -201,7 +201,7 @@ const jsonLd = {
 
 export default function LandscapingCostPage() {
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -395,7 +395,7 @@ export default function LandscapingCostPage() {
             you need, or call{" "}
             <a
               href={`tel:${siteConfig.phoneHref}`}
-              className="text-primary hover:underline"
+              className="text-primary underline underline-offset-4"
             >
               {siteConfig.phone}
             </a>{" "}

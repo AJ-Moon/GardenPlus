@@ -1,0 +1,24 @@
+[
+  {
+    "tag": "desktop",
+    "width": 1440,
+    "heroNext": true,
+    "unmodifiedPortraitRatio": true,
+    "manualVideoPause": true,
+    "marqueePause": true,
+    "marketAndTimelineCaptured": true,
+    "shopInquiry": true,
+    "errors": []
+  },
+  {
+    "tag": "mobile",
+    "width": 390,
+    "heroNext": true,
+    "unmodifiedPortraitRatio": true,
+    "manualVideoPause": true,
+    "marqueePause": true,
+    "marketAndTimelineCaptured": true,
+    "shopInquiry": true,
+    "errors": []
+  }
+]

@@ -1,6 +1,4 @@
-"use client";
-
-import { motion } from "framer-motion";
+import type { CSSProperties } from "react";
 
 type RevealProps = {
   children: React.ReactNode;
@@ -12,18 +10,9 @@ type RevealProps = {
   as?: "div" | "section" | "article" | "li";
 };
 
-const offsets = {
-  bottom: { x: 0, y: 30 },
-  left: { x: -40, y: 0 },
-  right: { x: 40, y: 0 },
-};
-
 /**
- * Small scroll-reveal wrapper so pages can stay server components while
- * still getting the site's entrance animation.
- *
- * Respects `prefers-reduced-motion` — framer-motion disables the transform
- * automatically when the user has asked for reduced motion.
+ * Server-render the content. The site observer applies the entrance animation
+ * when the section approaches the viewport.
  */
 export function Reveal({
   children,
@@ -33,17 +22,14 @@ export function Reveal({
   duration = 0.6,
   as = "div",
 }: RevealProps) {
-  const Component = motion[as];
-  const offset = offsets[from];
+  const Component = as;
+  const timing = {
+    "--gp-reveal-delay": `${delay}s`,
+    "--gp-reveal-duration": `${duration}s`,
+  } as CSSProperties;
 
   return (
-    <Component
-      initial={{ opacity: 0, ...offset }}
-      whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, margin: "-100px" }}
-      transition={{ duration, delay, ease: "easeOut" }}
-      className={className}
-    >
+    <Component data-gp-reveal={from} className={className} style={timing}>
       {children}
     </Component>
   );

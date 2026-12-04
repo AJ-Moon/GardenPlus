@@ -5,6 +5,7 @@ type PageBannerProps = {
   subtitle?: string;
   description?: string;
   backgroundImage?: string;
+  className?: string;
   /** Alt text for the banner image. Omit for purely decorative backdrops. */
   imageAlt?: string;
 };
@@ -22,9 +23,10 @@ export function PageBanner({
   description,
   backgroundImage = "https://images.unsplash.com/photo-1598902108854-10e335adac99?q=80&w=1600&auto=format&fit=crop",
   imageAlt = "",
+  className,
 }: PageBannerProps) {
   return (
-    <section className="relative h-[60vh] min-h-[400px] w-full overflow-hidden">
+    <section className={`relative h-[60vh] min-h-[400px] w-full overflow-hidden${className ? ` ${className}` : ""}`}>
       <Image
         src={backgroundImage}
         alt={imageAlt}
@@ -34,7 +36,7 @@ export function PageBanner({
         fetchPriority="high"
         className="object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
+      <div className="page-banner-shade absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
 
       <div className="relative z-10 flex h-full items-center justify-center px-6">
         <div className="max-w-4xl text-center">

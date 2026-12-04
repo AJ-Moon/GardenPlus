@@ -23,6 +23,7 @@ import {
 } from "@/lib/seo-service-pages";
 import { pakistanSeoLocationLinks } from "@/lib/seo-pakistan-locations";
 import { popularServiceLinks } from "@/lib/service-links";
+import { getRefinedServiceGallery, getRefinedServiceImage, getRefinedServiceLead } from "@/lib/service-image-framing";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -53,6 +54,8 @@ export default async function SeoServicePage({ params }: Params) {
   const service = landscapeServices.find(
     (item) => item.href === `/services/${slug}`,
   );
+  const serviceLead = service && getRefinedServiceLead(service);
+  const refinedImage = serviceLead?.src ?? getRefinedServiceImage(page.image);
   const guides = service
     ? posts
         .filter((post) => post.relatedServices?.includes(service.slug))
@@ -63,7 +66,7 @@ export default async function SeoServicePage({ params }: Params) {
     : [];
 
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -74,13 +77,13 @@ export default async function SeoServicePage({ params }: Params) {
 
       <header className="relative min-h-[72vh] overflow-hidden pt-28 md:pt-32">
         <Image
-          src={page.image}
-          alt={page.imageAlt ?? altForPhoto(page.image)}
+          src={refinedImage ?? page.image}
+          alt={serviceLead?.alt ?? page.imageAlt ?? altForPhoto(page.image)}
           fill
           sizes="100vw"
           priority
           className="object-cover"
-          style={{ objectPosition: page.imagePosition }}
+          style={{ objectPosition: refinedImage ? "center" : page.imagePosition }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/75" />
         <div className="relative z-10 mx-auto flex min-h-[calc(72vh-7rem)] max-w-7xl items-center px-6 pb-16 lg:px-8">
@@ -159,7 +162,7 @@ export default async function SeoServicePage({ params }: Params) {
 
       {service && (
         <ServiceProjectMedia
-          images={service.gallery}
+          images={getRefinedServiceGallery(service)}
           videos={serviceVideos}
           title={`${service.title} Project Media`}
           description="Real GardenPlus photographs and videos selected from the material supplied by the company."

@@ -4,7 +4,7 @@ import { Footer } from "@/components/footer";
 
 export default function NotFound() {
   return (
-    <main>
+    <main id="main" tabIndex={-1}>
       <Navigation />
 
       {/* Dark panel so the transparent header stays legible on this page */}

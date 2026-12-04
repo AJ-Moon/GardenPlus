@@ -1,0 +1,15 @@
+mode,route,version,samples,lcpMs,cls,blockingMs,ttfbMs,jsTransfer,totalTransfer,imageTransfer,videoTransfer,fontTransfer,syntheticClickToSecondFrameMs
+mobile,/,baseline,3,1240,0,24,160,210977,420760,0,0,86808,33
+mobile,/,candidate,3,1084,0.0028,202,159,203741,500495,73826,0,86808,77
+mobile,/,live,3,2516,0,260,847,218248,427804,0,0,86808,61
+mobile,/services,baseline,3,2172,0,12,161,217089,635441,176138,0,86808,45
+mobile,/services,candidate,3,2108,0,109,156,203714,554553,92706,0,86808,66
+mobile,/services,live,3,3352,0,43,687,224628,641893,176138,0,86808,46
+mobile,/services/garden-design-lahore,baseline,3,1624,0,15,162,225307,446675,0,0,86808,36
+mobile,/services/garden-design-lahore,candidate,3,1788,0,100,156,228432,469561,0,0,86808,69
+mobile,/blog/landscaping-cost-by-plot-size-marla-kanal,baseline,3,1132,0,21,159,203598,393695,0,0,86808,29
+mobile,/blog/landscaping-cost-by-plot-size-marla-kanal,candidate,3,1256,0,35,156,212609,418612,0,0,86808,68
+mobile,/contact,baseline,3,1452,0,111,157,208659,400984,0,0,86808,38
+mobile,/contact,candidate,3,1496,0,112,157,217858,425905,0,0,86808,264
+desktop,/,baseline,3,1200,0.0028,14,157,212901,482684,0,0,86808,27
+desktop,/,candidate,3,1004,0.0028,141,154,203741,771359,189524,0,86808,105

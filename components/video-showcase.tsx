@@ -9,7 +9,7 @@ export function VideoShowcase() {
   if (videos.length === 0) return null;
 
   return (
-    <section className="bg-secondary py-24 md:py-32">
+    <section className="home-films bg-secondary py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <VideoGrid
           videos={videos.slice(0, 3)}

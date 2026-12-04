@@ -83,135 +83,137 @@ export default async function PlantCategoryPage({ params }: Params) {
   };
 
   return (
-    <main>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+    <>
       <Navigation />
-
-      <header className="relative min-h-[56vh] overflow-hidden pt-28 md:pt-32">
-        <Image
-          src={category.image}
-          alt={category.imageAlt}
-          fill
-          sizes="100vw"
-          priority
-          fetchPriority="high"
-          className="object-cover"
+      <main id="main" tabIndex={-1}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/75" />
-        <div className="relative z-10 mx-auto flex min-h-[calc(56vh-7rem)] max-w-7xl items-center px-6 pb-16 lg:px-8">
-          <div className="max-w-3xl">
-            <nav aria-label="Breadcrumb" className="mb-5">
-              <ol className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.2em] text-white/70">
-                <li><Link href="/" className="hover:text-white">Home</Link></li>
-                <li aria-hidden="true">/</li>
-                <li><Link href="/plants" className="hover:text-white">Plants</Link></li>
-                <li aria-hidden="true">/</li>
-                <li className="text-white/90">{category.name}</li>
-              </ol>
-            </nav>
-            <h1 className="font-serif text-5xl font-light leading-tight text-white md:text-6xl">
-              {category.h1}
-            </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
-              {category.metaDescription}
-            </p>
-          </div>
-        </div>
-      </header>
 
-      <section className="bg-background py-20">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="max-w-3xl space-y-5">
-            {category.intro.map((paragraph) => (
-              <p key={paragraph} className="leading-8 text-muted-foreground">
-                {paragraph}
+        <header className="relative min-h-[56vh] overflow-hidden pt-28 md:pt-32">
+          <Image
+            src={category.image}
+            alt={category.imageAlt}
+            fill
+            sizes="100vw"
+            priority
+            fetchPriority="high"
+            className="object-cover"
+          />
+          <div className="page-banner-shade absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
+          <div className="relative z-10 mx-auto flex min-h-[calc(56vh-7rem)] max-w-7xl items-center px-6 pb-16 lg:px-8">
+            <div className="max-w-3xl">
+              <nav aria-label="Breadcrumb" className="mb-5">
+                <ol className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.2em] text-white/70">
+                  <li><Link href="/" className="hover:text-white">Home</Link></li>
+                  <li aria-hidden="true">/</li>
+                  <li><Link href="/plants" className="hover:text-white">Plants</Link></li>
+                  <li aria-hidden="true">/</li>
+                  <li className="text-white/90">{category.name}</li>
+                </ol>
+              </nav>
+              <h1 className="animate-rise-in-visible font-serif text-5xl font-light leading-tight text-white [animation-delay:160ms] md:text-6xl lg:text-7xl">
+                {category.h1}
+              </h1>
+              <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
+                {category.metaDescription}
               </p>
-            ))}
+            </div>
           </div>
+        </header>
 
-          <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {items.map((plant) => (
-              <li key={plant.slug} className="border border-border p-6">
-                <Link
-                  href={plantPath(plant)}
-                  className="font-serif text-2xl text-primary hover:underline"
-                >
-                  {plant.name}
-                </Link>
-                <p className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">
-                  {plant.alsoKnownAs}
+        <section className="bg-background py-20">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="max-w-3xl space-y-5">
+              {category.intro.map((paragraph) => (
+                <p key={paragraph} className="leading-8 text-muted-foreground">
+                  {paragraph}
                 </p>
-                <p className="mt-3 text-sm leading-6 text-muted-foreground">
-                  {plant.summary}
-                </p>
-                <p className="mt-3 text-xs text-muted-foreground">
-                  <span className="font-medium text-foreground">Light:</span>{" "}
-                  {plant.light}
-                </p>
-              </li>
-            ))}
-          </ul>
+              ))}
+            </div>
 
-          <a
-            href={whatsappUrl(
-              `Hi GardenPlus, I'm interested in ${category.name.toLowerCase()}. Please share availability and prices.`,
-            )}
-            className="mt-12 inline-flex items-center gap-2 bg-primary px-7 py-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            Ask about {category.name.toLowerCase()} on WhatsApp
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </a>
+            <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {items.map((plant) => (
+                <li key={plant.slug} className="border border-border p-6">
+                  <Link
+                    href={plantPath(plant)}
+                    className="font-serif text-2xl text-primary hover:underline"
+                  >
+                    {plant.name}
+                  </Link>
+                  <p className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">
+                    {plant.alsoKnownAs}
+                  </p>
+                  <p className="mt-3 text-sm leading-6 text-muted-foreground">
+                    {plant.summary}
+                  </p>
+                  <p className="mt-3 text-xs text-muted-foreground">
+                    <span className="font-medium text-foreground">Light:</span>{" "}
+                    {plant.light}
+                  </p>
+                </li>
+              ))}
+            </ul>
 
-          <h2 className="mt-20 font-serif text-3xl text-foreground">
-            More plant types
-          </h2>
-          <ul className="mt-6 flex flex-wrap gap-3">
-            {otherCategories.map((c) => (
-              <li key={c.slug}>
-                <Link
-                  href={`/plants/${c.slug}`}
-                  className="inline-block rounded-sm border border-border px-4 py-2 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
-                >
-                  {c.name}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm font-medium">
-            <Link href="/services/plant-supply-lahore" className="text-primary hover:underline">
-              Plant nursery &amp; plant delivery in Lahore
-            </Link>
-            <Link href="/services/plant-pots-planters-lahore" className="text-primary hover:underline">
-              Plant pots &amp; planters
-            </Link>
-            <Link href="/services/fertilizer-compost-lahore" className="text-primary hover:underline">
-              Fertiliser &amp; compost
-            </Link>
+            <a
+              href={whatsappUrl(
+                `Hi GardenPlus, I'm interested in ${category.name.toLowerCase()}. Please share availability and prices.`,
+              )}
+              className="mt-12 inline-flex items-center gap-2 bg-primary px-7 py-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+            >
+              Ask about {category.name.toLowerCase()} on WhatsApp
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+
+            <h2 className="mt-20 font-serif text-3xl text-foreground">
+              More plant types
+            </h2>
+            <ul className="mt-6 flex flex-wrap gap-3">
+              {otherCategories.map((c) => (
+                <li key={c.slug}>
+                  <Link
+                    href={`/plants/${c.slug}`}
+                    className="inline-block rounded-sm border border-border px-4 py-2 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                  >
+                    {c.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm font-medium">
+              <Link href="/services/plant-supply-lahore" className="text-primary hover:underline">
+                Plant nursery &amp; plant delivery in Lahore
+              </Link>
+              <Link href="/services/plant-pots-planters-lahore" className="text-primary hover:underline">
+                Plant pots &amp; planters
+              </Link>
+              <Link href="/services/fertilizer-compost-lahore" className="text-primary hover:underline">
+                Fertiliser &amp; compost
+              </Link>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section className="bg-secondary py-20">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <h2 className="text-center font-serif text-4xl font-light text-foreground">
-            {category.name} FAQ
-          </h2>
-          <div className="mt-10 divide-y divide-border">
-            {category.faqs.map((faq) => (
-              <article key={faq.question} className="py-6">
-                <h3 className="font-serif text-2xl text-foreground">{faq.question}</h3>
-                <p className="mt-3 leading-7 text-muted-foreground">{faq.answer}</p>
-              </article>
-            ))}
+        <section className="bg-secondary py-20">
+          <div className="mx-auto max-w-4xl px-6 lg:px-8">
+            <h2 className="text-center font-serif text-4xl font-light text-foreground">
+              {category.name} FAQ
+            </h2>
+            <div className="mt-10 divide-y divide-border">
+              {category.faqs.map((faq) => (
+                <article key={faq.question} className="py-6">
+                  <h3 className="font-serif text-2xl text-foreground">{faq.question}</h3>
+                  <p className="mt-3 leading-7 text-muted-foreground">{faq.answer}</p>
+                </article>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <CTASection />
+        <CTASection />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }

@@ -42,11 +42,36 @@ const escapeHtml = (value: string) =>
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
+const MAX_REQUEST_BYTES = 64 * 1024;
+
 export async function POST(request: Request) {
+  if (request.headers.get("Sec-Fetch-Site") === "cross-site") {
+    return NextResponse.json({ error: "invalid_origin", message: "Please submit the form from the GardenPlus website." }, { status: 403 });
+  }
+
   let payload: unknown;
 
   try {
-    payload = await request.json();
+    const reader = request.body?.getReader();
+    const decoder = new TextDecoder();
+    let size = 0;
+    let body = "";
+    if (reader) {
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        size += value.byteLength;
+        if (size > MAX_REQUEST_BYTES) {
+          void reader.cancel().catch(() => {});
+          return NextResponse.json(
+            { error: "request_too_large", message: "This enquiry is too large. Please shorten your message." },
+            { status: 413 },
+          );
+        }
+        body += decoder.decode(value, { stream: true });
+      }
+    }
+    payload = JSON.parse(body + decoder.decode());
   } catch {
     return NextResponse.json(
       { error: "invalid_request", message: "Malformed request." },
@@ -98,10 +123,7 @@ export async function POST(request: Request) {
 
   const html = `
     <div style="font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:600px">
-      <h2 style="color:#1a3a2a;margin:0 0 4px">New enquiry from the website</h2>
-      <p style="color:#666;margin:0 0 24px;font-size:14px">
-        Received ${new Date().toLocaleString("en-GB", { timeZone: "Asia/Karachi" })} (PKT)
-      </p>
+      <h2 style="color:#1a3a2a;margin:0 0 24px">New enquiry from the website</h2>
       <table style="border-collapse:collapse;width:100%;margin-bottom:24px">
         ${rows
           .map(
@@ -128,12 +150,16 @@ export async function POST(request: Request) {
   ].join("\n");
 
   try {
+    const requestId = z.string().uuid().safeParse(request.headers.get("Idempotency-Key"));
     const response = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: {
         Authorization: `Bearer ${apiKey}`,
         "Content-Type": "application/json",
+        ...(requestId.success ? { "Idempotency-Key": `gardenplus-contact/${requestId.data}` } : {}),
       },
+      signal: AbortSignal.timeout(8000),
+      cache: "no-store",
       body: JSON.stringify({
         from: `GardenPlus Website <${from}>`,
         to: [to],
@@ -145,17 +171,20 @@ export async function POST(request: Request) {
     });
 
     if (!response.ok) {
-      const detail = await response.text();
-      console.error("Resend request failed:", response.status, detail);
+      console.error("Resend request failed:", response.status);
       return NextResponse.json(
         { error: "send_failed", message: "We couldn't send your message." },
         { status: 502 },
       );
     }
 
+    const receipt: unknown = await response.json();
+    if (!receipt || typeof receipt !== "object" || !("id" in receipt) || typeof receipt.id !== "string" || !receipt.id) {
+      throw new Error("Missing provider receipt");
+    }
     return NextResponse.json({ ok: true });
-  } catch (error) {
-    console.error("Contact form error:", error);
+  } catch {
+    console.error("Contact form provider unavailable or response invalid.");
     return NextResponse.json(
       { error: "send_failed", message: "We couldn't send your message." },
       { status: 502 },

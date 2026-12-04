@@ -104,122 +104,124 @@ const jsonLd = {
 
 export default function OverseasPakistanisPage() {
   return (
-    <main>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+    <>
       <Navigation />
-
-      <header className="relative min-h-[60vh] overflow-hidden pt-28 md:pt-32">
-        <Image
-          src="/gardenplus-work/water-bodies.jpg"
-          alt="GardenPlus garden with a pond, gazebo and flowering borders"
-          fill
-          sizes="100vw"
-          priority
-          fetchPriority="high"
-          className="object-cover"
+      <main id="main" tabIndex={-1}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/75" />
-        <div className="relative z-10 mx-auto flex min-h-[calc(60vh-7rem)] max-w-7xl items-center px-6 pb-16 lg:px-8">
-          <div className="max-w-3xl">
-            <h1 className="font-serif text-5xl font-light leading-tight text-white md:text-6xl">
-              Landscaping for Overseas Pakistanis
-            </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
-              Building or finishing a house in Lahore while you live in Dubai,
-              Riyadh, Doha or the UK? GardenPlus designs, builds and looks after
-              the garden, and you can follow it all from WhatsApp.
+
+        <header className="relative min-h-[60vh] overflow-hidden pt-28 md:pt-32">
+          <Image
+            src="/gardenplus-work/water-bodies.jpg"
+            alt="GardenPlus garden with a pond, gazebo and flowering borders"
+            fill
+            sizes="100vw"
+            priority
+            fetchPriority="high"
+            className="object-cover"
+          />
+          <div className="page-banner-shade absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
+          <div className="relative z-10 mx-auto flex min-h-[calc(60vh-7rem)] max-w-7xl items-center px-6 pb-16 lg:px-8">
+            <div className="max-w-3xl">
+              <h1 className="animate-rise-in-visible font-serif text-5xl font-light leading-tight text-white [animation-delay:160ms] md:text-6xl lg:text-7xl">
+                Landscaping for Overseas Pakistanis
+              </h1>
+              <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
+                Building or finishing a house in Lahore while you live in Dubai,
+                Riyadh, Doha or the UK? GardenPlus designs, builds and looks after
+                the garden, and you can follow it all from WhatsApp.
+              </p>
+              <a
+                href={whatsappUrl(
+                  "Hi GardenPlus, I live abroad and need landscaping for my property in Pakistan.",
+                )}
+                className="mt-8 inline-flex items-center gap-2 bg-white px-8 py-4 text-sm font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                Message us on WhatsApp
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+        </header>
+
+        <section className="bg-background py-20">
+          <div className="mx-auto max-w-5xl px-6 lg:px-8">
+            <h2 className="font-serif text-4xl font-light text-foreground">
+              How it works from overseas
+            </h2>
+            <ol className="mt-10 space-y-8">
+              {steps.map((step, index) => (
+                <li key={step.title} className="flex gap-5">
+                  <span className="font-serif text-3xl text-primary">{index + 1}</span>
+                  <div>
+                    <h3 className="font-serif text-2xl text-foreground">{step.title}</h3>
+                    <p className="mt-2 leading-7 text-muted-foreground">{step.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+
+            <h2 className="mt-20 font-serif text-4xl font-light text-foreground">
+              What we can do for your property
+            </h2>
+            <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+              {[
+                ["Garden design and 3D proposals", "/services/garden-design-lahore"],
+                ["Lawns and grass installation", "/services/lawn-grass-installation-lahore"],
+                ["Plants, trees and palms", "/plants"],
+                ["Drip and sprinkler irrigation", "/services/irrigation-systems-pakistan"],
+                ["Paving, tuff tiles and pergolas", "/services/hardscaping-lahore"],
+                ["Farmhouse landscaping", "/services/farmhouse-landscaping-lahore"],
+                ["Mali service and maintenance", "/services/mali-gardener-service-lahore"],
+                ["Landscaping cost in Lahore", "/landscaping-cost-lahore"],
+              ].map(([label, href]) => (
+                <li key={href} className="flex items-center gap-3">
+                  <Check className="h-4 w-4 text-primary" aria-hidden="true" />
+                  <Link href={href} className="text-primary hover:underline">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-10 leading-7 text-muted-foreground">
+              See our{" "}
+              <Link href="/portfolio" className="text-primary hover:underline">
+                completed gardens
+              </Link>{" "}
+              and{" "}
+              <Link href="/clients" className="text-primary hover:underline">
+                client projects
+              </Link>
+              , or read about{" "}
+              <Link href="/landscaping-lahore" className="text-primary hover:underline">
+                landscaping services in Lahore
+              </Link>
+              .
             </p>
-            <a
-              href={whatsappUrl(
-                "Hi GardenPlus, I live abroad and need landscaping for my property in Pakistan.",
-              )}
-              className="mt-8 inline-flex items-center gap-2 bg-white px-7 py-4 text-sm font-medium text-foreground transition-colors hover:bg-accent"
-            >
-              Message us on WhatsApp
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </a>
           </div>
-        </div>
-      </header>
+        </section>
 
-      <section className="bg-background py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <h2 className="font-serif text-4xl font-light text-foreground">
-            How it works from overseas
-          </h2>
-          <ol className="mt-10 space-y-8">
-            {steps.map((step, index) => (
-              <li key={step.title} className="flex gap-5">
-                <span className="font-serif text-3xl text-primary">{index + 1}</span>
-                <div>
-                  <h3 className="font-serif text-2xl text-foreground">{step.title}</h3>
-                  <p className="mt-2 leading-7 text-muted-foreground">{step.text}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-
-          <h2 className="mt-20 font-serif text-4xl font-light text-foreground">
-            What we can do for your property
-          </h2>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
-            {[
-              ["Garden design and 3D proposals", "/services/garden-design-lahore"],
-              ["Lawns and grass installation", "/services/lawn-grass-installation-lahore"],
-              ["Plants, trees and palms", "/plants"],
-              ["Drip and sprinkler irrigation", "/services/irrigation-systems-pakistan"],
-              ["Paving, tuff tiles and pergolas", "/services/hardscaping-lahore"],
-              ["Farmhouse landscaping", "/services/farmhouse-landscaping-lahore"],
-              ["Mali service and maintenance", "/services/mali-gardener-service-lahore"],
-              ["Landscaping cost in Lahore", "/landscaping-cost-lahore"],
-            ].map(([label, href]) => (
-              <li key={href} className="flex items-center gap-3">
-                <Check className="h-4 w-4 text-primary" aria-hidden="true" />
-                <Link href={href} className="text-primary hover:underline">
-                  {label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-10 leading-7 text-muted-foreground">
-            See our{" "}
-            <Link href="/portfolio" className="text-primary hover:underline">
-              completed gardens
-            </Link>{" "}
-            and{" "}
-            <Link href="/clients" className="text-primary hover:underline">
-              client projects
-            </Link>
-            , or read about{" "}
-            <Link href="/landscaping-lahore" className="text-primary hover:underline">
-              landscaping services in Lahore
-            </Link>
-            .
-          </p>
-        </div>
-      </section>
-
-      <section className="bg-secondary py-20">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <h2 className="text-center font-serif text-4xl font-light text-foreground">
-            Questions from overseas clients
-          </h2>
-          <div className="mt-10 divide-y divide-border">
-            {faqs.map((faq) => (
-              <article key={faq.question} className="py-6">
-                <h3 className="font-serif text-2xl text-foreground">{faq.question}</h3>
-                <p className="mt-3 leading-7 text-muted-foreground">{faq.answer}</p>
-              </article>
-            ))}
+        <section className="bg-secondary py-20">
+          <div className="mx-auto max-w-4xl px-6 lg:px-8">
+            <h2 className="text-center font-serif text-4xl font-light text-foreground">
+              Questions from overseas clients
+            </h2>
+            <div className="mt-10 divide-y divide-border">
+              {faqs.map((faq) => (
+                <article key={faq.question} className="py-6">
+                  <h3 className="font-serif text-2xl text-foreground">{faq.question}</h3>
+                  <p className="mt-3 leading-7 text-muted-foreground">{faq.answer}</p>
+                </article>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <CTASection />
+        <CTASection />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }
