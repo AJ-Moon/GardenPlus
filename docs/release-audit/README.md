@@ -4,7 +4,7 @@
 
 **Verdict — PRODUCTION ON HOLD**
 
-[Current launch handoff and deployment instructions](08-launch-handoff.md)
+[Current launch handoff and deployment instructions](08-launch-handoff.md) · [Partner changes and intended rollback target](09-partner-preservation-and-rollback.md)
 
 The local integration closes the missing-route blocker. It preserves all 132 routes in the current live sitemap and adds the separate, unindexed Shop Coming Soon page for 133 public content routes. The remaining gates are project access, a verified serving deployment and rollback target, protected Preview review, and explicit production authorization. The administrator deferred Resend delivery verification until after launch. WhatsApp is the primary form path for launch.
 

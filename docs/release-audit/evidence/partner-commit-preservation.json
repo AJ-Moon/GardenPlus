@@ -1,0 +1,292 @@
+{
+  "partner_commit": "a48627068f826946854f5219a0cf80771fae2fcd",
+  "verified_runtime": "3854d5ddd8cc4f912b2971a859b9645077195162",
+  "routes": 132,
+  "partner_added_routes": 49,
+  "plant_routes": 45,
+  "matched_sitemap_rows": true,
+  "unchanged_source_paths": [
+    "app/sitemap.ts",
+    "lib/plants.ts",
+    "lib/seo-service-pages.ts",
+    "lib/service-links.ts"
+  ],
+  "seo_differences": {},
+  "partner_links": {
+    "new_source_destination_label_pairs": 5571,
+    "exact_pairs_preserved": 5571,
+    "differences": []
+  },
+  "copy_preservation": {
+    "/landscaping-for-overseas-pakistanis": {
+      "missing": [],
+      "source_items": 39,
+      "candidate_items": 39
+    },
+    "/plants": {
+      "missing": [],
+      "source_items": 67,
+      "candidate_items": 67
+    },
+    "/plants/climbers": {
+      "missing": [],
+      "source_items": 30,
+      "candidate_items": 30
+    },
+    "/plants/climbers/bougainvillea": {
+      "missing": [],
+      "source_items": 30,
+      "candidate_items": 30
+    },
+    "/plants/climbers/motia-jasmine": {
+      "missing": [],
+      "source_items": 27,
+      "candidate_items": 27
+    },
+    "/plants/climbers/raat-ki-rani": {
+      "missing": [],
+      "source_items": 27,
+      "candidate_items": 27
+    },
+    "/plants/flowering-plants": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/plants/flowering-plants/hibiscus": {
+      "missing": [],
+      "source_items": 27,
+      "candidate_items": 27
+    },
+    "/plants/flowering-plants/marigold": {
+      "missing": [],
+      "source_items": 27,
+      "candidate_items": 27
+    },
+    "/plants/flowering-plants/rose": {
+      "missing": [],
+      "source_items": 30,
+      "candidate_items": 30
+    },
+    "/plants/fruit-plants": {
+      "missing": [],
+      "source_items": 40,
+      "candidate_items": 40
+    },
+    "/plants/fruit-plants/dragon-fruit": {
+      "missing": [],
+      "source_items": 31,
+      "candidate_items": 31
+    },
+    "/plants/fruit-plants/fig-anjeer": {
+      "missing": [],
+      "source_items": 29,
+      "candidate_items": 29
+    },
+    "/plants/fruit-plants/loquat": {
+      "missing": [],
+      "source_items": 29,
+      "candidate_items": 29
+    },
+    "/plants/fruit-plants/lychee": {
+      "missing": [],
+      "source_items": 29,
+      "candidate_items": 29
+    },
+    "/plants/fruit-plants/mango": {
+      "missing": [],
+      "source_items": 29,
+      "candidate_items": 29
+    },
+    "/plants/herbs": {
+      "missing": [],
+      "source_items": 30,
+      "candidate_items": 30
+    },
+    "/plants/herbs/lavender": {
+      "missing": [],
+      "source_items": 29,
+      "candidate_items": 29
+    },
+    "/plants/herbs/rosemary": {
+      "missing": [],
+      "source_items": 27,
+      "candidate_items": 27
+    },
+    "/plants/herbs/stevia": {
+      "missing": [],
+      "source_items": 26,
+      "candidate_items": 26
+    },
+    "/plants/indoor-plants": {
+      "missing": [],
+      "source_items": 46,
+      "candidate_items": 46
+    },
+    "/plants/indoor-plants/money-plant": {
+      "missing": [],
+      "source_items": 35,
+      "candidate_items": 35
+    },
+    "/plants/indoor-plants/peace-lily": {
+      "missing": [],
+      "source_items": 34,
+      "candidate_items": 34
+    },
+    "/plants/indoor-plants/rubber-plant": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/plants/indoor-plants/snake-plant": {
+      "missing": [],
+      "source_items": 35,
+      "candidate_items": 35
+    },
+    "/plants/indoor-plants/spider-plant": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/plants/indoor-plants/zz-plant": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/plants/outdoor-plants": {
+      "missing": [],
+      "source_items": 96,
+      "candidate_items": 96
+    },
+    "/plants/palms": {
+      "missing": [],
+      "source_items": 36,
+      "candidate_items": 36
+    },
+    "/plants/palms/areca-palm": {
+      "missing": [],
+      "source_items": 30,
+      "candidate_items": 30
+    },
+    "/plants/palms/bottle-palm": {
+      "missing": [],
+      "source_items": 30,
+      "candidate_items": 30
+    },
+    "/plants/palms/date-palm": {
+      "missing": [],
+      "source_items": 28,
+      "candidate_items": 28
+    },
+    "/plants/palms/foxtail-palm": {
+      "missing": [],
+      "source_items": 30,
+      "candidate_items": 30
+    },
+    "/plants/succulents-cactus": {
+      "missing": [],
+      "source_items": 26,
+      "candidate_items": 26
+    },
+    "/plants/succulents-cactus/aloe-vera": {
+      "missing": [],
+      "source_items": 28,
+      "candidate_items": 28
+    },
+    "/plants/succulents-cactus/jade-plant": {
+      "missing": [],
+      "source_items": 29,
+      "candidate_items": 29
+    },
+    "/plants/trees": {
+      "missing": [],
+      "source_items": 56,
+      "candidate_items": 56
+    },
+    "/plants/trees/amaltas": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/plants/trees/arjun-tree": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/plants/trees/cassia-nodosa": {
+      "missing": [],
+      "source_items": 33,
+      "candidate_items": 33
+    },
+    "/plants/trees/gulmohar": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/plants/trees/jacaranda": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/plants/trees/kachnar": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/plants/trees/moringa": {
+      "missing": [],
+      "source_items": 33,
+      "candidate_items": 33
+    },
+    "/plants/trees/neem-tree": {
+      "missing": [],
+      "source_items": 35,
+      "candidate_items": 35
+    },
+    "/plants/trees/peepal-tree": {
+      "missing": [],
+      "source_items": 32,
+      "candidate_items": 32
+    },
+    "/services/fertilizer-compost-lahore": {
+      "missing": [],
+      "source_items": 75,
+      "candidate_items": 75
+    },
+    "/services/garden-accessories-lahore": {
+      "missing": [],
+      "source_items": 77,
+      "candidate_items": 77
+    },
+    "/services/indoor-plants-office-lahore": {
+      "missing": [],
+      "source_items": 77,
+      "candidate_items": 77
+    },
+    "/services/irrigation-systems-pakistan": {
+      "missing": [],
+      "source_items": 81,
+      "candidate_items": 81
+    },
+    "/services/plant-pots-planters-lahore": {
+      "missing": [],
+      "source_items": 75,
+      "candidate_items": 75
+    },
+    "/services/tree-pruning-lahore": {
+      "missing": [],
+      "source_items": 77,
+      "candidate_items": 77
+    },
+    "/services/tuff-tiles-lahore": {
+      "missing": [],
+      "source_items": 77,
+      "candidate_items": 77
+    },
+    "/services/water-features-fountains-lahore": {
+      "missing": [],
+      "source_items": 75,
+      "candidate_items": 75
+    }
+  }
+}
