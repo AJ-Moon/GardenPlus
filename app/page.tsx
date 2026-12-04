@@ -3,6 +3,7 @@ import { Navigation } from "@/components/navigation";
 import { HeroSection } from "@/components/hero-section";
 import { HomeDiscovery } from "@/components/home-discovery";
 import { AboutPreview } from "@/components/about-preview";
+import { LivingGarden } from "@/components/living-garden/living-garden";
 import { ClientsSection } from "@/components/clients-section";
 import { ServicesOverview } from "@/components/services-overview";
 import { HomeSeoSection } from "@/components/seo-content";
@@ -49,6 +50,7 @@ export default function HomePage() {
         <HeroSection />
         <HomeDiscovery />
         <AboutPreview />
+        <LivingGarden />
         <ClientsSection />
         <ServicesOverview />
         <HomeSeoSection />
