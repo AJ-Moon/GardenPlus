@@ -2,9 +2,11 @@
 
 4 December 2026 · Asia/Karachi
 
-**Verdict — NOT READY TO DEPLOY**
+**Verdict — PRODUCTION ON HOLD**
 
-The local integration closes the missing-route blocker. It preserves all 132 routes in the current live sitemap and adds the separate, unindexed Shop Coming Soon page for 133 public content routes. The remaining production gates are confirmed email delivery in the protected Preview and verification of the serving Vercel deployment, production settings and rollback target.
+[Current launch handoff and deployment instructions](08-launch-handoff.md)
+
+The local integration closes the missing-route blocker. It preserves all 132 routes in the current live sitemap and adds the separate, unindexed Shop Coming Soon page for 133 public content routes. The remaining gates are project access, a verified serving deployment and rollback target, protected Preview review, and explicit production authorization. The administrator deferred Resend delivery verification until after launch. WhatsApp is the primary form path for launch.
 
 ## Release candidate
 
@@ -35,7 +37,7 @@ The local integration closes the missing-route blocker. It preserves all 132 rou
 
 | Severity | Finding | Administrator action |
 | --- | --- | --- |
-| **P0** | Actual sender-domain verification, Production/Preview variable presence and recipient inbox delivery are unverified. | Verify scoped settings, submit one marked synthetic inquiry in protected Preview after authorization, and confirm provider acceptance, delivery status and receipt in the intended inbox. |
+| **Deferred** | Resend sender-domain and inbox delivery verification. | Verify later with the administrator. The WhatsApp-first form is the launch path. |
 | **P0** | The scoped Vercel connection could not read the serving deployment or configuration. GitHub identified the `garden-plus` project link, but it does not establish the currently serving or eligible rollback deployment. | Confirm the production domain, Git settings, build configuration, current serving commit and immutable rollback deployment in the project dashboard. |
 | **P1** | Script/layout scopes decreased in a Chrome trace, while median integrated mobile startup and interaction timing varied upward in the cold-cache lab. | Repeat the lab against the protected Preview, test on a physical iPhone, and review the difference before promoting. [Measured results](07-integration-performance.md) |
 | **P1** | Search Console, analytics dashboards and production attribution were outside the available account scope. | Export and record the 28- and 90-day search baselines and verify live event receipt in the intended dashboard. [Export instructions](02-seo.md#search-console-export) |

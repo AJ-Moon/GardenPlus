@@ -19,6 +19,11 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function ContactPage() {
+  // The form stays on WhatsApp until inbox delivery is verified explicitly.
+  const emailEnabled =
+    process.env.CONTACT_EMAIL_DELIVERY_VERIFIED === "true" &&
+    Boolean(process.env.RESEND_API_KEY && process.env.CONTACT_FROM_EMAIL);
+
   return (
     <main id="main" tabIndex={-1}>
       <Navigation />
@@ -31,7 +36,7 @@ export default function ContactPage() {
         imageAlt="GardenPlus garden pavilion surrounded by lawn and planting"
       />
 
-      <ContactSection />
+      <ContactSection emailEnabled={emailEnabled} />
 
       <Footer />
     </main>

@@ -42,12 +42,12 @@ const emptyForm = {
   company: "", // honeypot
 };
 
-type Status = "idle" | "sending" | "sent" | "error" | "fallback";
+type Status = "idle" | "sending" | "sent" | "error" | "fallback" | "whatsapp";
 
 const inputClass =
   "w-full px-4 py-3 bg-card border border-border text-foreground placeholder:text-muted-foreground transition-colors focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary/20";
 
-export function ContactSection() {
+export function ContactSection({ emailEnabled }: { emailEnabled: boolean }) {
   const [formData, setFormData] = useState(emptyForm);
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState("");
@@ -65,12 +65,20 @@ export function ContactSection() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (submitting.current) return;
+    if (submitting.current || formData.company) return;
+    if (!emailEnabled) {
+      trackLead("quote_form_submit", { method: "whatsapp" });
+      const url = createWhatsAppDraft("contact-form");
+      window.open(url, "_blank", "noopener,noreferrer");
+      setStatus("whatsapp");
+      return;
+    }
+
     submitting.current = true;
     requestId.current ??= globalThis.crypto?.randomUUID?.() ?? null;
     setStatus("sending");
     setErrorMessage("");
-    if (!formData.company) trackLead("quote_form_submit", { method: "quote_form" });
+    trackLead("quote_form_submit", { method: "quote_form" });
 
     try {
       const response = await fetch("/api/contact", {
@@ -83,7 +91,7 @@ export function ContactSection() {
       });
 
       if (response.ok) {
-        if (!formData.company) trackLead("generate_lead", { method: "quote_form" });
+        trackLead("generate_lead", { method: "quote_form" });
         requestId.current = null;
         setStatus("sent");
         setFormData(emptyForm);
@@ -110,21 +118,24 @@ export function ContactSection() {
     }
   };
 
-  // Pre-fills WhatsApp with whatever the visitor already typed.
-  const fallbackMessage = [
-    `Hi GardenPlus, I'd like a quote.`,
-    ``,
-    `Name: ${formData.name || "—"}`,
-    `Email: ${formData.email || "—"}`,
-    formData.phone ? `Phone: ${formData.phone}` : null,
-    formData.projectType ? `Project: ${formData.projectType}` : null,
-    ``,
-    formData.message,
-    "",
-    "Source: GardenPlus website / Contact form fallback",
-  ]
-    .filter((line) => line !== null)
-    .join("\n");
+  function createWhatsAppDraft(entryPoint: "contact-form" | "contact-fallback") {
+    const message = [
+      "Hi GardenPlus, I'd like a quote.",
+      "",
+      `Name: ${formData.name || "—"}`,
+      `Email: ${formData.email || "—"}`,
+      formData.phone ? `Phone: ${formData.phone}` : null,
+      formData.projectType ? `Project: ${formData.projectType}` : null,
+      "",
+      formData.message,
+      "",
+      `Source: GardenPlus website / ${entryPoint === "contact-fallback" ? "Contact form fallback" : "Contact form"}`,
+    ].filter((line) => line !== null).join("\n");
+
+    // Keep the personal draft out of the DOM and analytics.
+    trackLead("click_whatsapp", { entry_point: entryPoint });
+    return whatsappUrl(message);
+  }
 
   return (
     <section className="py-24 md:py-32 bg-background">
@@ -169,7 +180,7 @@ export function ContactSection() {
                   Send another message
                 </button>
               </motion.div>
-            ) : status === "fallback" ? (
+            ) : status === "fallback" || status === "whatsapp" ? (
               <motion.div
                 initial={{ opacity: 0, scale: 0.97 }}
                 animate={{ opacity: 1, scale: 1 }}
@@ -177,31 +188,28 @@ export function ContactSection() {
                 role="status"
               >
                 <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-accent/20">
-                  <AlertCircle className="h-6 w-6 text-foreground" />
+                  {status === "fallback" ? (
+                    <AlertCircle className="h-6 w-6 text-foreground" aria-hidden="true" />
+                  ) : (
+                    <Send className="h-6 w-6 text-foreground" aria-hidden="true" />
+                  )}
                 </div>
                 <h3 className="mb-3 font-serif text-2xl text-foreground">
-                  Let&apos;s move this to WhatsApp
+                  Finish in WhatsApp
                 </h3>
                 <p className="mb-6 leading-relaxed text-muted-foreground">
-                  Our email system isn&apos;t reachable right now. Open your
-                  draft below, review your details and send it from WhatsApp.
-                  You can also call us directly.
+                  {status === "fallback" ? "Email is unavailable right now. " : ""}
+                  Review your details and press <strong>Send</strong> in WhatsApp to submit your enquiry.
+                  You can open the draft below or call us directly.
                 </p>
                 <div className="flex flex-col gap-3 sm:flex-row">
-                  <a
-                    href={whatsappUrl("Hi GardenPlus, I'd like a quote.\n\nSource: GardenPlus website / Contact form fallback")}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={(event) => {
-                      event.preventDefault();
-                      trackLead("click_whatsapp", { entry_point: "contact-fallback" });
-                      // Keep the personal draft out of the link URL that analytics can read.
-                      window.open(whatsappUrl(fallbackMessage), "_blank", "noopener,noreferrer");
-                    }}
+                  <button
+                    type="button"
+                    onClick={() => window.location.assign(createWhatsAppDraft(status === "fallback" ? "contact-fallback" : "contact-form"))}
                     className="inline-flex items-center justify-center bg-[#25D366] px-6 py-3 font-medium text-[#123322] transition-opacity hover:opacity-90"
                   >
                     Open WhatsApp draft
-                  </a>
+                  </button>
                   <a
                     href={`tel:${siteConfig.phoneHref}`}
                     className="inline-flex items-center justify-center border border-border px-6 py-3 font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
@@ -217,7 +225,7 @@ export function ContactSection() {
                 </button>
               </motion.div>
             ) : (
-              <form onSubmit={handleSubmit} method="post" className="space-y-6" data-gp-js noValidate>
+              <form onSubmit={handleSubmit} method="post" className="space-y-6" data-gp-js noValidate={emailEnabled}>
                 <div className="grid gap-6 md:grid-cols-2">
                   <div>
                     <label
@@ -231,6 +239,8 @@ export function ContactSection() {
                       type="text"
                       id="name"
                       name="name"
+                      minLength={2}
+                      maxLength={100}
                       required
                       autoComplete="name"
                       value={formData.name}
@@ -251,6 +261,7 @@ export function ContactSection() {
                       type="email"
                       id="email"
                       name="email"
+                      maxLength={200}
                       required
                       autoComplete="email"
                       value={formData.email}
@@ -273,6 +284,7 @@ export function ContactSection() {
                       type="tel"
                       id="phone"
                       name="phone"
+                      maxLength={40}
                       autoComplete="tel"
                       value={formData.phone}
                       onChange={handleChange}
@@ -315,6 +327,8 @@ export function ContactSection() {
                   <textarea
                     id="message"
                     name="message"
+                    minLength={10}
+                    maxLength={5000}
                     required
                     rows={6}
                     value={formData.message}
@@ -348,8 +362,14 @@ export function ContactSection() {
                   </p>
                 )}
 
+                {!emailEnabled && (
+                  <p id="whatsapp-submit-help" className="text-sm text-muted-foreground">
+                    Review your draft and press <strong>Send</strong> in WhatsApp to submit your enquiry.
+                  </p>
+                )}
                 <button
                   type="submit"
+                  aria-describedby={emailEnabled ? undefined : "whatsapp-submit-help"}
                   disabled={status === "sending"}
                   className="flex w-full items-center justify-center gap-2 bg-primary px-8 py-4 font-medium tracking-wide text-primary-foreground transition-all hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:opacity-50 md:w-auto"
                 >
@@ -361,7 +381,7 @@ export function ContactSection() {
                   ) : (
                     <>
                       <Send className="h-4 w-4" />
-                      Send Message
+                      {emailEnabled ? "Send Message" : "Continue to WhatsApp"}
                     </>
                   )}
                 </button>

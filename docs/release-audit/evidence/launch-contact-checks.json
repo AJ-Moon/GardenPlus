@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "label": "desktop",
+      "width": 1440,
+      "blankFormRejected": true,
+      "allFieldsPreserved": true,
+      "sendInstruction": true,
+      "retainedForEditing": true,
+      "manualDraftLink": true,
+      "noEmailRequests": true,
+      "noConversionEvent": true,
+      "noPersonalAnalytics": true,
+      "shopPreset": true
+    },
+    {
+      "label": "mobile",
+      "width": 390,
+      "blankFormRejected": true,
+      "allFieldsPreserved": true,
+      "sendInstruction": true,
+      "retainedForEditing": true,
+      "manualDraftLink": true,
+      "noEmailRequests": true,
+      "noConversionEvent": true,
+      "noPersonalAnalytics": true,
+      "shopPreset": true
+    }
+  ],
+  "waMeIntercepted": true,
+  "realMessageSent": false
+}

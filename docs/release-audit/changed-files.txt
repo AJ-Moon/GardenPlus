@@ -192,6 +192,7 @@ A	docs/release-audit/04-release-and-rollback.md
 A	docs/release-audit/05-contact-security-and-analytics.md
 A	docs/release-audit/06-final-integration.md
 A	docs/release-audit/07-integration-performance.md
+A	docs/release-audit/08-launch-handoff.md
 A	docs/release-audit/README.md
 A	docs/release-audit/changed-files.txt
 A	docs/release-audit/evidence/browser-matrix.json
@@ -212,6 +213,8 @@ A	docs/release-audit/evidence/integration-safari-native.json
 A	docs/release-audit/evidence/integration-section-interactions.json
 A	docs/release-audit/evidence/integration-security-audit.json
 A	docs/release-audit/evidence/integration-seo-results.json
+A	docs/release-audit/evidence/launch-contact-checks.json
+A	docs/release-audit/evidence/launch-route-checks.json
 A	docs/release-audit/evidence/live-sitemap.xml
 A	docs/release-audit/evidence/media-inventory.json
 A	docs/release-audit/evidence/media-runtime.json

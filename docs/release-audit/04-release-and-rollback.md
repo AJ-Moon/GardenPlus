@@ -1,5 +1,7 @@
 # Deployment and rollback runbook
 
+The [current launch handoff](08-launch-handoff.md) supersedes the earlier Resend gate and release sequence below.
+
 ## Current evidence
 
 The connected GitHub account can read `AJ-Moon/GardenPlus`. The repository's remote default branch is `main`. No GitHub Actions workflow or tracked Vercel project file directs a separate deployment in the candidate. The production site at `gardenplus.pk` returned Vercel headers. The final live sitemap contained 132 URLs, including the 83 original ones. The expanded live content matches the scope of the newer GitHub main revision. The deployment-to-commit link was not verified. The Vercel connector's visible workspace returned no GardenPlus project and could not resolve the apex alias. It did not expose the currently serving deployment ID or Git SHA, project settings, Preview protection, domain mapping or environment presence. A public DNS record or matching page fingerprint cannot establish any of those private settings.

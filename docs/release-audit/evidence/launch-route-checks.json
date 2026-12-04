@@ -1,0 +1,20 @@
+{
+  "routesCompared": 149,
+  "liveSitemapUrls": 132,
+  "allSitemapUrlsHttp200": true,
+  "shopHttp": 200,
+  "evidence": "integration-route-inventory.csv",
+  "onlyPageCopyChange": "/contact",
+  "matched": [
+    "status",
+    "title",
+    "canonicals",
+    "meta",
+    "alternate",
+    "schema",
+    "headings",
+    "images",
+    "sitemap",
+    "redirect destinations"
+  ]
+}
