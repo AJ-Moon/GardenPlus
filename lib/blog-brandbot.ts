@@ -597,8 +597,8 @@ const articles: Omit<Post, "readTime">[] = [
     "title": "Soil Before Turf: Preparing a New Lawn After Construction in Lahore",
     "excerpt": "Why new lawns on construction fill thin out by year two, how to prepare the soil properly, and what the soil line in a landscaping quote should say.",
     "category": "Lawn Care",
-    "image": "/services/design.jpg",
-    "imageAlt": "Soil Before Turf: Preparing a New Lawn After Construction in Lahore",
+    "image": "/blog/new-lawn-soil-preparation-lahore.jpg",
+    "imageAlt": "Test hole showing rubble under sand in a new-build yard (AI illustration)",
     "date": "2026-12-05",
     "keywords": [
       "soil preparation for new lawn",
