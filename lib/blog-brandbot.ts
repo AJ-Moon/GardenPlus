@@ -591,6 +591,221 @@ const articles: Omit<Post, "readTime">[] = [
     ]
   },
   // BRANDBOT:END lawn-ready-for-wedding-at-home-lahore
+  // BRANDBOT:BEGIN new-lawn-soil-preparation-lahore
+  {
+    "slug": "new-lawn-soil-preparation-lahore",
+    "title": "Soil Before Turf: Preparing a New Lawn After Construction in Lahore",
+    "excerpt": "Why new lawns on construction fill thin out by year two, how to prepare the soil properly, and what the soil line in a landscaping quote should say.",
+    "category": "Lawn Care",
+    "image": "/services/design.jpg",
+    "imageAlt": "Soil Before Turf: Preparing a New Lawn After Construction in Lahore",
+    "date": "2026-12-05",
+    "keywords": [
+      "soil preparation for new lawn",
+      "new house lawn not growing",
+      "lawn on construction rubble",
+      "topsoil for lawn lahore",
+      "how to prepare ground for grass pakistan"
+    ],
+    "relatedServices": [
+      "landscape-development",
+      "landscape-maintenance"
+    ],
+    "sources": [
+      {
+        "title": "GardenPlus: What landscaping costs in Lahore: site condition, soil profile and where quote gaps sit (GardenPlus's own guide) (as of 26 Nov 2026)",
+        "url": "https://gardenplus.pk/landscaping-cost-lahore"
+      },
+      {
+        "title": "GardenPlus: Which grass is best for a lawn in Lahore? (GardenPlus's own guide) (26 Aug 2026)",
+        "url": "https://gardenplus.pk/blog/best-grass-for-lawns-in-lahore"
+      },
+      {
+        "title": "GardenPlus: Soil preparation before planting a new garden in Pakistan (GardenPlus's own guide) (9 Sep 2026)",
+        "url": "https://gardenplus.pk/blog/soil-preparation-new-garden-pakistan"
+      },
+      {
+        "title": "GardenPlus: How to design a lawn that stays green all year in Lahore (GardenPlus's own guide) (22 Jul 2026)",
+        "url": "https://gardenplus.pk/blog/designing-a-lawn-that-stays-green-all-year"
+      },
+      {
+        "title": "University of Minnesota Extension: Soil testing for lawns and gardens (as of 26 Nov 2026)",
+        "url": "https://extension.umn.edu/managing-soil-and-nutrients/soil-testing-lawns-and-gardens"
+      },
+      {
+        "title": "Agriculture Department, Government of the Punjab: Soil and Water Testing Laboratory for Research, Lahore (as of 26 Nov 2026)",
+        "url": "https://agripunjab.punjab.gov.pk/node/9786"
+      },
+      {
+        "title": "FAO: World Soil Day, 5 December (as of 26 Nov 2026)",
+        "url": "https://www.fao.org/world-soil-day/en/"
+      }
+    ],
+    "content": [
+      {
+        "type": "quote",
+        "text": "Seedhi baat: lawn ki umar uske neeche ki mitti tay karti hai. Malbe aur rait par lagi ghaas pehle saal achhi lagti hai aur doosre saal kamzor ho jaati hai. Pehle malba nikaalein, mitti theek karein, paani ka nikaas banayein, phir ghaas lagayein."
+      },
+      {
+        "type": "h2",
+        "text": "Seedhi baat: the ground decides how long a lawn lasts"
+      },
+      {
+        "type": "p",
+        "text": "On most plots handed over after construction, the top layer is compacted sand, brick and mortar. Turf laid on that looks excellent for one season and thins out through the second, and no amount of feeding will fix it. The grass variety matters less than this. If your new lawn is already patchy in its second year, look under it before you buy anything."
+      },
+      {
+        "type": "p",
+        "text": "Today, 5 December, is World Soil Day, the FAO's annual day for soil. For anyone who has just finished building in Lahore, it's a good excuse to dig a few holes in the front yard before ordering turf."
+      },
+      {
+        "type": "h2",
+        "text": "What's under a new-build lawn"
+      },
+      {
+        "type": "p",
+        "text": "The ground left after a house is built is usually a mix of original soil, filling material and construction debris. A thin layer of good-looking topsoil can hide that mix without fixing it. Here's what to look for, and how to check it yourself."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Brick, mortar and compacted sand. Push a spade in: if it stops at a few centimetres or grates on brick, the turf will hit the same layer.",
+          "Compacted areas where materials were stored. The corner where bricks, sand or steel were stacked for months, or where trucks turned, can be compacted much harder than the rest of the yard, even when it looks the same on the surface.",
+          "Wet spots. Water that sits after rain points to compaction, poor drainage or a surface that slopes the wrong way. Photograph the yard after the next rain and mark where puddles stay. Our guide to garden drainage in Lahore explains how to follow the water.",
+          "Differences across the plot. Check more than one location. The front, the side strip and the back may each need different work, so mark them on a simple sketch."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A simple drainage test helps. Dig a hole about 30cm deep, fill it with water and time how long it takes to empty. If it takes more than four hours, the ground needs amending or a drainage solution before any lawn goes down."
+      },
+      {
+        "type": "h2",
+        "text": "Fixing it: strip, break up, rebuild, drain"
+      },
+      {
+        "type": "p",
+        "text": "The fix isn't complicated, but it has to happen in the right order, and almost all of it is invisible on handover day."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Strip out the rubble. Brick, mortar, cement bags and anything else the builders left go out, and leave the site. Agree in advance who removes it and whether that's in the price.",
+          "Break up the subsoil. Compacted ground underneath needs to be loosened so water and roots can move down through it. On a lawn we typically work the top 20–25cm.",
+          "Work in organic matter. Well-rotted compost or manure, at roughly a third by volume in our usual practice, opens up the structure and feeds the soil life that keeps it open. Lahore's heavier clay soils benefit from this as much as builder's sand does.",
+          "Set drainage falls away from the house. The finished surface should shed water away from the building, not towards the door. Check the levels against door thresholds, paths and boundary walls before anything is closed up.",
+          "Install irrigation and services before closing the ground. Sprinkler lines, lighting cables and any drainage pipes go in while the soil is open. Retrofitting them later means cutting through a finished lawn.",
+          "Level after amending, then firm. Added organic matter changes the finished height, so level last. Then firm the surface by treading or rolling before turfing, or the lawn will settle into dips.",
+          "Keep traffic off. Once an area is prepared, keep vehicles, stacked materials and the next contractor's wheelbarrows off it. Repeated traffic compacts the ground again."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Only then is it time to pick the grass. Our guide to which grass is best for a Lahore lawn matches varieties to sun hours, foot traffic and upkeep, and our lawn grass installation service covers turfing once the ground is ready. For bigger levelling, filling or drainage jobs, see landscape development."
+      },
+      {
+        "type": "p",
+        "text": "On timing: our Lahore calendar names March as the best month to lay turf and October–November as the second-best window. Winter is a good time to get the groundwork done so the turf can go down in March."
+      },
+      {
+        "type": "h2",
+        "text": "Already laid the turf? What to do with a lawn on fill"
+      },
+      {
+        "type": "p",
+        "text": "If your lawn looked perfect at handover and is now thin in patches, work out why before deciding anything. A lawn can thin out for several reasons, and the ground is only one of them."
+      },
+      {
+        "type": "p",
+        "text": "Start with the simple checks:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Shade. Almost every grass sold in Pakistan is a warm-season type that wants six or more hours of direct sun. If the thin patch sits in the shadow of a wall or a tree, the soil may not be the main problem.",
+          "Water. Watch the sprinklers run, or walk the hose route. Dry crescents between sprinkler heads, or a patch the hose never reaches, look a lot like a soil problem.",
+          "Mowing. A close cut or a blunt blade weakens grass on any soil.",
+          "The spade test. Push a spade in on a thin patch and on a healthy one. If the thin patch stops on brick or packed sand a few centimetres down and the healthy patch doesn't, you've found the cause."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If the problem is mild compaction, spring care can help: our lawn guide puts scarifying and aerating compacted areas in February and March, as growth resumes. Our lawn maintenance team checks compaction, shade, irrigation coverage, drainage and mowing height before recommending repair, reseeding or replacement."
+      },
+      {
+        "type": "p",
+        "text": "If the spade hits rubble, though, aeration and fertiliser won't change much. The honest fix is to lift the turf over the worst areas, correct the ground as described above, and relay. It costs more than another bag of fertiliser. Without it, new turf on the same patches tends to go the same way as the old."
+      },
+      {
+        "type": "h2",
+        "text": "Test before you feed"
+      },
+      {
+        "type": "p",
+        "text": "When a new lawn struggles, the reflex is to buy fertiliser. Check water and drainage first, and test the soil before adding anything."
+      },
+      {
+        "type": "p",
+        "text": "University of Minnesota Extension describes a soil test as a snapshot of your soil's current nutrient levels that helps you decide whether, and how much, compost, manure or fertiliser to apply. Its standard test reports texture, pH, organic matter, phosphorus and potassium. That's a US lab, so use it as a guide to what a test can tell you, not as a place to send samples."
+      },
+      {
+        "type": "p",
+        "text": "For local testing, the Punjab Agriculture Department runs soil and water testing laboratories, including the Soil and Water Testing Laboratory for Research in Lahore. Its page describes soil fertility and problem-soil work mainly for farmers, so call ahead and ask whether it takes a home garden sample and how to collect one."
+      },
+      {
+        "type": "p",
+        "text": "Locally appropriate testing and interpretation matter more than a fixed fertiliser recipe copied from another site. Our general guide to soil preparation before planting a new garden covers testing and amendments for beds and trees as well as lawns."
+      },
+      {
+        "type": "h2",
+        "text": "What the soil line in a quote should say"
+      },
+      {
+        "type": "p",
+        "text": "If two landscaping quotes for the same plot are far apart, the gap is usually in the soil line. The cheaper one is often planting straight into builder's fill, which shows up as a failing lawn one or two seasons later. Rebuilding a soil profile can cost more than the planting that goes on top of it, so it's the easiest line to leave out and the most expensive one to discover later."
+      },
+      {
+        "type": "p",
+        "text": "A complete soil line says:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The material: which soil or amendment, and where it comes from. Ask to see a sample before a large delivery arrives.",
+          "Depth and quantity: how deep the prepared layer will be, and how much material that takes for your measured area.",
+          "The preparation work: stripping, breaking up the subsoil, mixing in organic matter, levelling and firming.",
+          "Rubble removal: who takes the construction debris away, and whether it's included.",
+          "Drainage: what falls or drainage the quote includes, and where the water will go."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A line that just says \"good garden soil\" leaves too much open to interpretation. Our guide to what landscaping costs in Lahore explains the other lines a full quote should include and how to compare two quotes fairly."
+      },
+      {
+        "type": "h2",
+        "text": "Just finished building?"
+      },
+      {
+        "type": "p",
+        "text": "Just finished building? WhatsApp your plot size (marla or kanal) and 3 photos of the bare ground to +92 300 8450025."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Why is my new lawn thinning out after a year? Usually because it was laid on construction fill: compacted sand, brick and mortar. Turf on that looks excellent for a season and thins out through the second, and extra feeding won't fix it. Check the ground under the thin patches before buying fertiliser or new turf.",
+          "Can I lay turf over builder's sand or rubble? You can, but it won't last. Strip out the rubble, break up the subsoil, work in organic matter and set drainage falls away from the house first.",
+          "What should the soil line in a landscaping quote say? Which soil and from where, the depth and quantity, the preparation work, and who removes debris and whether that is included. A line that just says 'good garden soil' leaves too much open.",
+          "Do I need a soil test before planting a lawn? A soil test helps guide compost and fertiliser decisions instead of a fixed recipe from another site. University of Minnesota Extension describes it as a snapshot of current nutrient levels. Use locally appropriate testing and interpretation; the Punjab Agriculture Department runs soil and water testing laboratories, including one in Lahore."
+        ]
+      }
+    ]
+  },
+  // BRANDBOT:END new-lawn-soil-preparation-lahore
   // BRANDBOT:NEXT (new articles are added above this line)
 ];
 
