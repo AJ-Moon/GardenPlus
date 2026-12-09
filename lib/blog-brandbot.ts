@@ -812,8 +812,8 @@ const articles: Omit<Post, "readTime">[] = [
     "title": "Trees for Lahore Homes by Plot Size: 5 Marla, 10 Marla and 1 Kanal",
     "excerpt": "Which trees fit a 5-marla, 10-marla or 1-kanal home in Lahore, when to plant, conocarpus alternatives, and sapling vs semi-mature costs.",
     "category": "Plant Guide",
-    "image": "/services/design.jpg",
-    "imageAlt": "Trees for Lahore Homes by Plot Size: 5 Marla, 10 Marla and 1 Kanal",
+    "image": "/blog/trees-for-lahore-homes-by-plot-size.jpg",
+    "imageAlt": "Newly planted tree in a Lahore home lawn (AI illustration)",
     "date": "2026-12-09",
     "keywords": [
       "trees for home garden lahore",
