@@ -806,6 +806,270 @@ const articles: Omit<Post, "readTime">[] = [
     ]
   },
   // BRANDBOT:END new-lawn-soil-preparation-lahore
+  // BRANDBOT:BEGIN trees-for-lahore-homes-by-plot-size
+  {
+    "slug": "trees-for-lahore-homes-by-plot-size",
+    "title": "Trees for Lahore Homes by Plot Size: 5 Marla, 10 Marla and 1 Kanal",
+    "excerpt": "Which trees fit a 5-marla, 10-marla or 1-kanal home in Lahore, when to plant, conocarpus alternatives, and sapling vs semi-mature costs.",
+    "category": "Plant Guide",
+    "image": "/services/design.jpg",
+    "imageAlt": "Trees for Lahore Homes by Plot Size: 5 Marla, 10 Marla and 1 Kanal",
+    "date": "2026-12-09",
+    "keywords": [
+      "trees for home garden lahore",
+      "best time to plant trees in lahore",
+      "trees for small house pakistan",
+      "conocarpus alternative pakistan",
+      "tree for front of house lahore"
+    ],
+    "relatedServices": [
+      "soft-landscaping"
+    ],
+    "sources": [
+      {
+        "title": "Dawn: Gardening column on the winter planting season (Zahrah Nasir) (4 Nov 2018)",
+        "url": "https://www.dawn.com/news/1443442"
+      },
+      {
+        "title": "Dawn: A single species (Arif Hasan and Hamna Syed) (24 Mar 2026)",
+        "url": "https://www.dawn.com/news/1984783/a-single-species"
+      },
+      {
+        "title": "The Express Tribune: Non-native trees threaten local biodiversity (Asif Mehmood) (25 Mar 2026)",
+        "url": "https://tribune.com.pk/story/2599247/non-native-trees-threaten-local-biodiversity"
+      },
+      {
+        "title": "Iowa State University Extension and Outreach: Tree planting basics (last reviewed May 2026)",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/tree-planting-basics"
+      },
+      {
+        "title": "GardenPlus: A month-by-month gardening calendar for Lahore (GardenPlus's own guide) (19 Aug 2026)",
+        "url": "https://gardenplus.pk/blog/lahore-gardening-calendar-month-by-month"
+      },
+      {
+        "title": "GardenPlus: What landscaping costs in Lahore (GardenPlus's own guide) (re-read 2 Dec 2026)",
+        "url": "https://gardenplus.pk/landscaping-cost-lahore"
+      },
+      {
+        "title": "GardenPlus: Small garden design for Lahore homes (GardenPlus's own guide) (9 Sep 2026)",
+        "url": "https://gardenplus.pk/blog/small-garden-design-lahore-homes"
+      },
+      {
+        "title": "GardenPlus: Landscape BOQ: a quotation checklist (GardenPlus's own guide) (9 Sep 2026)",
+        "url": "https://gardenplus.pk/blog/landscape-boq-pakistan-quotation-checklist"
+      },
+      {
+        "title": "GardenPlus: Ten outdoor plants that thrive in Lahore (GardenPlus's own guide) (8 Jul 2026)",
+        "url": "https://gardenplus.pk/blog/outdoor-plants-for-lahore-homes"
+      }
+    ],
+    "content": [
+      {
+        "type": "quote",
+        "text": "Seedhi baat: darakht nursery mein us ke size se nahin, apne plot ke size se chunein. Khareedne se pehle poochein ke poora bara ho kar yeh kitna ooncha aur kitna chaura hoga. December se darakht lagane ka mausam shuru hota hai, is liye abhi jagah aur qisam tay kar lein."
+      },
+      {
+        "type": "h2",
+        "text": "The short answer: size the tree to the plot, not to the nursery"
+      },
+      {
+        "type": "p",
+        "text": "Before you buy a tree, ask the nursery one question: how tall and how wide will it be when it's fully grown? A sapling in a polythene bag fits anywhere. Ten years on, the same tree can be pressing on the boundary wall, pushing at the drive, or shading the only sunny patch of lawn you had. On most Lahore plots the right number of trees is smaller than people expect, and the right species is the one whose mature size fits the space you really have."
+      },
+      {
+        "type": "p",
+        "text": "The timing is good. Dawn's gardening columnist Zahrah Nasir wrote on 4 November 2018 that the winter planting season for shrubs, climbers and trees begins in December. Our month-by-month Lahore gardening calendar puts bare-root and semi-mature trees in January and February, the dormant window, and names the July–August monsoon as the best window of the year, because trees establish well in warm, wet soil. So use December to choose the species, mark the spots and order the stock."
+      },
+      {
+        "type": "p",
+        "text": "Our piece on whether plants clean Lahore's smog gave a short \"match the tree to the plot\" list, and our guide to landscaping cost by plot size covers the budget side. This article goes into where trees should go on each plot size, and how to buy and plant them."
+      },
+      {
+        "type": "h2",
+        "text": "First, measure the garden, not the marla"
+      },
+      {
+        "type": "p",
+        "text": "The marla or kanal figure describes the plot. Your garden is whatever is left once the covered area, the drive, parking and paths are taken out, and on the same plot size that can vary a lot. Our small garden design guide makes the same point: measure the actual planting area rather than working from the house's marla size."
+      },
+      {
+        "type": "p",
+        "text": "Then check every spot where you're thinking of putting a tree:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Walls and gate. How far is the spot from the house wall, the boundary wall and the gate? A canopy that will one day rest on the wall is a pruning job every year.",
+          "What runs underneath. Mark water and sewer lines, drains, inspection covers and the gas line. Keep trees well clear of walls, drains and overhead cables.",
+          "What's overhead. Electricity and cable lines, a balcony, the roof overhang.",
+          "Where the shade will land. Shade over the drive, a west-facing wall or the sitting area in June is welcome. Shade over the lawn is not: almost every grass sold in Pakistan is a warm-season type that wants six or more hours of direct sun, as our guide to the best grass for a Lahore lawn explains.",
+          "The neighbours. Leaves and branches crossing into the next drive or onto their roof cause arguments later."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Write down the space you have at each spot. That's the number the nursery's mature-size answer has to fit."
+      },
+      {
+        "type": "h2",
+        "text": "5 marla: one small tree, or climbers"
+      },
+      {
+        "type": "p",
+        "text": "On a 5-marla house the garden is usually a front strip, a porch, a few planters and perhaps a small back courtyard. A tree there is a big commitment, so most of the green has to come from somewhere else."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Climbers carry the most. A climber on the boundary wall or over the gate gives height and screening without taking ground. Bougainvillea, from our list of outdoor plants that thrive in Lahore, covers a wall or pergola faster than almost anything else and flowers hardest when slightly under-watered.",
+          "Large pots hold the rest. A citrus tree in a big container stays roughly the size you keep it and can move if it doesn't work. Avoid putting large containers over drains or inspection covers.",
+          "If you do plant one tree, choose a small one for its mature size. Frangipani (plumeria), also on our list, keeps a sculptural shape even when bare in winter and is very drought tolerant once established. Ask the nursery how wide it will grow and compare that with your measurement."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "What to avoid on a 5-marla front: any fast, large tree planted in the narrow strip between the wall and the drive. That includes conocarpus, for the reasons further down."
+      },
+      {
+        "type": "h2",
+        "text": "10 marla: one feature tree where the eye lands"
+      },
+      {
+        "type": "p",
+        "text": "A 10-marla house usually has a front lawn plus a side or back strip. Here you have room for one proper tree, so choose its spot first and plan the rest of the garden around it."
+      },
+      {
+        "type": "p",
+        "text": "Put it where the eye lands, usually in view of the gate or the main window, and use smaller stock everywhere else. Position it so its mature canopy shades the drive or the sitting area in summer and leaves most of the lawn in sun. If you want flowers, two of the trees named in Karachi's replacement plans are good feature candidates: amaltas and kachnar (more on those plans below)."
+      },
+      {
+        "type": "p",
+        "text": "Bottlebrush is another tree often planted in this spot. It is non-native: The Express Tribune names it among the widely planted foreign species in Pakistani cities (25 March 2026). If you would rather plant native, the list in the conocarpus section below is a better starting point. Whatever you choose, confirm the mature size with the nursery before you buy."
+      },
+      {
+        "type": "h2",
+        "text": "1 kanal and above: shade trees on the boundary"
+      },
+      {
+        "type": "p",
+        "text": "A kanal plot has room for one or two larger shade trees, usually along the boundary. Place them for where you want shade in June: over the drive, against a west-facing wall, or beside the sitting area. Neem, which our outdoor plants guide describes as fast-growing native shade, is a common choice."
+      },
+      {
+        "type": "p",
+        "text": "Big trees need distance. Ask for the mature spread and how the roots behave before you plant anywhere near the house, the boundary wall, the water and sewer lines or the soakage pit. Don't plant a large tree on top of the line that carries your drainage away."
+      },
+      {
+        "type": "p",
+        "text": "On bigger plots, trees go in first. Our plot-size cost guide recommends putting services, levels, irrigation and trees in at the start, because they disrupt the garden if added later and trees take longest to mature. Lawns, beds and detail areas can follow as the budget allows."
+      },
+      {
+        "type": "p",
+        "text": "Plan the watering too. A new tree needs regular, deep water at its roots for its first months. Iowa State University Extension notes that multiple waterings a week may be necessary in the first few months after planting (last reviewed May 2026). On a big plot, a drip line to each tree is easier to keep regular than hand watering; our guide to drip or sprinkler irrigation explains which suits which part of the garden."
+      },
+      {
+        "type": "h2",
+        "text": "Conocarpus and the native alternatives"
+      },
+      {
+        "type": "p",
+        "text": "Conocarpus is one of the most widely planted foreign trees in Pakistani cities. In a signed column in Dawn on 24 March 2026, architect Arif Hasan and researcher Hamna Syed write that Karachi introduced it in 2008 to increase the city's green cover quickly. They note two problems: one species dominating the city's planting, and large root systems that can damage underground infrastructure such as water pipelines. In 2020, they write, the Sindh government said there would be no new conocarpus plantations."
+      },
+      {
+        "type": "p",
+        "text": "In Lahore, The Express Tribune reported on 25 March 2026 that the Lahore City Biodiversity Action Plan lists conocarpus among non-native and invasive species that can threaten native vegetation. A Parks and Horticulture Authority spokesperson told the paper there is no legal ban on planting non-native species, though the authority gives native plants priority in its own planting drives. So planting conocarpus at home isn't banned in Lahore. On a small plot with pipes under the drive, the roots alone are reason to choose something else."
+      },
+      {
+        "type": "p",
+        "text": "What to plant instead? The official replacement plans in Karachi called for a wider variety of native and flowering species, and the Dawn column names four: neem, amaltas, gulmohar and kachnar. Neem suits shade on a larger plot; amaltas, gulmohar and kachnar are grown for their flowers."
+      },
+      {
+        "type": "p",
+        "text": "None of these is automatically right for every plot. Check each one's mature height and spread with the nursery and hold it against your measurement, the way you would for any other tree."
+      },
+      {
+        "type": "h2",
+        "text": "Small sapling or semi-mature tree?"
+      },
+      {
+        "type": "p",
+        "text": "This is where the budget moves most. As our guide to what landscaping costs in Lahore puts it, the same planting plan can be delivered at very different prices depending on stock size. Small stock establishes better and costs far less, semi-mature trees give an immediate result at a significant premium, and most sensible budgets mix the two: larger specimens where the eye lands and smaller stock everywhere else."
+      },
+      {
+        "type": "p",
+        "text": "On a 10-marla front, that usually means one larger feature tree and saplings or young shrubs for the rest. On a kanal, it might mean semi-mature trees on the boundary you look at most, and smaller stock along the back. Bare-root and semi-mature trees go in during January and February on our calendar."
+      },
+      {
+        "type": "h2",
+        "text": "Planting it so it lasts"
+      },
+      {
+        "type": "p",
+        "text": "Iowa State University Extension's tree planting basics (last reviewed May 2026) make a good checklist for the day the tree goes in:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Dig wide, not deep. Make the hole two to three times the width of the root ball, and no deeper than the root ball is tall.",
+          "Find the trunk flare. The point where the trunk widens into the roots should sit level with, or slightly above, the surrounding ground. Nursery stock often has extra soil on top, so you may need to scrape some off to find it.",
+          "Backfill with the soil you dug out. The extension advises against amending the backfill; it says amendments have not proven beneficial for tree establishment.",
+          "Mulch, but keep it off the trunk. Spread 2–4 inches (about 5–10cm) of mulch, kept at least 6 inches (about 15cm) away from the trunk.",
+          "Stake only if you need to. Staking is unnecessary for most newly planted trees; bare-root, top-heavy or windy-site trees may need support, and stakes can usually come off after one growing season.",
+          "Water at the roots, often, in the first months."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "That guidance comes from a US extension service, so treat it as general method. Lahore's soils differ from plot to plot, and on a construction site with rubble under the surface the ground may need work before any planting."
+      },
+      {
+        "type": "h2",
+        "text": "What the tree line in your quote should say"
+      },
+      {
+        "type": "p",
+        "text": "If trees are part of a landscaping quote, the line should say exactly what you're getting. Our landscape BOQ checklist lists the minimum for planting: species, quantity, supplied size, and whether transport and planting are included. For trees, also ask:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The supplied size in a form you can check on delivery day, so a \"semi-mature\" tree is the size you agreed.",
+          "Who waters during establishment, and for how long.",
+          "Whether staking and mulch are included.",
+          "The expected mature size of each species, so you can check it against your measurements before anything is planted."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Two quotes that look far apart are often different on stock size alone. Line them up item by item before comparing totals."
+      },
+      {
+        "type": "p",
+        "text": "If you already have trees that need shaping, lifting or removing, see our tree pruning and tree care in Lahore service. For new trees, shrubs and climbers, our soft landscaping team selects species and sizes for the spot, prepares the soil, plants and sets an aftercare schedule."
+      },
+      {
+        "type": "h2",
+        "text": "Send us your spots"
+      },
+      {
+        "type": "p",
+        "text": "Planting trees this winter? WhatsApp your plot size and photos of the spots to +92 300 8450025."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "When should I plant trees in Lahore? Dawn's gardening column (4 November 2018) says the winter planting season for shrubs, climbers and trees begins in December. GardenPlus's Lahore calendar puts bare-root and semi-mature trees in January and February, and names the July–August monsoon as the best window of the year, when trees establish in warm, wet soil. December is a good month to choose species, mark the spots and order stock.",
+          "Which tree suits a 5-marla house? Usually one small tree at most, or climbers and large pots instead. Measure the garden you actually have, ask the nursery for the tree's mature size, and keep it well clear of walls, drains and overhead cables.",
+          "What can I plant instead of conocarpus? Karachi's replacement plans suggested native and flowering trees such as neem, amaltas, gulmohar and kachnar (Dawn, 24 March 2026). Check each one's mature size against your plot before buying.",
+          "Should I buy a small sapling or a big tree? Small stock establishes better and costs far less; semi-mature trees give an instant result at a significant premium. Most sensible budgets mix the two: a larger tree where the eye lands, smaller stock everywhere else."
+        ]
+      }
+    ]
+  },
+  // BRANDBOT:END trees-for-lahore-homes-by-plot-size
   // BRANDBOT:NEXT (new articles are added above this line)
 ];
 
