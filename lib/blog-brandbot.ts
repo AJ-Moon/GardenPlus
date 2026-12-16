@@ -1283,6 +1283,196 @@ const articles: Omit<Post, "readTime">[] = [
     ]
   },
   // BRANDBOT:END rooftop-garden-waterproofing-checklist-lahore
+  // BRANDBOT:BEGIN winter-lawn-care-lahore
+  {
+    "slug": "winter-lawn-care-lahore",
+    "title": "Winter Lawn Care in Lahore: What to Do from December to February",
+    "excerpt": "Brown lawn in winter? What's normal, how much to water, what not to do, and when to restart in March. A straight-talking winter lawn guide for Lahore.",
+    "category": "Lawn Care",
+    "image": "/services/design.jpg",
+    "imageAlt": "Winter Lawn Care in Lahore: What to Do from December to February",
+    "date": "2026-12-16",
+    "keywords": [
+      "winter lawn care lahore",
+      "lawn turning brown in winter pakistan",
+      "bermuda grass winter dormancy",
+      "how often to water lawn in winter",
+      "lawn care december pakistan"
+    ],
+    "relatedServices": [
+      "landscape-maintenance"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Climate of Lahore (climate table: 1991–2020 normals as cited via NOAA) (read 9 Dec 2026)",
+        "url": "https://en.wikipedia.org/wiki/Climate_of_Lahore"
+      },
+      {
+        "title": "GardenPlus: Which grass is best for a Lahore lawn (GardenPlus's own guide) (26 Aug 2026)",
+        "url": "https://gardenplus.pk/blog/best-grass-for-lawns-in-lahore"
+      },
+      {
+        "title": "GardenPlus: Designing a lawn that stays green all year (GardenPlus's own guide) (22 Jul 2026)",
+        "url": "https://gardenplus.pk/blog/designing-a-lawn-that-stays-green-all-year"
+      },
+      {
+        "title": "GardenPlus: A month-by-month gardening calendar for Lahore (GardenPlus's own guide) (19 Aug 2026)",
+        "url": "https://gardenplus.pk/blog/lahore-gardening-calendar-month-by-month"
+      },
+      {
+        "title": "GardenPlus: Soil preparation for a new garden in Pakistan (GardenPlus's own guide) (9 Sep 2026)",
+        "url": "https://gardenplus.pk/blog/soil-preparation-new-garden-pakistan"
+      },
+      {
+        "title": "GardenPlus: Drip or sprinkler irrigation for a garden in Pakistan? (GardenPlus's own guide) (9 Sep 2026)",
+        "url": "https://gardenplus.pk/blog/drip-vs-sprinkler-irrigation-pakistan-gardens"
+      },
+      {
+        "title": "GardenPlus: Lawn care and maintenance in Lahore (GardenPlus service page) (re-read 9 Dec 2026)",
+        "url": "https://gardenplus.pk/services/lawn-maintenance-lahore"
+      }
+    ],
+    "content": [
+      {
+        "type": "quote",
+        "text": "Sardiyon mein lawn aaraam karta hai, marta nahin. Patte saaf karein, paani kam karein aur abhi nayi ghaas na lagwayein. Faisla March mein karein, jab ghaas dobara hari hone lagti hai."
+      },
+      {
+        "type": "h2",
+        "text": "Winter is a holding season for a Lahore lawn"
+      },
+      {
+        "type": "p",
+        "text": "Lawn gone pale, patchy or straw-coloured this December? Keep it clear, water less, don't re-turf, and judge it in March. Most of what you're looking at is the season. The useful work in winter is keeping small problems small and noting which patches need attention once growth restarts."
+      },
+      {
+        "type": "p",
+        "text": "Lahore's winter days are mild and its nights are cold. On the 1991–2020 climate normals, the average December high is 21.4°C and the low 8.8°C; January averages 18.4°C and 7.6°C, and is known for dense fog (Climate of Lahore, normals as cited via NOAA, read 9 December 2026). Grass grows slowly in those conditions, and our month-by-month Lahore gardening calendar treats December as the month to tidy and plan."
+      },
+      {
+        "type": "p",
+        "text": "For most lawns, winter care comes down to four jobs:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Clear fallen leaves off the lawn while the trees are dropping them.",
+          "Cut the watering right back (details below).",
+          "Mow less often as growth slows.",
+          "Sketch the garden and mark every thin or bare patch, so you know where to look in March."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why lawns turn brown in winter"
+      },
+      {
+        "type": "p",
+        "text": "Start with the grass you have. Almost every grass sold in Pakistan is a warm-season type, and our guide to designing a lawn that stays green all year explains that warm-season grasses go semi-dormant in the cool months rather than dying back. Bermuda types show it most. Our guide to which grass is best for a Lahore lawn says a Bermuda lawn goes straw-coloured through the cold months and greens up again in spring. If that's your grass and the colour change is even across the sunny parts of the lawn, nothing has gone wrong."
+      },
+      {
+        "type": "p",
+        "text": "Two other causes look similar, and each has a different fix:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Leaves left lying. The calendar's December job is to clear fallen leaves off the lawn so it doesn't yellow underneath. A yellow patch the shape of a leaf pile, under a tree, is usually this.",
+          "Shade and compaction. Our grass guide puts it bluntly: \"More lawns in Lahore fail from shade and compaction than from choosing the wrong variety.\" The sun sits lower in winter and shadows reach further, so thin grass under trees, beside walls and along the route everyone walks shows up clearly now. Where a spot gets under three hours of sun, the guide's advice is to stop trying to grow grass there and use shade planting, ground cover, paving or artificial turf."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Even browning across a sunny Bermuda lawn is the season. Patchy thinning in shade or on hard ground will still be there in spring, so that is what to mark."
+      },
+      {
+        "type": "h2",
+        "text": "Watering in winter"
+      },
+      {
+        "type": "p",
+        "text": "Our lawn guide's rule holds all year: water heavily but infrequently. Wet the soil to 15–20cm, then leave it until the surface has properly dried. In peak summer that might be every second or third day; in winter, the guide says, it may be once a fortnight. Water early in the morning, because evening watering leaves the grass damp overnight and invites fungal disease."
+      },
+      {
+        "type": "p",
+        "text": "Our calendar notes that most Lahore gardens are heavily over-watered in autumn out of habit, as the timer or the mali's routine stays on its summer setting after evaporation drops. The lawn still needs some water in winter, just far less of it. This month:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Reset the timer for winter. If you have an automatic system, cut the frequency, then look again after a fortnight.",
+          "Check the garden, not just the display. Our guide to drip or sprinkler irrigation says an automatic controller still needs review, and that you should check the garden rather than rely only on a timer display. If the surface is still damp when the next cycle is due, skip it.",
+          "Look for water where it shouldn't be. Water standing on the paving, pooling in low spots, or a soft patch that stays wet for days means the lawn is getting more than it can use, or the ground isn't draining. If the pooling keeps happening, try the drainage test from our lawn guide: dig a 30cm hole, fill it with water and time it. If it takes more than four hours to empty, the ground needs amending or drainage."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What not to do in winter"
+      },
+      {
+        "type": "p",
+        "text": "Don't dig up or re-turf a resting lawn. Our calendar names March as the best month of the year to lay turf, because there's warmth for rooting without summer water demand, and October–November as the second-best window. Turf laid in December goes into cold ground just as growth has slowed. A Bermuda lawn that looks dead in December is usually resting, so wait and see what greens up."
+      },
+      {
+        "type": "p",
+        "text": "Don't feed out of habit. Our soil preparation guide says: \"Do not treat every struggling plant as a reason to add more fertiliser. Check the planting position, water supply and drainage first.\" Our lawn guide times the spring feed for when growth resumes, and it warns that sun-loving grass under a tree canopy thins out no matter how much you feed it."
+      },
+      {
+        "type": "p",
+        "text": "Keep weight off soft or frosted ground. The winter list in our lawn guide includes avoiding heavy traffic on frosted grass, so on the coldest mornings stay off it until it thaws. Bricks, sand, stacked chairs and parked cars left on a soft lawn compact the soil and can kill the grass underneath. If you're hosting a function at home this season, our wedding lawn checklist covers protecting the lawn through setup and teardown."
+      },
+      {
+        "type": "h2",
+        "text": "March: the restart"
+      },
+      {
+        "type": "p",
+        "text": "March is when the lawn comes back into play. The calendar's March entry is to feed the lawn for the first time, scarify out the winter thatch and aerate if the soil is compacted. Our lawn guide lists the same three jobs for spring (February–March), with the feed timed for when growth resumes."
+      },
+      {
+        "type": "p",
+        "text": "Mowing picks up again too, so get the blade sharpened before the first proper cut. Our lawn guide explains that a dull mower tears rather than cuts, leaving ragged tips that brown off, which can make a healthy lawn look dull and yellowish within a day of mowing. That is a spring and summer problem, not the reason a lawn is straw-coloured in December."
+      },
+      {
+        "type": "p",
+        "text": "March is also when to judge the winter. Give the lawn a few weeks of warmth after the first feed, and a Bermuda lawn that was straw-coloured should start greening up. Compare what stays thin with the patches you marked in December, and check them for the causes above (shade, compaction, drainage, standing water) before deciding between a repair and a redo."
+      },
+      {
+        "type": "p",
+        "text": "If it does need a redo, March is the best month to lay turf, so plan it now. Before you order grass, count your sun hours: the grass guide matches each variety to its light, its use and whether winter colour matters to you. If the old lawn was laid on construction fill, fix the ground first. Our article on soil before turf for a new lawn explains what to strip out, how to test, and what the soil line in a quote should say."
+      },
+      {
+        "type": "h2",
+        "text": "If you'd rather hand the lawn over"
+      },
+      {
+        "type": "p",
+        "text": "Our lawn care and maintenance in Lahore service follows the seasons, with slower schedules in winter depending on the grass and how the lawn is used. Visits cover mowing, edging and cleanup, seasonal feeding, weed control and sprinkler coverage checks. For a patchy lawn, we check soil compaction, shade, irrigation coverage, drainage and mowing height before recommending repair, reseeding or replacement."
+      },
+      {
+        "type": "h2",
+        "text": "Send us your lawn"
+      },
+      {
+        "type": "p",
+        "text": "Not sure if your lawn is resting or failing? Send a photo of it and your city: WhatsApp +92 300 8450025"
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Why is my lawn brown in winter? If it's a Bermuda-type grass, it's normal: these go straw-coloured through the cold months and green up in spring. Patchy thinning in shade or on hard ground is a different problem.",
+          "How often should I water my lawn in winter? Less often than in autumn, because evaporation drops. Adjust the timer for winter and check the lawn itself for pooling rather than relying on the controller.",
+          "Should I re-turf in winter? Usually not. GardenPlus's calendar names March as the best month to lay turf, with October-November second-best, and a lawn that is only straw-coloured is resting, not dead.",
+          "When should I feed the lawn again? In March, when GardenPlus's calendar puts the first feed of the year, along with scarifying out winter thatch and aerating compacted soil."
+        ]
+      }
+    ]
+  },
+  // BRANDBOT:END winter-lawn-care-lahore
   // BRANDBOT:NEXT (new articles are added above this line)
 ];
 
