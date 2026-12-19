@@ -1473,6 +1473,214 @@ const articles: Omit<Post, "readTime">[] = [
     ]
   },
   // BRANDBOT:END winter-lawn-care-lahore
+  // BRANDBOT:BEGIN irrigation-system-cost-drivers-pakistan
+  {
+    "slug": "irrigation-system-cost-drivers-pakistan",
+    "title": "What Decides the Cost of a Drip or Sprinkler System in Pakistan",
+    "excerpt": "No per-marla rates: what actually decides the price of a drip or sprinkler system in Pakistan, mains vs borewell, and how to read an irrigation quote.",
+    "category": "Irrigation",
+    "image": "/services/design.jpg",
+    "imageAlt": "What Decides the Cost of a Drip or Sprinkler System in Pakistan",
+    "date": "2026-12-19",
+    "keywords": [
+      "drip irrigation system cost pakistan",
+      "sprinkler system price lahore",
+      "irrigation system cost pakistan",
+      "automatic irrigation for home garden",
+      "drip irrigation lahore"
+    ],
+    "relatedServices": [
+      "irrigation-systems"
+    ],
+    "sources": [
+      {
+        "title": "GardenPlus: What landscaping costs in Lahore (GardenPlus's own guide; no prices on the page) (re-read 9 Dec 2026)",
+        "url": "https://gardenplus.pk/landscaping-cost-lahore"
+      },
+      {
+        "title": "GardenPlus: Drip or sprinkler irrigation for a garden in Pakistan? (GardenPlus's own guide) (9 Sep 2026)",
+        "url": "https://gardenplus.pk/blog/drip-vs-sprinkler-irrigation-pakistan-gardens"
+      },
+      {
+        "title": "GardenPlus: Smart irrigation: cutting water use without losing greenery (GardenPlus's own guide) (19 Jun 2026)",
+        "url": "https://gardenplus.pk/blog/smart-irrigation-save-water"
+      },
+      {
+        "title": "GardenPlus: Landscaping a 5-marla, 10-marla or 1-kanal home: what drives the cost (GardenPlus's own guide) (re-read 9 Dec 2026)",
+        "url": "https://gardenplus.pk/blog/landscaping-cost-by-plot-size-marla-kanal"
+      },
+      {
+        "title": "GardenPlus: Landscape BOQ in Pakistan: how to compare quotations (GardenPlus's own guide) (9 Sep 2026)",
+        "url": "https://gardenplus.pk/blog/landscape-boq-pakistan-quotation-checklist"
+      },
+      {
+        "title": "GardenPlus: Garden hose pipes and watering accessories in Lahore (GardenPlus service page) (re-read 9 Dec 2026)",
+        "url": "https://gardenplus.pk/services/garden-hose-pipes-watering-lahore"
+      },
+      {
+        "title": "GardenPlus: Irrigation systems for gardens and landscapes (GardenPlus service page) (re-read 9 Dec 2026)",
+        "url": "https://gardenplus.pk/services/irrigation-systems-pakistan"
+      },
+      {
+        "title": "GardenPlus: A month-by-month gardening calendar for Lahore (GardenPlus's own guide) (19 Aug 2026)",
+        "url": "https://gardenplus.pk/blog/lahore-gardening-calendar-month-by-month"
+      },
+      {
+        "title": "US EPA WaterSense: Microirrigation (last updated 6 Mar 2026)",
+        "url": "https://www.epa.gov/watersense/microirrigation"
+      }
+    ],
+    "content": [
+      {
+        "type": "quote",
+        "text": "Drip ya sprinkler system ka koi per-marla rate nahin hota. Qeemat zones ki tadaad, pump aur pressure, khudaai aur controller se banti hai. Quote mein zone drawing aur saaman ki poori tafseel maangein, sirf aik lump sum nahin."
+      },
+      {
+        "type": "h2",
+        "text": "There is no per-marla rate: what an irrigation price is made of"
+      },
+      {
+        "type": "p",
+        "text": "The price of a drip or sprinkler system depends on the garden's layout and its water supply, not on the plot size alone. Our guide to what landscaping costs in Lahore names three drivers: the number of zones, the pump or pressure situation, and how much trenching is needed. The controller and filtration you choose add a fourth. That's why we don't publish a rate per marla, and why a figure given over the phone, before anyone has seen the plot and the water source, is a guess."
+      },
+      {
+        "type": "p",
+        "text": "The same guide makes the point for whole gardens: \"Two gardens of identical size can differ several times over in price\", and irrigation scope is one of the things it names as driving that gap, along with site condition, hardscape and plant sizes."
+      },
+      {
+        "type": "p",
+        "text": "The cheapest option is the one most homes already have: a hose point and a hand-watering routine. In the cost guide's words, it \"costs nothing up front and costs you the garden later\". A hose still makes sense for pots, a balcony or a short front strip, and our page on garden hose pipes and watering accessories covers which size and length to buy. On larger lawns, rooftops and gardens full of planters, that page points out, hand-watering is often the most expensive option once a gardener's time is counted. If watering takes an hour a day, it's worth pricing an automatic system."
+      },
+      {
+        "type": "h2",
+        "text": "The four things that set the price"
+      },
+      {
+        "type": "p",
+        "text": "The number of zones comes first. A zone is the part of the garden one valve waters at a time, and zones are split by what the plants need. Our smart irrigation guide says lawn, shrub beds, containers and mature trees have different needs and should never run on the same valve. Each extra zone means another valve, another run of pipe from the mainline and another connection to the controller. So a garden with a lawn, flower beds, pots and a few trees needs more zones than a plain lawn of the same area, and costs more to irrigate properly. Cutting zones to save money usually means watering two kinds of planting on one schedule, which is the problem a zoned system exists to solve."
+      },
+      {
+        "type": "p",
+        "text": "Second, the pump and the pressure. Flow and pressure decide how much of the garden can be watered at once, so a weak supply shapes the zoning and may call for a pump. Our guide to drip or sprinkler irrigation asks you to tell the designer whether the water comes from a tank, a pump or another supply, and when it is available. It also says pump selection, pipe sizing and electrical accessories have to be coordinated, because parts chosen separately can end up unable to work together."
+      },
+      {
+        "type": "p",
+        "text": "Third, trenching. The mainline and the pipes to each zone usually run underground, so the layout and the distances decide how much digging there is. What is already on the ground matters even more. Our cost guide says adding irrigation to a finished garden \"means cutting through paving and lawn that already exist. It is still worth doing, but it costs more than laying the same services on an empty plot.\""
+      },
+      {
+        "type": "p",
+        "text": "Fourth, the controller and filtration. A system can run on manual valves, a simple tap timer, or a controller that switches each zone on its own schedule; the cost guide frames the choice as manual, semi-automatic or fully zoned, and each step up is a bigger line item. Filtration matters most for drip. The drip guide advises discussing water quality and filtration with the designer, particularly where emitters and their small passages are involved."
+      },
+      {
+        "type": "h2",
+        "text": "Mains or borewell"
+      },
+      {
+        "type": "p",
+        "text": "The water source changes the design before it changes the price. As our cost guide puts it: \"Mains-fed city plots are straightforward. A borewell site needs pump capacity, mainline sizing and zoning designed around available flow.\" It calls that \"engineering work before it is gardening work\", and notes that the flow sets the ceiling on how much irrigated garden the site can carry."
+      },
+      {
+        "type": "p",
+        "text": "Whatever the source, test it under real use. The drip guide says to have usable flow and pressure assessed under operating conditions, because an outlet that seems strong with nothing else running can behave differently when another part of the property is drawing water."
+      },
+      {
+        "type": "h2",
+        "text": "Drip, sprinkler or both"
+      },
+      {
+        "type": "p",
+        "text": "Which method suits which part of the garden is covered in our guide to drip or sprinkler irrigation for a garden in Pakistan. In short, drip delivers water close to the roots through emitters or dripline and suits planted beds and shrubs, while sprinklers spread water over a wider surface and are commonly used for lawns. A system can use both, on separate valves and schedules."
+      },
+      {
+        "type": "p",
+        "text": "The US EPA's WaterSense programme describes microirrigation (drip and similar systems) as low-pressure, slow delivery to the root zone, which can reduce runoff and evaporation (EPA WaterSense, last updated 6 March 2026). Any saving depends on the installation: layout, scheduling, maintenance and the system being replaced all change the result, so nobody can promise you a figure in advance."
+      },
+      {
+        "type": "p",
+        "text": "For the cost, the mix matters because each type needs its own zones. A lawn on sprinklers plus beds and pots on drip means at least two kinds of zone, each with its own equipment and schedule."
+      },
+      {
+        "type": "h2",
+        "text": "Install it before the lawn and paving go in"
+      },
+      {
+        "type": "p",
+        "text": "Irrigation costs least when it goes in before anything is built on top of it. For larger plots, our plot-size cost guide puts services, levels, irrigation infrastructure and trees first, because they are disruptive to add later. If you are planning a new lawn or a garden redo for spring, put the pipes and valve boxes in before the turf and paving, and keep a copy of the zone plan with the house papers. The drip guide makes the same point about records: a later contractor who doesn't know where the pipes run can cut straight through one."
+      },
+      {
+        "type": "h2",
+        "text": "Reading an irrigation quote"
+      },
+      {
+        "type": "p",
+        "text": "Our drip guide lists what a complete irrigation proposal should show:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "a zone drawing showing which beds or lawn areas each valve serves;",
+          "the specified pipes, heads or emitters, filtration and control equipment;",
+          "accessible valve locations, with provision for flushing and maintenance;",
+          "a proposed operating schedule that can be adjusted as conditions change;",
+          "installation, testing, and a demonstration for the person who will operate it."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our landscape BOQ and quotation checklist adds that irrigation should list pipes, valves, controls, pumps and installation work as separate lines."
+      },
+      {
+        "type": "p",
+        "text": "Be wary of irrigation shown as a single lump sum. The cost guide's advice is to \"ask for the number of zones and whether a controller is included\", because \"irrigation is the easiest scope to quietly reduce while keeping the headline price attractive.\" Two quotes with the same total can describe very different systems: one zoned to the planting with a controller, the other with fewer zones and manual valves."
+      },
+      {
+        "type": "p",
+        "text": "At handover, ask the installer to run every zone while you watch. The drip guide says to look for water landing on paving, uneven coverage and visible leaks, and to keep the zone plan and equipment details with the property records."
+      },
+      {
+        "type": "h2",
+        "text": "Already have a system?"
+      },
+      {
+        "type": "p",
+        "text": "A system that's already in the ground may need a service and a few fixes more than a new design. Our Lahore gardening calendar makes April the month to service irrigation properly: check every emitter, flush the lines and reset the controller, because, in the calendar's words, April is when we find the faults that would otherwise kill a garden in May. In winter the job is the opposite one. The calendar notes that most Lahore gardens are heavily over-watered in autumn out of habit, so turn the frequency down as evaporation drops, and check the garden itself rather than trusting the timer display."
+      },
+      {
+        "type": "p",
+        "text": "If a zone has dry patches, weak sprinklers or drippers that have stopped, get it inspected before you price a replacement. The inspection tells you whether a repair is enough."
+      },
+      {
+        "type": "h2",
+        "text": "How we approach it"
+      },
+      {
+        "type": "p",
+        "text": "Our drip and sprinkler irrigation systems in Pakistan service starts with the garden itself: we map the plant types and their water demand, check the pressure, water source and coverage, and separate lawn, bed, tree and pot zones. Then we install the lines, valves, heads and controls, test the coverage and set a seasonal schedule. We also inspect existing systems for dry patches, leaks, low pressure, clogged emitters and misaligned sprinkler heads before recommending repairs. We're based in Lahore and take on suitable projects in other cities."
+      },
+      {
+        "type": "h2",
+        "text": "Send us your plot"
+      },
+      {
+        "type": "p",
+        "text": "Getting irrigation quoted? Send your plot size and whether the water is mains, tank or borewell: WhatsApp +92 300 8450025"
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "What decides the price of an irrigation system? Mainly the number of zones, the pump or pressure situation, how much trenching is needed, and the controller and filtration specified.",
+          "Is drip or sprinkler better for my garden? Often both. One system can run drip for beds and shrubs and sprinklers for the lawn, on separate valves and schedules.",
+          "Does a borewell change the irrigation design? Yes. A borewell site needs pump capacity, mainline sizing and zoning designed around the flow available, which sets how much irrigated landscape it can carry.",
+          "What should an irrigation quote include? A zone drawing, the specified pipes, emitters, filters and controller, accessible valves, an operating schedule, and testing with a demonstration at handover."
+        ]
+      }
+    ]
+  },
+  // BRANDBOT:END irrigation-system-cost-drivers-pakistan
   // BRANDBOT:NEXT (new articles are added above this line)
 ];
 
