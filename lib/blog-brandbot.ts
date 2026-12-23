@@ -1681,6 +1681,212 @@ const articles: Omit<Post, "readTime">[] = [
     ]
   },
   // BRANDBOT:END irrigation-system-cost-drivers-pakistan
+  // BRANDBOT:BEGIN winter-pruning-lahore
+  {
+    "slug": "winter-pruning-lahore",
+    "title": "Winter Pruning in Lahore: What to Cut in January and February, and What to Leave",
+    "excerpt": "January and February are Lahore's pruning window for bare trees and fruit trees. What to cut now, what to leave, and what to agree with your mali first.",
+    "category": "Plant Guide",
+    "image": "/services/design.jpg",
+    "imageAlt": "Winter Pruning in Lahore: What to Cut in January and February, and What to Leave",
+    "date": "2026-12-23",
+    "keywords": [
+      "winter pruning lahore",
+      "tree pruning lahore",
+      "when to prune fruit trees lahore",
+      "when to prune roses in lahore",
+      "tree trimming service lahore"
+    ],
+    "sources": [
+      {
+        "title": "GardenPlus: A month-by-month gardening calendar for Lahore (GardenPlus's own guide) (19 Aug 2026)",
+        "url": "https://gardenplus.pk/blog/lahore-gardening-calendar-month-by-month"
+      },
+      {
+        "title": "GardenPlus: Tree service in Lahore: pruning, trimming and removal (GardenPlus service page) (re-read 16 Dec 2026)",
+        "url": "https://gardenplus.pk/services/tree-pruning-lahore"
+      },
+      {
+        "title": "International Society of Arboriculture (TreesAreGood.org): Pruning Trees (read 16 Dec 2026)",
+        "url": "https://www.treesaregood.org/treeowner/pruningyourtrees"
+      },
+      {
+        "title": "GardenPlus: Rose plants in Lahore: planting, pruning and care (GardenPlus plant page) (re-read 16 Dec 2026)",
+        "url": "https://gardenplus.pk/plants/flowering-plants/rose"
+      },
+      {
+        "title": "Dawn: Gardening: Roses by any other name (Zahrah Nasir) (24 Jan 2021)",
+        "url": "https://www.dawn.com/news/1602829"
+      },
+      {
+        "title": "Dawn: Nature talk: Rose lore (29 May 2011)",
+        "url": "https://www.dawn.com/news/632590"
+      },
+      {
+        "title": "Dawn: Nature talk: Rose lore III (26 Jun 2011)",
+        "url": "https://www.dawn.com/news/639462"
+      },
+      {
+        "title": "GardenPlus: Fig (anjeer), hibiscus, bougainvillea, raat ki rani, motia and loquat (GardenPlus plant pages) (re-read 16 Dec 2026)",
+        "url": "https://gardenplus.pk/plants/fruit-plants/fig-anjeer"
+      },
+      {
+        "title": "GardenPlus: Seasonal flowers for year-round colour (GardenPlus's own guide) (re-read 16 Dec 2026)",
+        "url": "https://gardenplus.pk/blog/seasonal-flowers-for-year-round-colour"
+      },
+      {
+        "title": "GardenPlus: Which grass is best for a Lahore lawn (GardenPlus's own guide) (26 Aug 2026)",
+        "url": "https://gardenplus.pk/blog/best-grass-for-lawns-in-lahore"
+      }
+    ],
+    "content": [
+      {
+        "type": "quote",
+        "text": "January aur February mein nangay darakhton aur phal-daar darakhton ki katai karein. Gulab ki asal katai October mein hoti hai; abhi sirf halki safai. Bougainvillea, raat ki rani aur motia ko phool ke baad kaatein."
+      },
+      {
+        "type": "h2",
+        "text": "January and February are the pruning window, for some plants"
+      },
+      {
+        "type": "p",
+        "text": "January and February are the months to prune bare shade trees and fruit trees that have dropped their leaves. Roses only need a light tidy now, because in Lahore their main prune is in October. Flowering shrubs and climbers such as bougainvillea, raat ki rani and motia wait until they have flowered. Dead, broken or dangerous branches can come off in any month, as soon as you see them."
+      },
+      {
+        "type": "p",
+        "text": "Why these two months? Our month-by-month Lahore gardening calendar calls January and February the dormant window. Deciduous trees are bare, so you can see their shape, and pruning cuts heal into the spring flush. The International Society of Arboriculture makes the same general point: growth and wound closure are at their best when pruning happens before the spring flush, and heavy pruning of live growth just after it should be avoided (ISA, Pruning Trees, read 16 December 2026). In Lahore, \"just after the spring flush\" runs straight into the heat, and our calendar's advice for May and June is short: \"Do not prune hard.\""
+      },
+      {
+        "type": "p",
+        "text": "That makes the window short. Decide what to cut in late December, and finish the work before the new leaves come."
+      },
+      {
+        "type": "h2",
+        "text": "What to prune now"
+      },
+      {
+        "type": "p",
+        "text": "Deciduous shade and flowering trees. With the leaves off, it's easy to spot crossing branches, deadwood and limbs heading for the roof, the boundary wall or the neighbour's side. Our tree pruning and tree care in Lahore page lists what pruning is actually for: reducing wind load before storm season, lifting crowns to let light onto lawns and beds, removing deadwood over paths and parking, and shaping young trees so they grow with sound structure. Its answer on timing matches the calendar: structural pruning is best in the dormant window before spring growth."
+      },
+      {
+        "type": "p",
+        "text": "Crown lifting is worth thinking about this month. If the lawn is thin under a tree, the tree may be the problem, not the grass. Our grass guide puts it bluntly: \"More lawns in Lahore fail from shade and compaction than from choosing the wrong variety.\" Our winter lawn care in Lahore article explains how to mark those thin patches now. Lifting the lowest branches is one way to get more light onto them, though under a dense canopy grass may still struggle, and shade planting can work better."
+      },
+      {
+        "type": "p",
+        "text": "Young trees planted in the last year or two benefit from formative pruning now, so they grow with sound structure. If you're still choosing what to plant, our guide to trees for Lahore homes by plot size covers which trees suit which spot."
+      },
+      {
+        "type": "p",
+        "text": "Fruit trees that have dropped their leaves. Our calendar puts fruit-tree pruning in January and February. Fig (anjeer) is the clearest example. Our fig plant page notes that it drops its leaves in winter, which is normal, and says to prune it in late winter to keep it compact. That matters most for a fig in a pot on a roof or terrace, where size is limited. If a fruit tree is still carrying fruit or flowers, read the next section before anyone picks up the shears."
+      },
+      {
+        "type": "p",
+        "text": "Hibiscus (gudhal). Our hibiscus page gives two winter instructions: protect it from frost in December and January, because young plants can be killed back, and prune it in late winter to shape it and encourage flowering. So cover it on the coldest nights now, and leave the shaping until the end of winter."
+      },
+      {
+        "type": "p",
+        "text": "Winter annuals. Pansies, petunias, calendula and dianthus are at their peak in January and February, according to our calendar. Keep deadheading them: our guide to seasonal flowers for year-round colour notes that most annuals stop flowering once they set seed. A few minutes with scissors each week keeps the display going."
+      },
+      {
+        "type": "h2",
+        "text": "What to leave for later"
+      },
+      {
+        "type": "p",
+        "text": "Roses. Advice on roses in Lahore often gets mixed up. Our rose care in Lahore page puts the main prune in October, after the monsoon, which sets up the main flowering in February and March. Dawn's gardening writers agree. Zahrah Nasir writes that roses are best pruned towards the end of October (Dawn, 24 January 2021). An older Dawn column describes a main prune of established bush roses in late October, with a second, light prune in February (Dawn, 29 May 2011)."
+      },
+      {
+        "type": "p",
+        "text": "Our calendar includes roses in its January–February list. Treat that as the light second prune, not a hard cut. Roses pruned in October are already building towards their February–March flowers, and a hard cut now works against that. For February, a Dawn column lists three jobs: lightly prune established roses, check them for suckers, and deadhead faded blooms (Dawn, 26 June 2011)."
+      },
+      {
+        "type": "p",
+        "text": "Climbing and rambling roses are simpler. Both Dawn sources say to cut out dead or diseased wood and otherwise leave them alone."
+      },
+      {
+        "type": "p",
+        "text": "Bougainvillea. Our bougainvillea page says to prune after each flush of flowers, to shape the plant and encourage new flowering shoots. If it's in colour, leave it."
+      },
+      {
+        "type": "p",
+        "text": "Raat ki rani and motia. Both are pruned after flowering. Our raat ki rani page says to prune after flowering to keep it compact, because it grows fast. The motia page says to prune lightly after flowering to encourage new flowering shoots."
+      },
+      {
+        "type": "p",
+        "text": "Loquat (lokaat). Our loquat page notes that it flowers in winter and ripens its fruit in spring, usually from March to April. A winter cut takes off the flowers that would become this spring's fruit, so leave a loquat alone now apart from dead or broken wood."
+      },
+      {
+        "type": "p",
+        "text": "Anything you can't name. If neither you nor the mali is sure what a plant is or when it flowers, watch it through one season before cutting. The ISA's starting rule applies to every plant in the garden: no branch should be cut without a reason."
+      },
+      {
+        "type": "h2",
+        "text": "How much to cut, and how"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Not too much at once. Our tree service page's rule: taking more than about a quarter of the live canopy in one season stresses the tree. If a tree needs a big reduction, stage it across seasons.",
+          "Never top a tree. Topping means cutting the main stems back to stubs to make a tall tree short. The ISA calls it perhaps the most harmful tree pruning practice known, and says it can lead to unacceptable risk, stress and decay.",
+          "Cut back to a branch that can take over. When shortening a branch, the ISA says to cut back to a side branch at least one-third the diameter of the stem being removed, so the tree has something to grow on from.",
+          "Have a reason for every cut. Deadwood, a limb over the roof, light for the lawn, a fig too big for its pot: each is a reason. \"It looked untidy\" usually isn't."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Agree the cuts with your mali before he starts"
+      },
+      {
+        "type": "p",
+        "text": "Our tree service page puts this step before any cutting: agree the objective and the cuts before work starts. Five questions cover it:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "What exactly will you cut, and why?",
+          "Which plants are being pruned now, and which wait? Roses get a light tidy only, bougainvillea waits for its flush to finish, and loquat waits until after fruiting.",
+          "How much will come off each tree? More than about a quarter of the live canopy is too much for one season.",
+          "Is there a big tree near the house, the roof, the boundary wall or overhead wires? That is specialist work. On our tree service page, jobs near buildings and power lines are done by sectional felling with controlled lowering, and work near live lines is coordinated so it is carried out safely.",
+          "Who takes the cuttings away, and is that included?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Get the answers on WhatsApp, so everyone is working to the same list."
+      },
+      {
+        "type": "h2",
+        "text": "If you'd rather hand it over"
+      },
+      {
+        "type": "p",
+        "text": "Our tree pruning and tree care in Lahore service covers crown thinning, reduction and lifting, deadwood removal over paths, roofs and parking, and pre-monsoon wind-load reduction on large canopies, which is worth planning now while the trees are bare. For the whole garden, our garden maintenance contracts in Lahore work to a seasonal calendar. In winter, a monthly visit is usually enough for pruning, feeding and seasonal planting."
+      },
+      {
+        "type": "h2",
+        "text": "Send us a photo"
+      },
+      {
+        "type": "p",
+        "text": "Big tree, fruit tree or roses to sort out this winter? Send a photo and your city: WhatsApp +92 300 8450025"
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "When is the best time to prune trees in Lahore? Structural pruning is best in the dormant window before spring growth, which GardenPlus's calendar puts in January and February while deciduous trees are bare. Safety work and deadwood removal can be done whenever they are needed.",
+          "When should roses be pruned in Lahore? The main prune is in October, after the monsoon, for the February-March flush. Dawn's gardening columns add a second, light prune in February. Climbing roses only lose dead or diseased wood.",
+          "How much of a tree can be cut at once? As a rule, taking more than about a quarter of the live canopy in one season stresses the tree, so heavy reductions are staged across seasons. Topping a tree is never the answer.",
+          "Should I prune bougainvillea, hibiscus or raat ki rani now? Hibiscus: protect it from frost in December and January and prune in late winter. Bougainvillea: after each flush of flowers. Raat ki rani and motia: after they flower."
+        ]
+      }
+    ]
+  },
+  // BRANDBOT:END winter-pruning-lahore
   // BRANDBOT:NEXT (new articles are added above this line)
 ];
 
