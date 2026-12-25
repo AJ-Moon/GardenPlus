@@ -9,7 +9,7 @@ import { clients, testimonials } from "@/lib/site-content";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "GardenPlus Landscaping Clients & Completed Projects",
+  title: "Landscaping Clients & Completed Projects",
   description:
     "View named GardenPlus clients and project records across residential, commercial, industrial and institutional landscaping work in Pakistan.",
   path: "/clients",

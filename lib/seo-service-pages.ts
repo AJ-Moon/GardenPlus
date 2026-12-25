@@ -25,13 +25,13 @@ export type SeoServicePage = {
 const existingServicePages: SeoServicePage[] = [
   {
     slug: "garden-design-lahore",
-    title: "Garden Design Lahore - Residential & Commercial Landscape Plans",
+    title: "Garden Design in Lahore: Plans, Lawns & 3D",
     h1: "Garden Design in Lahore",
     eyebrow: "Landscape design",
     description:
       "Custom garden design for Lahore homes, farmhouses, offices, hotels and developments, planned around heat, soil, irrigation and long-term maintenance.",
     metaDescription:
-      "GardenPlus provides garden design in Lahore for homes, farmhouses, offices and commercial spaces, including planting plans, lawns, irrigation, paths and outdoor living areas.",
+      "Garden design in Lahore for homes, farmhouses and offices: planting plans, lawns, irrigation, paths and outdoor living areas, planned by GardenPlus.",
     primaryKeyword: "garden design Lahore",
     keywords: [
       "garden design Lahore",
@@ -90,7 +90,7 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "lawn-maintenance-lahore",
-    title: "Lawn Maintenance Lahore - Mowing, Feeding, Repair & Care",
+    title: "Lawn Maintenance in Lahore: Mowing & Repair",
     h1: "Lawn Maintenance in Lahore",
     eyebrow: "Lawn care",
     description:
@@ -157,7 +157,7 @@ const existingServicePages: SeoServicePage[] = [
     description:
       "Drip and sprinkler irrigation systems for homes, commercial landscapes, campuses and large projects in Pakistan, designed for healthier plants and lower water waste.",
     metaDescription:
-      "GardenPlus designs and installs irrigation systems in Pakistan, including drip irrigation, sprinklers, zoning, controllers and water-efficient landscape planning.",
+      "Irrigation systems in Pakistan by GardenPlus: drip and sprinkler design, zoning, controllers and installation that waters evenly and wastes less.",
     primaryKeyword: "irrigation system Pakistan",
     keywords: [
       "irrigation system Pakistan",
@@ -281,7 +281,7 @@ const existingServicePages: SeoServicePage[] = [
     description:
       "Outdoor plants, indoor plants, trees, shrubs, ground covers and seasonal flowers sourced for Lahore gardens, commercial projects and large landscape schemes.",
     metaDescription:
-      "GardenPlus supplies plants in Lahore, including outdoor plants, indoor plants, trees, shrubs, seasonal flowers, ground cover and nursery stock for landscape projects.",
+      "Plant supply in Lahore from GardenPlus: indoor and outdoor plants, trees, shrubs, seasonal flowers and ground cover, for homes and landscape projects.",
     primaryKeyword: "plant nursery Lahore",
     keywords: [
       "plant nursery Lahore",
@@ -335,13 +335,13 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "commercial-landscaping-pakistan",
-    title: "Commercial Landscaping Pakistan - Offices, Hotels & Developers",
+    title: "Commercial Landscaping in Pakistan",
     h1: "Commercial Landscaping for Businesses and Developments",
     eyebrow: "Business landscapes",
     description:
       "Commercial landscaping for hotels, offices, restaurants, campuses, retail frontages and residential developments in Lahore and Pakistan.",
     metaDescription:
-      "GardenPlus provides commercial landscaping in Pakistan for hotels, offices, campuses, retail frontages and developments, including design, irrigation and maintenance.",
+      "Commercial landscaping in Pakistan for hotels, offices, campuses, retail frontages and developments: design, build, irrigation and maintenance.",
     primaryKeyword: "commercial landscaping Pakistan",
     keywords: [
       "commercial landscaping Pakistan",
@@ -390,13 +390,13 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "vertical-gardens-pakistan",
-    title: "Vertical Gardens Pakistan - Green Walls for Homes & Businesses",
+    title: "Vertical Gardens & Green Walls in Pakistan",
     h1: "Vertical Gardens and Green Walls",
     eyebrow: "Green walls",
     description:
       "Vertical garden and green wall planning for homes, offices, restaurants, courtyards and commercial spaces in Pakistan and hot-climate environments.",
     metaDescription:
-      "GardenPlus designs vertical gardens and green walls in Pakistan for homes, offices, restaurants and commercial spaces, with irrigation and plant care planning.",
+      "Vertical gardens and green walls in Pakistan for homes, offices, restaurants and shops, planned with irrigation, drainage and plant care by GardenPlus.",
     primaryKeyword: "vertical garden Pakistan",
     keywords: [
       "vertical garden Pakistan",
@@ -445,13 +445,13 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "lawn-grass-installation-lahore",
-    title: "Lawn Grass Installation Lahore - Turf Laying & New Lawns",
+    title: "Lawn Grass Installation in Lahore: New Lawns",
     h1: "Lawn Grass Installation in Lahore",
     eyebrow: "New lawns and turf",
     description:
       "New lawn installation and turf laying in Lahore, including levelling, soil preparation, grass selection and the first weeks of establishment care.",
     metaDescription:
-      "Lawn grass installation in Lahore by GardenPlus: site levelling, soil preparation, turf laying, grass selection for local heat, irrigation setup and establishment care.",
+      "Lawn grass installation in Lahore: levelling, soil preparation, grass chosen for your sun and use, turf laying, irrigation and establishment care.",
     primaryKeyword: "lawn grass installation Lahore",
     keywords: [
       "lawn grass installation Lahore",
@@ -529,13 +529,13 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "rooftop-garden-lahore",
-    title: "Rooftop Garden Lahore - Terrace Gardens & Roof Landscaping",
+    title: "Rooftop Garden Lahore: Design & Installation",
     h1: "Rooftop and Terrace Gardens in Lahore",
     eyebrow: "Roof and terrace",
     description:
       "Rooftop garden design and installation in Lahore, planned around load, waterproofing, drainage, wind and the heat a roof slab actually reaches in summer.",
     metaDescription:
-      "Rooftop garden design in Lahore by GardenPlus: waterproofing-safe build-ups, lightweight growing media, drainage, wind-tolerant planting and irrigation for terraces and roofs.",
+      "Rooftop gardens in Lahore by GardenPlus: waterproofing-safe layers, lightweight soil, drainage, wind-tolerant plants and irrigation for roofs and terraces.",
     primaryKeyword: "rooftop garden Lahore",
     keywords: [
       "rooftop garden Lahore",
@@ -598,13 +598,13 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "kitchen-gardening-lahore",
-    title: "Kitchen Gardening Lahore - Vegetable Gardens & Raised Beds",
+    title: "Kitchen Gardening in Lahore: Raised Beds",
     h1: "Kitchen Gardening in Lahore",
     eyebrow: "Grow your own",
     description:
       "Kitchen garden design and setup in Lahore: raised beds, soil, irrigation and a seasonal planting plan for vegetables, herbs and fruit at home.",
     metaDescription:
-      "Kitchen gardening services in Lahore by GardenPlus: raised bed construction, organic soil mixes, drip irrigation, seasonal vegetable planting plans and ongoing maintenance.",
+      "Kitchen gardening services in Lahore: raised beds, organic soil mix, drip irrigation, seasonal vegetable plans and upkeep by GardenPlus.",
     primaryKeyword: "kitchen gardening Lahore",
     keywords: [
       "kitchen gardening Lahore",
@@ -668,7 +668,7 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "hardscaping-lahore",
-    title: "Hardscaping Lahore - Paving, Pergolas, Gazebos & Patios",
+    title: "Hardscaping in Lahore: Paving & Pergolas",
     h1: "Hardscaping in Lahore",
     eyebrow: "Structure and surfaces",
     description:
@@ -741,13 +741,13 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "water-features-fountains-lahore",
-    title: "Water Features & Fountains Lahore - Design and Installation",
+    title: "Garden Fountains & Water Features in Lahore",
     h1: "Water Features and Fountains",
     eyebrow: "Water in the landscape",
     description:
       "Fountains, water walls, reflecting pools and garden ponds designed for Lahore conditions, with the pumps, filtration and drainage that keep them running.",
     metaDescription:
-      "Water feature and fountain design in Lahore by GardenPlus: fountains, water walls, reflecting pools, ponds, pumps, filtration, lighting and low-maintenance running.",
+      "Garden fountains and water features in Lahore: water walls, ponds, pools, pumps, filtration and lighting, designed and installed by GardenPlus.",
     primaryKeyword: "water features Lahore",
     keywords: [
       "water features Lahore",
@@ -818,7 +818,7 @@ const existingServicePages: SeoServicePage[] = [
     description:
       "Tree pruning, crown thinning, storm-damage clearance and safe removal in Lahore, along with feeding and pest care that keeps mature trees healthy.",
     metaDescription:
-      "Tree pruning and cutting services in Lahore by GardenPlus: crown thinning and lifting, deadwood removal, storm damage clearance, safe tree removal, stump work and tree health care.",
+      "Tree pruning and cutting in Lahore: crown thinning and lifting, deadwood removal, storm clearance, safe tree removal and stump work by GardenPlus.",
     primaryKeyword: "tree pruning Lahore",
     keywords: [
       "tree pruning Lahore",
@@ -956,13 +956,13 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "swimming-pool-landscaping-lahore",
-    title: "Swimming Pool Landscaping Lahore - Poolside Gardens & Decks",
+    title: "Swimming Pool Landscaping in Lahore",
     h1: "Swimming Pool Landscaping",
     eyebrow: "Poolside design",
     description:
       "Poolside landscaping for homes, farmhouses, hotels and resorts in Lahore: surrounds, screening, shade, lighting and planting chosen to keep the water clean.",
     metaDescription:
-      "Swimming pool landscaping in Lahore by GardenPlus: pool surrounds and decking, privacy screening, shade structures, low-litter planting, lighting and poolside irrigation.",
+      "Swimming pool landscaping in Lahore: pool surrounds, decking, privacy screens, shade, low-litter planting, lighting and irrigation by GardenPlus.",
     primaryKeyword: "swimming pool landscaping Lahore",
     keywords: [
       "swimming pool landscaping Lahore",
@@ -1025,13 +1025,13 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "farmhouse-landscaping-lahore",
-    title: "Farmhouse Landscaping Lahore - Estate Gardens & Grounds",
+    title: "Farmhouse Landscaping & Design in Lahore",
     h1: "Farmhouse and Estate Landscaping",
     eyebrow: "Large private grounds",
     description:
       "Landscaping for farmhouses and private estates around Lahore: entrance approaches, large lawns, orchards, buggy tracks, irrigation and long-term grounds care.",
     metaDescription:
-      "Farmhouse landscaping in Lahore by GardenPlus: entrance drives, large lawn areas, tree avenues, orchards, buggy tracks, water features, borewell irrigation and grounds maintenance.",
+      "Farmhouse landscaping in Lahore: entrance drives, large lawns, tree avenues, orchards, water features, borewell irrigation and grounds maintenance.",
     primaryKeyword: "farmhouse landscaping Lahore",
     keywords: [
       "farmhouse landscaping Lahore",
@@ -1094,25 +1094,25 @@ const existingServicePages: SeoServicePage[] = [
   },
   {
     slug: "garden-maintenance-contracts-lahore",
-    title: "Garden Maintenance Lahore - Annual Contracts & Care Plans",
-    h1: "Garden Maintenance Contracts in Lahore",
+    title: "Garden Maintenance Services in Lahore",
+    h1: "Garden Maintenance Services in Lahore",
     eyebrow: "Ongoing care",
     description:
       "Scheduled garden and grounds maintenance in Lahore for homes, offices, hotels and developments, on weekly, fortnightly or monthly visit cycles.",
     metaDescription:
-      "Garden maintenance contracts in Lahore from GardenPlus: scheduled visits covering mowing, pruning, seasonal planting, irrigation checks, pest control, feeding and reporting.",
+      "Garden maintenance services in Lahore on weekly, fortnightly or monthly contracts: mowing, pruning, feeding, seasonal planting, irrigation and pest checks.",
     primaryKeyword: "garden maintenance Lahore",
     keywords: [
       "garden maintenance Lahore",
+      "garden maintenance services in Lahore",
       "annual garden maintenance contract Lahore",
-      "gardening services Lahore",
       "grounds maintenance Pakistan",
       "monthly gardening service Lahore",
       "landscape maintenance contract Pakistan",
     ],
     image: photos.perennialBorder,
     intro: [
-      "Most landscapes are lost in the two years after handover, not during the build. Irrigation drifts out of calibration, feeding stops, pruning is skipped and the planting slowly reverts.",
+      "GardenPlus provides garden maintenance services in Lahore under weekly, fortnightly or monthly contracts for homes, offices, hotels and housing developments. Most landscapes are lost in the two years after handover, not during the build. Irrigation drifts out of calibration, feeding stops, pruning is skipped and the planting slowly reverts.",
       "A maintenance contract replaces reactive gardening with a schedule. GardenPlus works to a seasonal calendar so that feeding, pruning, aeration, pest checks and seasonal planting happen at the right point in the year rather than when a problem is already visible.",
       "For commercial clients the contract also covers accountability: a named schedule, visit records and a single point of contact when something needs attention.",
     ],
@@ -1170,18 +1170,19 @@ const existingServicePages: SeoServicePage[] = [
   // seo/reports/service-keywords-2026-11-30.md.
   {
     slug: "mali-gardener-service-lahore",
-    title: "Mali Service in Lahore: Trained Gardeners",
-    h1: "Mali and Gardener Service in Lahore",
+    title: "Gardening Services in Lahore: Mali & Gardeners",
+    h1: "Gardening Services in Lahore: Mali and Gardener Visits",
     eyebrow: "Gardeners for homes and offices",
     description:
       "Scheduled mali (gardener) visits in Lahore for houses, farmhouses and offices: grass cutting, watering, hedge trimming, weeding, feeding, seasonal flowers and pot plant care.",
     metaDescription:
-      "Need a mali in Lahore? GardenPlus gardeners visit weekly, fortnightly or monthly for grass cutting, watering, hedge trimming, weeding, fertiliser, seasonal flowers and plant care.",
-    primaryKeyword: "mali service Lahore",
+      "Gardening services in Lahore for homes and offices. A GardenPlus mali visits weekly, fortnightly or monthly for grass cutting, watering, hedges and plants.",
+    primaryKeyword: "gardening services in Lahore",
     keywords: [
+      "gardening services in Lahore",
+      "garden services in Lahore",
       "mali service Lahore",
       "gardener in Lahore",
-      "gardening services in Lahore",
       "gardener service Lahore",
       "mali for home Lahore",
       "garden mali service DHA Lahore",
@@ -1190,7 +1191,7 @@ const existingServicePages: SeoServicePage[] = [
     ],
     image: photos.gardenerAtWork,
     intro: [
-      "Almost every house in Lahore with a lawn needs a mali, and almost every homeowner has had the same problems: visits that get shorter, grass cut too low in June, pots that dry out, and seasonal flowers that never get planted because nobody planned them.",
+      "GardenPlus provides gardening services in Lahore for houses, farmhouses and offices: a trained mali visits on a fixed schedule to cut the grass, water, weed, trim hedges, feed and plant. Almost every house in Lahore with a lawn needs a mali, and almost every homeowner has had the same problems: visits that get shorter, grass cut too low in June, pots that dry out, and seasonal flowers that never get planted because nobody planned them.",
       "GardenPlus gardeners work to a set list for your garden and to the seasonal calendar our team uses on its own landscape projects, so feeding, pruning and flower planting happen at the right time of year rather than when someone remembers.",
       "Visits are scheduled weekly, fortnightly or monthly depending on the garden and the season, with a single point of contact at GardenPlus for anything that needs attention between visits.",
     ],
@@ -1222,6 +1223,11 @@ const existingServicePages: SeoServicePage[] = [
       "Raiwind Road",
     ],
     faqs: [
+      {
+        question: "What is the difference between a mali service and a garden maintenance contract?",
+        answer:
+          "A mali service is regular gardening: grass cutting, watering, weeding, trimming and planting at a home or small office. A garden maintenance contract suits larger or commercial grounds and adds irrigation inspection, aeration, pest and soil monitoring and a report after each visit. Send photos on WhatsApp and we will tell you which one fits.",
+      },
       {
         question: "How often should a mali visit a house in Lahore?",
         answer:
@@ -1257,7 +1263,7 @@ const existingServicePages: SeoServicePage[] = [
     description:
       "Tree plantation for homes, farmhouses, housing societies, factories, schools and roadsides in Lahore and Punjab: species selection, pit preparation, planting, staking, watering and aftercare.",
     metaDescription:
-      "Tree plantation in Lahore by GardenPlus: shade, flowering and native trees and palms chosen for the site, planted in proper pits with improved soil, staking and a watering plan, plus aftercare.",
+      "Tree plantation in Lahore: shade, flowering and native trees matched to the site, planted in proper pits with staking, a watering plan and aftercare.",
     primaryKeyword: "tree plantation Lahore",
     keywords: [
       "tree plantation Lahore",
@@ -1337,7 +1343,7 @@ const existingServicePages: SeoServicePage[] = [
     description:
       "Garden hose pipes, connectors, spray guns, hose reels, sprinklers, drip kits and water timers for homes, rooftops and lawns in Lahore, with advice on the right size and length.",
     metaDescription:
-      "Garden hose pipes and watering accessories in Lahore: reinforced and rubber hoses, expandable hoses, connectors, spray guns, hose reels, lawn sprinklers, drip kits and timers. Ask for today's rates.",
+      "Garden hose pipes in Lahore: reinforced, rubber and expandable hoses, connectors, spray guns, reels, sprinklers and drip kits. Ask for today's rates.",
     primaryKeyword: "garden pipe Lahore",
     keywords: [
       "garden pipe Lahore",
@@ -1420,7 +1426,7 @@ const existingServicePages: SeoServicePage[] = [
     description:
       "Garden accessories in Lahore: plant pots and planters, gardening tools, potting mix, compost, fertiliser and plant-care products, with advice from GardenPlus gardeners.",
     metaDescription:
-      "Garden accessories in Lahore from GardenPlus: fibreglass, cement and ceramic planters, plant pots, gardening tools, potting mix, compost, fertiliser and plant-safe pest control, with expert advice.",
+      "Garden tools and accessories in Lahore: planters, pots, hand tools, potting mix, compost, fertiliser and plant-safe pest control from GardenPlus.",
     primaryKeyword: "garden accessories Lahore",
     keywords: [
       "garden accessories Lahore",
@@ -1497,7 +1503,7 @@ const existingServicePages: SeoServicePage[] = [
     description:
       "Tuff tiles and concrete pavers laid for driveways, garden paths, patios, car porches and society roads in Lahore, on a compacted base with proper falls so they stay level through the monsoon.",
     metaDescription:
-      "Tuff tile installation in Lahore by GardenPlus: driveways, car porches, paths and patios in zigzag, I-shape, hexagon and herringbone designs, laid on a compacted base with drainage falls.",
+      "Tuff tile installation in Lahore for driveways, car porches, paths and patios: zigzag, I-shape and hexagon, on a compacted base with drainage falls.",
     primaryKeyword: "tuff tiles Lahore",
     keywords: [
       "tuff tiles",
@@ -1569,7 +1575,7 @@ const existingServicePages: SeoServicePage[] = [
     description:
       "Plant pots and planters for homes, rooftops and offices in Lahore: fibreglass, cement, clay, ceramic and plastic pots, hanging pots and large planters, matched to the plant and the spot.",
     metaDescription:
-      "Plant pots and planters in Lahore from GardenPlus: fibreglass, cement, clay (terracotta), ceramic, plastic and hanging pots for indoor plants, rooftops and entrances. Ask for sizes and rates.",
+      "Plant pots and planters in Lahore: fibreglass, cement, clay, ceramic, plastic and hanging pots for homes, rooftops and entrances. Ask for sizes and rates.",
     primaryKeyword: "plant pots Lahore",
     keywords: [
       "planters",
@@ -1633,7 +1639,7 @@ const existingServicePages: SeoServicePage[] = [
     description:
       "Plant fertilisers, compost, vermicompost, organic manure and potting mix for gardens, lawns and pots in Lahore, with advice on what to use and when from GardenPlus gardeners.",
     metaDescription:
-      "Fertilizer and compost for plants in Lahore: organic fertiliser, vermicompost, compost, NPK and lawn feed, plus potting soil, with advice on when and how much to use from GardenPlus.",
+      "Fertilizer and compost for plants in Lahore: vermicompost, organic compost, NPK, lawn feed and potting soil, with advice on when and how much to use.",
     primaryKeyword: "fertilizer for plants Lahore",
     keywords: [
       "fertilizer for plants",
@@ -1725,7 +1731,7 @@ const coreServiceSeo: Record<
     title: "Garden & Landscape Design in Lahore",
     h1: "Garden and Landscape Design in Lahore",
     metaDescription:
-      "Site visit, 3D landscape design, execution plan and a detailed quotation for homes, farmhouses and commercial sites in Lahore and across Pakistan. One-year warranty.",
+      "Garden and landscape design in Lahore: site visit, 3D design, execution plan and a detailed quotation for homes, farmhouses and commercial sites.",
     primaryKeyword: "garden design Lahore",
   },
   "landscape-development": {
@@ -1739,7 +1745,7 @@ const coreServiceSeo: Record<
     title: "Landscape Civil Works in Lahore",
     h1: "Landscape Civil Works in Lahore",
     metaDescription:
-      "Pathways, steps, retaining and boundary walls, arches, pergolas, water bodies, sit-outs and gates built by GardenPlus for gardens and grounds in Lahore and Pakistan.",
+      "Landscape civil works in Lahore: pathways, steps, retaining and boundary walls, arches, pergolas, water bodies, sit-outs and gates by GardenPlus.",
     primaryKeyword: "landscape civil works Lahore",
   },
   "landscape-lighting": {
@@ -1763,7 +1769,7 @@ const coreServiceSeo: Record<
     title: "Plant Nursery & Plant Delivery in Lahore",
     h1: "Plant Nursery, Plant Delivery and Soft Landscaping in Lahore",
     metaDescription:
-      "Indoor and outdoor plants, winter flowers, palms, trees, shrubs and lawns supplied, delivered and planted in Lahore, with soil preparation, transplanting and follow-up care.",
+      "Plant nursery and delivery in Lahore: indoor and outdoor plants, winter flowers, palms, trees and shrubs, supplied and planted with soil preparation.",
     primaryKeyword: "plant nursery Lahore",
   },
   "water-bodies-water-play": {
@@ -1781,7 +1787,7 @@ const coreServiceSeo: Record<
     title: "Irrigation Systems in Lahore: Drip & Sprinklers",
     h1: "Irrigation Systems: Drip and Sprinkler Irrigation",
     metaDescription:
-      "Automated drip and sprinkler irrigation designed and installed in Lahore and across Pakistan: pipelines, valves, controllers, pumps and zoning for gardens and grounds.",
+      "Drip and sprinkler irrigation systems designed and installed in Lahore and across Pakistan: pipelines, valves, controllers, pumps and garden zoning.",
     primaryKeyword: "drip irrigation installation Lahore",
   },
   "garden-structures-special-effects": {
@@ -1859,8 +1865,8 @@ const shortLabels: Record<string, string> = {
   "indoor-plants-office-lahore": "Indoor & Office Plants",
   "swimming-pool-landscaping-lahore": "Pool Landscaping",
   "farmhouse-landscaping-lahore": "Farmhouse & Estates",
-  "garden-maintenance-contracts-lahore": "Garden Maintenance",
-  "mali-gardener-service-lahore": "Mali & Gardener Service",
+  "garden-maintenance-contracts-lahore": "Garden Maintenance Services",
+  "mali-gardener-service-lahore": "Gardening Services & Mali",
   "tree-plantation-lahore": "Tree Plantation",
   "garden-hose-pipes-watering-lahore": "Garden Pipes & Watering",
   "garden-accessories-lahore": "Garden Tools & Accessories",

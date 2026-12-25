@@ -96,6 +96,37 @@ const renovationDrivers = [
   },
 ];
 
+/**
+ * Search Console (25 Dec 2026) shows separate searches for courtyard, garden,
+ * patio, walkway, driveway and pergola renovation cost. Same rule: no rates.
+ */
+const renovationTypes = [
+  {
+    heading: "Courtyard renovation cost",
+    text: "Driven by the paving finish, drainage and how materials get in. Most of a courtyard is hard surface seen up close, so the floor is usually the largest line. Keeping a sound base and changing only the surface, planters and lighting is the main way to save.",
+  },
+  {
+    heading: "Garden renovation cost",
+    text: "Driven by how much soil has to be rebuilt and how much planting is replaced. Reusing healthy trees and hedges, and correcting soil and drainage before new grass goes down, keeps the total under control.",
+  },
+  {
+    heading: "Patio renovation cost",
+    text: "Driven by area, tile or stone choice and the state of the base underneath. A patio that has sunk or holds water needs its base relaid. New tiles on a failing base will move again.",
+  },
+  {
+    heading: "Walkway renovation cost",
+    text: "Driven by length, width, edging and levels. Resetting existing tuff tiles or stone on a corrected base costs less than replacing them, provided enough of the originals are unbroken.",
+  },
+  {
+    heading: "Driveway renovation cost",
+    text: "Driven by vehicle load. A driveway needs a deeper compacted base than a path, so excavation and base material are a bigger share of the price than the tiles.",
+  },
+  {
+    heading: "Pergola renovation cost",
+    text: "Driven by the material and whether the posts are sound. Repainting or new shade on a solid frame is a small job. Rotten or rusted posts mean new footings, which is close to building a new one.",
+  },
+];
+
 const quoteContents = [
   "A measured site plan, not an estimate from photographs",
   "Soil and drainage findings, and what needs correcting before planting",
@@ -297,6 +328,27 @@ export default function LandscapingCostPage() {
                 </h3>
                 <p className="mt-4 text-sm leading-7 text-muted-foreground">
                   {driver.text}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          <h2 className="mt-20 font-serif text-3xl font-light text-foreground md:text-4xl">
+            Renovation cost by part of the garden
+          </h2>
+          <p className="mt-5 max-w-3xl leading-8 text-muted-foreground">
+            Every site is quoted after measuring, so there are no fixed rates
+            here. This is what moves the price for each part, and where you can
+            save.
+          </p>
+          <div className="mt-10 grid gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
+            {renovationTypes.map((type) => (
+              <article key={type.heading} className="border-t border-border pt-6">
+                <h3 className="font-serif text-2xl text-foreground">
+                  {type.heading}
+                </h3>
+                <p className="mt-4 text-sm leading-7 text-muted-foreground">
+                  {type.text}
                 </p>
               </article>
             ))}

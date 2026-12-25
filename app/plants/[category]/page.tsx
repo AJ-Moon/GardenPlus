@@ -14,6 +14,8 @@ import {
   plantPath,
   plantsInCategory,
 } from "@/lib/plants";
+import { guidesForPlant } from "@/lib/related-reading";
+import { RelatedGuides } from "@/components/related-guides";
 
 type Params = { params: Promise<{ category: string }> };
 
@@ -181,6 +183,7 @@ export default async function PlantCategoryPage({ params }: Params) {
                 </li>
               ))}
             </ul>
+            <RelatedGuides guides={guidesForPlant(category.slug)} />
             <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm font-medium">
               <Link href="/services/plant-supply-lahore" className="text-primary hover:underline">
                 Plant nursery &amp; plant delivery in Lahore

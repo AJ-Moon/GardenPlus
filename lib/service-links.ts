@@ -14,11 +14,11 @@ export const popularServiceLinks: ServiceLink[] = [
   { name: "Landscaping in Pakistan", href: "/landscaping-pakistan" },
   { name: "Garden design", href: "/services/garden-design-lahore" },
   {
-    name: "Mali & gardener service",
+    name: "Gardening services & mali",
     href: "/services/mali-gardener-service-lahore",
   },
   {
-    name: "Garden maintenance",
+    name: "Garden maintenance services",
     href: "/services/garden-maintenance-contracts-lahore",
   },
   {

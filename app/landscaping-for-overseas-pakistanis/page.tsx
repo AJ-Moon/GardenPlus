@@ -20,7 +20,7 @@ import { siteConfig, whatsappUrl } from "@/lib/site-content";
 export const metadata: Metadata = createPageMetadata({
   title: "Landscaping for Overseas Pakistanis",
   description:
-    "Living in Dubai, Riyadh, Doha or the UK? GardenPlus designs, builds and maintains gardens for homes and farmhouses in Lahore, starting on WhatsApp, with site visits, 3D designs and detailed quotations.",
+    "In Dubai, Riyadh, Doha or the UK with a home in Lahore? GardenPlus designs, builds and maintains the garden, with 3D designs and quotes over WhatsApp.",
   path: "/landscaping-for-overseas-pakistanis",
   keywords: [
     "landscaping services for overseas Pakistanis",

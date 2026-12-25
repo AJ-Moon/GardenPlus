@@ -20,7 +20,7 @@ const allServiceLinks = [
 ];
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Landscaping, Garden Design & Irrigation Services Pakistan",
+  title: "Landscaping & Gardening Services in Pakistan",
   description:
     "Landscape design, development, civil works, lighting, soft landscaping, irrigation, water features, BOQs and maintenance across Pakistan.",
   path: "/services",

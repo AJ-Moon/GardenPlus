@@ -36,6 +36,8 @@ export type Plant = {
   name: string;
   /** Urdu / local and botanical names people also search for. */
   alsoKnownAs: string;
+  /** Name in Urdu script, shown beside the Latin names. */
+  urduName?: string;
   title: string;
   metaDescription: string;
   summary: string;
@@ -59,7 +61,7 @@ export const plantCategories: PlantCategory[] = [
     title: "Indoor Plants in Pakistan: Best Picks for Lahore",
     h1: "Indoor Plants for Lahore Homes and Offices",
     metaDescription:
-      "The indoor plants that cope best with Lahore homes and offices: snake plant, money plant, ZZ plant, peace lily, spider plant and rubber plant, with care tips and delivery from GardenPlus.",
+      "Indoor plants that cope with Lahore homes and offices: snake plant, money plant, ZZ plant, peace lily and more, with care tips and delivery.",
     intro: [
       "Indoor plants in Lahore have to cope with very dry, air-conditioned summers, dim winter rooms and the occasional week when nobody remembers to water. The plants below are the ones that survive those conditions in real homes and offices, not just in catalogue photos.",
       "As a rule, give indoor plants bright light without direct midday sun, water only when the top few centimetres of soil are dry, and use a pot with a drainage hole. Overwatering kills far more indoor plants than neglect.",
@@ -97,7 +99,7 @@ export const plantCategories: PlantCategory[] = [
     title: "Outdoor Plants in Pakistan for Lahore Gardens",
     h1: "Outdoor Plants for Lahore Gardens",
     metaDescription:
-      "Outdoor plants that handle Lahore's heat, monsoon and winter: palms, shade and flowering trees, flowering shrubs, climbers, succulents and herbs, with planting seasons and delivery.",
+      "Outdoor plants that handle Lahore's heat, monsoon and winter: palms, trees, flowering shrubs, climbers and herbs, with planting seasons and delivery.",
     intro: [
       "An outdoor plant in Lahore has to survive 45°C June afternoons, waterlogged monsoon beds and the odd frosty January night. The safest choices are native and well-adapted species; the rest need the right spot and some protection.",
       "Use the groups below to find plants for each job: palms for entrances, trees for shade and avenues, flowering plants and climbers for colour, and succulents and herbs for pots and rooftops.",
@@ -122,6 +124,16 @@ export const plantCategories: PlantCategory[] = [
         answer:
           "Spring (February to March) and the monsoon (July to August) suit trees, shrubs and palms. Winter flowers go in from October to November, and summer flowers from February to March.",
       },
+      {
+        question: "Do mosquito repellent plants work in Pakistan?",
+        answer:
+          "Not on their own. Lemongrass, tulsi and marigold are sold as mosquito repellent plants, but a plant sitting in a pot does very little. Emptying standing water from trays, coolers, blocked drains and rooftops every few days does far more.",
+      },
+      {
+        question: "Which plants grow in shade?",
+        answer:
+          "For shaded verandahs and corners use areca palm, money plant, snake plant, peace lily and spider plant, and bring the tender ones in on frosty nights. Most flowering plants and lawn grasses need more sun.",
+      },
     ],
   },
   {
@@ -130,7 +142,7 @@ export const plantCategories: PlantCategory[] = [
     title: "Palm Trees in Pakistan: Types for Lahore Homes",
     h1: "Palm Trees for Lahore Homes and Driveways",
     metaDescription:
-      "Palm trees for Lahore: areca, bottle, foxtail and date palms compared for sun, size, frost tolerance and where they work best, with supply and planting by GardenPlus.",
+      "Types of palm trees for Pakistan: areca, bottle, foxtail and date palms compared for sun, size, frost and where each one works, with supply in Lahore.",
     intro: [
       "Palms give a Lahore garden instant structure: lines of foxtail palms along a drive, a pair of bottle palms at the gate, areca palms screening a wall or filling a corner indoors.",
       "Most palms sold in Pakistan come from warmer climates, so young plants need protection on frosty January nights. Date palms are the hardiest; areca and bottle palms are the most tender.",
@@ -155,15 +167,20 @@ export const plantCategories: PlantCategory[] = [
         answer:
           "Established date palms do. Areca, bottle and young foxtail palms can be damaged by frost, so plant them in spring, keep them in a sheltered spot and cover young plants on the coldest nights.",
       },
+      {
+        question: "Which types of palm trees grow in Pakistan?",
+        answer:
+          "The date palm (khajoor) is the hardiest and grows across the country. Areca, bottle and foxtail palms are the popular ornamental types in Lahore. Areca suits screens, pots and indoor corners, bottle palms suit gates and entrances, and foxtail palms suit driveways.",
+      },
     ],
   },
   {
     slug: "trees",
     name: "Shade and Flowering Trees",
-    title: "Trees for Lahore: Shade, Flowering & Native Trees",
+    title: "Trees in Pakistan: Shade, Flowering, Fast-Growing",
     h1: "Shade and Flowering Trees for Lahore",
     metaDescription:
-      "Trees for Lahore gardens, farmhouses and roads: neem, arjun, peepal, amaltas, cassia nodosa, gulmohar, jacaranda, kachnar and moringa, with size, flowering time and planting advice.",
+      "Trees for Lahore and Pakistan: fast-growing, shade and flowering trees such as neem, amaltas, kachnar and moringa, with size, spacing and planting time.",
     intro: [
       "Native and long-established trees such as neem, arjun, amaltas and kachnar handle Lahore's heat and monsoon far better than most imports, and they are what make the city's older avenues so green.",
       "Before choosing, check the space: large trees like peepal and arjun need distance from walls, sewer lines and cables, while kachnar and cassia nodosa fit smaller gardens. Plant in spring or the monsoon.",
@@ -189,15 +206,30 @@ export const plantCategories: PlantCategory[] = [
         answer:
           "Kachnar and jacaranda flower in spring, cassia nodosa and amaltas from April to June, and gulmohar in early summer, so a mix gives colour from February to July.",
       },
+      {
+        question: "Which are the fastest growing trees in Pakistan?",
+        answer:
+          "Moringa (sohanjna) is the fastest of the trees listed here. Neem is also fast-growing and, unlike many quick growers, long-lived, which makes it the better choice for permanent shade. Every young tree grows faster with deep weekly watering through its first summer.",
+      },
+      {
+        question: "Which shade tree is best for a front yard or near the house?",
+        answer:
+          "Choose by the fully grown size, not the sapling. Kachnar (6–10 m) and cassia nodosa suit most house gardens. Neem needs at least 5–6 m from the house and boundary walls. Keep peepal and arjun for parks, farmhouses and wide avenues.",
+      },
+      {
+        question: "When is the best time to plant trees in Pakistan?",
+        answer:
+          "In Punjab, February to March and the monsoon months of July and August. Warm, moist soil helps roots establish. Avoid May and June unless you can water very regularly.",
+      },
     ],
   },
   {
     slug: "fruit-plants",
     name: "Fruit Plants",
-    title: "Fruit Plants in Pakistan: Trees for Lahore Gardens",
+    title: "Fruit Plants in Pakistan for Lahore Gardens",
     h1: "Fruit Plants and Trees for Lahore Gardens",
     metaDescription:
-      "Fruit plants that grow in Lahore: mango, loquat, fig (anjeer), lychee and dragon fruit, with sun, space, frost and watering advice, and supply through GardenPlus.",
+      "Fruit plants that grow in Lahore: mango, loquat, fig (anjeer), lychee and dragon fruit, with advice on sun, space, frost, watering and poor fruiting.",
     intro: [
       "A fruit tree in a Lahore garden is entirely realistic: loquat, fig and mango are grown across Punjab. The keys are full sun, deep soil, protection for young plants in their first winters and patience: grafted trees usually start fruiting after a few years.",
       "Grafted plants from a reliable nursery fruit sooner and true to variety, so they are worth the extra cost over seedlings.",
@@ -221,6 +253,16 @@ export const plantCategories: PlantCategory[] = [
         answer:
           "Fig, citrus and dragon fruit do well in large containers. Mango and loquat need deep soil and are better in the ground.",
       },
+      {
+        question: "Why is my lemon tree not giving fruit?",
+        answer:
+          "The usual reasons are too little sun, a tree that is still young or grown from seed, and irregular watering. Citrus also drops flowers and small fruit in hot, dry, windy weather, more so when it is short of water or nitrogen. Some spring fruit drop is natural. Water deeply and evenly, and give the tree at least six hours of sun.",
+      },
+      {
+        question: "Why are the leaves on my lemon tree curling?",
+        answer:
+          "Leaves rolled up like a cigar usually mean the tree is short of water. Curled, sticky new leaves point to aphids, and silvery tunnels in twisted new leaves are the citrus leafminer. Leafminer looks bad but rarely harms an established tree.",
+      },
     ],
   },
   {
@@ -229,7 +271,7 @@ export const plantCategories: PlantCategory[] = [
     title: "Flowering Plants in Pakistan: Seasonal Flowers",
     h1: "Flowering Plants and Seasonal Flowers for Lahore",
     metaDescription:
-      "Flowering plants for Lahore gardens: roses, marigold, hibiscus and the winter and summer seasonal flowers that grow in Pakistan, with planting months and care.",
+      "Winter and summer flowers in Pakistan with names and planting months, plus roses, marigold and hibiscus for Lahore gardens, supplied by GardenPlus.",
     intro: [
       "Lahore has two flower seasons. Winter annuals such as petunia, pansy, calendula, dianthus, alyssum, snapdragon, marigold and verbena are planted from October to November and flower from December to March. Summer flowers such as zinnia, portulaca, sunflower, cosmos and vinca (sadabahar) go in from February to March.",
       "Shrubs such as roses and hibiscus give longer-lasting colour, with the main rose flush in February and March.",
@@ -253,6 +295,11 @@ export const plantCategories: PlantCategory[] = [
         question: "Which summer flowers grow in Pakistan?",
         answer:
           "Zinnia, portulaca, cosmos, sunflower, gomphrena and vinca (sadabahar) handle the heat. Sow or plant from February to March.",
+      },
+      {
+        question: "What are common flower names in Urdu and English?",
+        answer:
+          "Gulab is rose, genda is marigold, motia is Arabian jasmine, chambeli is jasmine, gudhal is hibiscus, sadabahar is vinca or periwinkle, raat ki rani is night-blooming jasmine, suraj mukhi is sunflower, nargis is narcissus and gul-e-daudi is chrysanthemum.",
       },
     ],
   },
@@ -281,6 +328,11 @@ export const plantCategories: PlantCategory[] = [
         question: "Which climber is best for a boundary wall in Lahore?",
         answer:
           "Bougainvillea is the toughest choice for a sunny wall: drought-tolerant, colourful for months and thorny enough to deter climbers. For fragrance, add motia or raat ki rani near seating areas.",
+      },
+      {
+        question: "Which creeper plants (bel) grow well in Pakistan?",
+        answer:
+          "Bougainvillea for full sun and long colour, rangoon creeper for fast cover and scent, and motia trained as a light climber. In shade, money plant climbs a wall or moss pole but needs protection from frost.",
       },
     ],
   },
@@ -314,7 +366,7 @@ export const plantCategories: PlantCategory[] = [
   {
     slug: "herbs",
     name: "Herbs",
-    title: "Herb Plants in Pakistan: Rosemary, Lavender, Stevia",
+    title: "Herb Plants: Rosemary, Lavender & Stevia",
     h1: "Herb Plants for Lahore Kitchens and Gardens",
     metaDescription:
       "Herb plants that can be grown in Lahore: rosemary, lavender, stevia, mint and basil, with honest advice on which ones struggle in Lahore's heat and monsoon.",
@@ -347,7 +399,7 @@ export const plants: Plant[] = [
     category: "indoor-plants",
     name: "Snake Plant",
     alsoKnownAs: "Sansevieria, Dracaena trifasciata, mother-in-law's tongue",
-    title: "Snake Plant Care in Lahore & Where to Buy",
+    title: "Snake Plant Care: Watering & Drooping Leaves",
     metaDescription:
       "Snake plant care for Lahore homes: light, watering every 2–3 weeks, pots and winter care, plus how to order a snake plant through GardenPlus plant supply.",
     summary:
@@ -386,6 +438,11 @@ export const plants: Plant[] = [
         answer:
           "Every two to three weeks in a Lahore summer and about once a month in winter, always waiting until the soil is completely dry.",
       },
+      {
+        question: "Why are my snake plant leaves drooping, soft or yellow?",
+        answer:
+          "Soft, yellow or drooping leaves almost always mean the roots have stayed wet. Stop watering, take the plant out, remove any mushy roots or leaves and repot in dry, gritty mix in a pot with a drainage hole. Then water only when the soil is completely dry. Firm but wrinkled leaves are the opposite problem: the plant is thirsty.",
+      },
     ],
   },
   {
@@ -393,9 +450,10 @@ export const plants: Plant[] = [
     category: "indoor-plants",
     name: "Money Plant",
     alsoKnownAs: "Pothos, Epipremnum aureum",
-    title: "Money Plant Care in Pakistan & Where to Buy",
+    urduName: "منی پلانٹ",
+    title: "Money Plant Care: Yellow Leaves, Water & Light",
     metaDescription:
-      "Money plant (pothos) care for Lahore homes: light, watering, growing in water or soil, training it to climb, plus how to order through GardenPlus.",
+      "Money plant care in Pakistan: light, watering, growing in water, why leaves turn yellow or brown, and how to order one through GardenPlus.",
     summary:
       "The money plant is Pakistan's favourite trailing houseplant: heart-shaped green or variegated leaves that grow in soil or a jar of water and climb or trail wherever you train them.",
     light: "Bright indirect light; tolerates shade but loses variegation",
@@ -431,6 +489,11 @@ export const plants: Plant[] = [
         question: "Is the money plant toxic to pets?",
         answer:
           "Yes, it can irritate the mouth and stomach of cats and dogs if chewed, so hang it out of their reach.",
+      },
+      {
+        question: "Why are my money plant leaves turning yellow, brown or black?",
+        answer:
+          "Too much water is the usual reason. Push a finger 2–3 cm into the soil: if it is still damp, stop watering and check that the pot drains. Dark, soft leaves and a sour smell point to rotting roots, so take the plant out, cut off the brown mushy roots and repot in fresh, free-draining mix. Pale leaves with long gaps between them mean too little light. One old leaf yellowing near the base now and then is normal.",
       },
     ],
   },
@@ -619,6 +682,7 @@ export const plants: Plant[] = [
     category: "succulents-cactus",
     name: "Aloe Vera",
     alsoKnownAs: "Ghee kunwar, kanwar gandal",
+    urduName: "گھیکوار",
     title: "Aloe Vera Plant Care in Lahore & Where to Buy",
     metaDescription:
       "Aloe vera plant care for Lahore: full sun, sparse watering, monsoon drainage and pups, plus supply through GardenPlus plant supply.",
@@ -765,6 +829,7 @@ export const plants: Plant[] = [
     category: "palms",
     name: "Date Palm",
     alsoKnownAs: "Khajoor, Phoenix dactylifera",
+    urduName: "کھجور",
     title: "Date Palm (Khajoor) Trees for Lahore",
     metaDescription:
       "Date palm (khajoor) trees for Lahore gardens and farmhouses: heat and drought tolerance, size, fruiting and planting with GardenPlus.",
@@ -796,6 +861,7 @@ export const plants: Plant[] = [
     category: "trees",
     name: "Neem Tree",
     alsoKnownAs: "Neem, Azadirachta indica",
+    urduName: "نیم",
     title: "Neem Tree for Lahore Gardens: Planting & Care",
     metaDescription:
       "Neem tree for Lahore: heat and drought tolerance, size, spacing from buildings and planting season, with supply and planting by GardenPlus.",
@@ -831,6 +897,7 @@ export const plants: Plant[] = [
     category: "trees",
     name: "Arjun Tree",
     alsoKnownAs: "Arjun, Terminalia arjuna",
+    urduName: "ارجن",
     title: "Arjun Tree for Lahore: Size, Shade & Planting",
     metaDescription:
       "Arjun tree for Lahore parks, avenues and farmhouses: size, shade, water needs and planting season, with supply and planting by GardenPlus.",
@@ -860,6 +927,7 @@ export const plants: Plant[] = [
     category: "trees",
     name: "Peepal Tree",
     alsoKnownAs: "Pipal, sacred fig, Ficus religiosa",
+    urduName: "پیپل",
     title: "Peepal Tree: Planting Distance & Care in Lahore",
     metaDescription:
       "Peepal tree for Lahore: why it needs space, root spread, shade and planting advice, with supply and planting by GardenPlus.",
@@ -919,6 +987,7 @@ export const plants: Plant[] = [
     category: "trees",
     name: "Gulmohar",
     alsoKnownAs: "Gul mohar, flame tree, Delonix regia",
+    urduName: "گل مہر",
     title: "Gulmohar Tree (Flame Tree) for Lahore",
     metaDescription:
       "Gulmohar (flame tree) for Lahore: red summer flowers, spreading canopy, frost care and planting distance, with supply by GardenPlus.",
@@ -940,6 +1009,11 @@ export const plants: Plant[] = [
         question: "When does gulmohar flower in Lahore?",
         answer: "From May to June, at the start of the hot season.",
       },
+      {
+        question: "What is the price of a gulmohar plant in Pakistan?",
+        answer:
+          supplyAnswer("gulmohar trees"),
+      },
     ],
   },
   {
@@ -947,6 +1021,7 @@ export const plants: Plant[] = [
     category: "trees",
     name: "Amaltas",
     alsoKnownAs: "Golden shower, Cassia fistula",
+    urduName: "املتاس",
     title: "Amaltas Tree (Golden Shower) for Lahore",
     metaDescription:
       "Amaltas (golden shower) for Lahore gardens and avenues: yellow summer flowers, size, drought tolerance and planting with GardenPlus.",
@@ -1003,6 +1078,7 @@ export const plants: Plant[] = [
     category: "trees",
     name: "Kachnar",
     alsoKnownAs: "Orchid tree, Bauhinia variegata",
+    urduName: "کچنار",
     title: "Kachnar Tree (Orchid Tree) for Lahore Gardens",
     metaDescription:
       "Kachnar (orchid tree) for Lahore: pink and white spring flowers, compact size for house gardens, care and planting with GardenPlus.",
@@ -1025,6 +1101,11 @@ export const plants: Plant[] = [
         answer:
           "Yes. It stays smaller than most shade trees and flowers well, making it one of the best trees for a house garden in Lahore.",
       },
+      {
+        question: "When is the kachnar season in Pakistan?",
+        answer:
+          "The buds, which are cooked as a vegetable, come at the end of winter, and the tree flowers in early spring. In Lahore that is roughly February to March, and it shifts a little with the weather each year.",
+      },
     ],
   },
   {
@@ -1032,7 +1113,8 @@ export const plants: Plant[] = [
     category: "trees",
     name: "Moringa",
     alsoKnownAs: "Sohanjna, drumstick tree, Moringa oleifera",
-    title: "Moringa (Sohanjna) Tree for Lahore Gardens",
+    urduName: "سوہانجنا",
+    title: "Moringa (Sohanjna) Tree: Growing & Care",
     metaDescription:
       "Moringa (sohanjna) for Lahore: fast growth, drought tolerance, pruning for leaves and pods, and supply through GardenPlus.",
     summary:
@@ -1054,6 +1136,11 @@ export const plants: Plant[] = [
         question: "What is the price of a moringa plant in Pakistan?",
         answer: supplyAnswer("moringa plants"),
       },
+      {
+        question: "What is the sohanjna tree called in English?",
+        answer:
+          "Sohanjna is called moringa or the drumstick tree in English. The botanical name is Moringa oleifera.",
+      },
     ],
   },
   // Fruit
@@ -1062,7 +1149,8 @@ export const plants: Plant[] = [
     category: "fruit-plants",
     name: "Loquat",
     alsoKnownAs: "Lokaat, Eriobotrya japonica",
-    title: "Loquat (Lokaat) Tree for Lahore Gardens",
+    urduName: "لوکاٹ",
+    title: "Loquat (Lokaat) Tree in Pakistan: Care & Fruit",
     metaDescription:
       "Loquat (lokaat) tree for Lahore: winter flowering, spring fruit, sun and water needs and planting with GardenPlus.",
     summary:
@@ -1084,6 +1172,11 @@ export const plants: Plant[] = [
         question: "When does loquat fruit in Lahore?",
         answer: "Fruit ripens in spring, usually from March to April.",
       },
+      {
+        question: "What is lokaat called in English?",
+        answer:
+          "Lokaat is called loquat in English. The botanical name is Eriobotrya japonica.",
+      },
     ],
   },
   {
@@ -1091,6 +1184,7 @@ export const plants: Plant[] = [
     category: "fruit-plants",
     name: "Mango",
     alsoKnownAs: "Aam, Mangifera indica",
+    urduName: "آم",
     title: "Mango Plants for Lahore Gardens: Grafted Trees",
     metaDescription:
       "Mango plants for Lahore gardens: grafted varieties, sun, space, frost protection for young trees and planting with GardenPlus.",
@@ -1114,6 +1208,11 @@ export const plants: Plant[] = [
         answer:
           "Grafted plants of the varieties grown in Punjab, such as Chaunsa, Anwar Ratol, Sindhri and Langra, are the safest choices. Ask on WhatsApp for what is available this season.",
       },
+      {
+        question: "Why is my mango tree not fruiting?",
+        answer:
+          "The common reasons are age, shade and care before flowering. Grafted trees usually start after three to five years, and trees grown from seed take much longer. A mango needs full sun. Heavy watering or nitrogen feeding just before flowering pushes leaves instead of flowers. Many varieties also crop heavily one year and lightly the next.",
+      },
     ],
   },
   {
@@ -1121,9 +1220,10 @@ export const plants: Plant[] = [
     category: "fruit-plants",
     name: "Fig (Anjeer)",
     alsoKnownAs: "Anjeer, Ficus carica",
+    urduName: "انجیر",
     title: "Fig (Anjeer) Plant for Lahore Gardens & Pots",
     metaDescription:
-      "Fig (anjeer) plant for Lahore: full sun, drought tolerance, growing in pots, pruning and fruiting, with supply through GardenPlus.",
+      "Fig (anjeer) plant in Pakistan: when to plant, sun, watering, growing in pots, pruning and fruiting, with supply in Lahore through GardenPlus.",
     summary:
       "The fig (anjeer) is a small, deciduous fruit tree that loves Lahore's dry heat, fruits in summer and grows happily in a large pot on a roof.",
     light: "Full sun",
@@ -1143,6 +1243,16 @@ export const plants: Plant[] = [
         answer:
           "Yes. A large pot of at least 50 litres in full sun, with regular summer watering, is enough for a productive fig.",
       },
+      {
+        question: "When should fig (anjeer) trees be planted in Pakistan?",
+        answer:
+          "February to March, before or just as the new leaves appear. The plant then has spring to root before the summer heat. A fig in a pot can be moved at other times if you keep its root ball intact and water it regularly.",
+      },
+      {
+        question: "What is the price of an anjeer plant (anjeer ka poda) in Pakistan?",
+        answer:
+          supplyAnswer("fig (anjeer) plants"),
+      },
     ],
   },
   {
@@ -1150,6 +1260,7 @@ export const plants: Plant[] = [
     category: "fruit-plants",
     name: "Lychee",
     alsoKnownAs: "Litchi, Litchi chinensis",
+    urduName: "لیچی",
     title: "Lychee Plant in Lahore: Can It Fruit?",
     metaDescription:
       "Lychee plant in Lahore: honest advice on heat, frost and water, and how to give it the best chance, with supply through GardenPlus.",
@@ -1215,9 +1326,10 @@ export const plants: Plant[] = [
     category: "flowering-plants",
     name: "Rose",
     alsoKnownAs: "Gulab, Rosa",
+    urduName: "گلاب",
     title: "Rose Plants in Lahore: Planting, Pruning & Care",
     metaDescription:
-      "Rose plants for Lahore gardens: when to plant and prune, watering, feeding and pests, including climbing and dark 'black' roses, with supply through GardenPlus.",
+      "Rose plants for Lahore: when to plant and prune, watering, feeding, pests and what to do when a rose is not flowering, with supply by GardenPlus.",
     summary:
       "Roses (gulab) grow beautifully in Lahore. Pruned after the monsoon, they give their main flush of flowers in February and March and repeat into spring.",
     light: "At least 6 hours of direct sun",
@@ -1249,6 +1361,11 @@ export const plants: Plant[] = [
         question: "What is the price of rose plants in Pakistan?",
         answer: supplyAnswer("rose plants"),
       },
+      {
+        question: "Why is my rose plant not flowering?",
+        answer:
+          "Check four things in order: sun, pruning, feeding and old flowers. Roses need at least 6 hours of direct sun. A bush that was not pruned in October has fewer strong new shoots to flower on in February and March. Too much nitrogen fertiliser gives leaves instead of buds. Faded flowers left on the plant slow the next flush, so cut them off.",
+      },
     ],
   },
   {
@@ -1256,6 +1373,7 @@ export const plants: Plant[] = [
     category: "flowering-plants",
     name: "Marigold",
     alsoKnownAs: "Genda, Tagetes",
+    urduName: "گیندا",
     title: "Marigold (Genda) Flowers: Growing in Lahore",
     metaDescription:
       "Marigold (genda) for Lahore gardens: winter and summer sowing, care, and using it in borders, with seasonal flower supply from GardenPlus.",
@@ -1279,6 +1397,11 @@ export const plants: Plant[] = [
         answer:
           "From October to November for winter flowers, and from February to March for a summer display.",
       },
+      {
+        question: "Gende ke phool ko English mein kya kehte hain?",
+        answer:
+          "Genda ka phool is called marigold in English. The botanical name is Tagetes.",
+      },
     ],
   },
   {
@@ -1286,6 +1409,7 @@ export const plants: Plant[] = [
     category: "flowering-plants",
     name: "Hibiscus",
     alsoKnownAs: "Gudhal, China rose, Hibiscus rosa-sinensis",
+    urduName: "گڑھل",
     title: "Hibiscus (Gudhal) Plant Care in Lahore",
     metaDescription:
       "Hibiscus (gudhal / China rose) for Lahore: sun, watering, frost care and pests, with supply through GardenPlus plant supply.",
@@ -1351,6 +1475,7 @@ export const plants: Plant[] = [
     category: "climbers",
     name: "Raat Ki Rani",
     alsoKnownAs: "Night-blooming jasmine, Cestrum nocturnum",
+    urduName: "رات کی رانی",
     title: "Raat Ki Rani Plant: Care & Placement in Lahore",
     metaDescription:
       "Raat ki rani (night-blooming jasmine) for Lahore: fragrance, where to plant it, pruning and safety, with supply through GardenPlus.",
@@ -1381,9 +1506,10 @@ export const plants: Plant[] = [
     category: "climbers",
     name: "Motia (Jasmine)",
     alsoKnownAs: "Motia, Arabian jasmine, Jasminum sambac",
-    title: "Motia (Jasmine) Plant: Growing It in Lahore",
+    urduName: "موتیا",
+    title: "Motia (Jasmine) Plant: When to Plant & Care",
     metaDescription:
-      "Motia (Arabian jasmine) for Lahore gardens: fragrant summer flowers, sun, watering, pruning and pots, with supply through GardenPlus.",
+      "Motia (Arabian jasmine) in Pakistan: when to plant it, sun, watering, pruning and pots, and how to get more flowers, with supply from GardenPlus.",
     summary:
       "Motia is the fragrant white jasmine used in garlands across Pakistan. It flowers through the hot months and grows as a shrub or a light climber.",
     light: "Full sun",
@@ -1402,6 +1528,16 @@ export const plants: Plant[] = [
       {
         question: "When does motia flower?",
         answer: "From spring through summer, with the heaviest flowering in the hot months.",
+      },
+      {
+        question: "Motiya ka phool in English: what is motia called?",
+        answer:
+          "Motia, or motiya, is called Arabian jasmine in English. The botanical name is Jasminum sambac. Chambeli is a different jasmine.",
+      },
+      {
+        question: "When should jasmine (motia) be planted in Pakistan?",
+        answer:
+          "February to April in Lahore and the Punjab plains, once the frost has passed, so the plant roots before the hot months when it flowers most.",
       },
     ],
   },
@@ -1442,7 +1578,7 @@ export const plants: Plant[] = [
     alsoKnownAs: "Lavandula",
     title: "Lavender Plant in Pakistan: Honest Lahore Guide",
     metaDescription:
-      "Lavender plant in Pakistan: why it struggles in Lahore's monsoon, how to grow it as a winter pot plant and where it does better, with supply through GardenPlus.",
+      "Lavender plant in Pakistan: why it struggles in Lahore's monsoon and how to grow it as a winter pot plant, with supply through GardenPlus.",
     summary:
       "Lavender loves cool, dry climates, so Lahore is a challenge. It does best as a winter-to-spring pot plant in full sun and very free-draining mix.",
     light: "Full sun",

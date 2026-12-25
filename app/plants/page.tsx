@@ -12,7 +12,7 @@ import { plantCategories, plantPath, plants } from "@/lib/plants";
 export const metadata: Metadata = createPageMetadata({
   title: "Plants in Lahore: Indoor, Outdoor, Palms & Trees",
   description:
-    "Plants for Lahore homes, gardens and offices: indoor plants, palms, shade and flowering trees, fruit plants, climbers, succulents and herbs, with care advice and delivery from GardenPlus.",
+    "Plants for Lahore homes and gardens: indoor plants, palms, shade and flowering trees, fruit plants, climbers and herbs, with care advice and delivery.",
   path: "/plants",
   keywords: [
     "plants",

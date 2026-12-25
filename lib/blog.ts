@@ -16,6 +16,7 @@
 
 import { pakistanPosts } from "@/lib/blog-pakistan";
 import { brandbotPosts } from "@/lib/blog-brandbot";
+import { problemPosts } from "@/lib/blog-problems";
 
 export type Block =
   | { type: "h2"; text: string }
@@ -38,6 +39,8 @@ export type Post = {
   readTime: string;
   /** ISO date — controls ordering and the displayed date. */
   date: string;
+  /** ISO date of the last real content change, if later than `date`. */
+  updated?: string;
   featured?: boolean;
   content: Block[];
 };
@@ -46,6 +49,7 @@ const stock = (id: string) =>
   `https://images.unsplash.com/${id}?q=80&w=1600&auto=format&fit=crop`;
 
 export const posts: Post[] = [
+  ...problemPosts,
   ...brandbotPosts,
   ...pakistanPosts,
   {
@@ -648,14 +652,19 @@ export const posts: Post[] = [
       { name: "Lawn Grass Installation", href: "/services/lawn-grass-installation-lahore" },
       { name: "Artificial Grass", href: "/services/artificial-grass-pakistan" },
     ],
-    title: "Which Grass Is Best for a Lawn in Lahore?",
+    title: "Which Grass Is Best for a Lawn in Lahore and Pakistan?",
     excerpt:
-      "Kabuli, Dhaka, Bermuda, American Blue or artificial turf? The best lawn grass for Lahore compared on water use, mowing and winter colour.",
+      "Dhaka, Korean, Kabuli, Bermuda, American Blue or artificial turf? The best lawn grass for Lahore and Pakistan compared on water use, mowing and winter colour.",
     image: stock("photo-1568393691622-c7ba131d63b4"),
     category: "Lawn Care",
     readTime: "8 min read",
     date: "2026-08-26",
+    updated: "2026-12-25",
     content: [
+      {
+        type: "p",
+        text: "Short answer: Dhaka grass suits most family lawns in Pakistan, because it stands up to heat, children and pets. Choose Korean or Kabuli for a finer, carpet-like look if you can give it full sun and regular care, a Bermuda type to save water, and American Blue where you have only four to five hours of sun.",
+      },
       {
         type: "p",
         text: "This is the question we get asked more than any other, usually a week before somebody wants turf delivered. It is worth slowing down for, because grass choice is one of the few landscaping decisions that is genuinely hard to undo — you are committing to a watering bill, a mowing frequency and a certain look in January, all at once.",
@@ -686,6 +695,10 @@ export const posts: Post[] = [
       },
       {
         type: "p",
+        text: "Korean grass gives a dense, springy, carpet-like lawn and is often chosen for small front lawns. It grows slowly, so it needs less mowing but takes longer to fill gaps or recover from damage, and it wants full sun and careful upkeep. If you are choosing between Korean and Dhaka grass, pick Korean for looks and Dhaka for use.",
+      },
+      {
+        type: "p",
         text: "Dhaka grass is the workhorse. Broader-leaved and coarser than Kabuli, it tolerates heat, foot traffic and a degree of neglect that would kill a finer lawn. If you have children, dogs or a garden that gets genuinely used, this is usually the sensible answer.",
       },
       {
@@ -713,6 +726,14 @@ export const posts: Post[] = [
           "Four to five hours of sun: American Blue, and lift the tree canopy to gain more light.",
           "Under three hours of sun, or a roof terrace: stop trying to grow grass — use shade planting, ground cover, paving or artificial turf.",
         ],
+      },
+      {
+        type: "h2",
+        text: "What does lawn grass cost in Pakistan?",
+      },
+      {
+        type: "p",
+        text: "Grass is sold by the square foot. The rate changes with the variety, the quantity and the season, and the finer grasses usually cost more than Dhaka. The grass itself is only part of the bill: clearing, levelling, good soil and irrigation decide the total and how long the lawn lasts. Send us the size of your lawn and a photo for a current quote.",
       },
       {
         type: "h2",

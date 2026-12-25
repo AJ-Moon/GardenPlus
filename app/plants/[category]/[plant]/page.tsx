@@ -15,6 +15,8 @@ import {
   plants,
   plantsInCategory,
 } from "@/lib/plants";
+import { guidesForPlant } from "@/lib/related-reading";
+import { RelatedGuides } from "@/components/related-guides";
 
 type Params = { params: Promise<{ category: string; plant: string }> };
 
@@ -58,7 +60,7 @@ export default async function PlantPage({ params }: Params) {
         url: absoluteUrl(path),
         name: plant.title,
         description: plant.metaDescription,
-        about: { "@type": "Thing", name: plant.name, alternateName: plant.alsoKnownAs },
+        about: { "@type": "Thing", name: plant.name, alternateName: [...plant.alsoKnownAs.split(", "), ...(plant.urduName ? [plant.urduName] : [])] },
         isPartOf: { "@id": `${siteConfig.url}/#website` },
       },
       {
@@ -119,6 +121,11 @@ export default async function PlantPage({ params }: Params) {
               </h1>
               <p className="mt-3 text-sm uppercase tracking-wider text-white/70">
                 {plant.alsoKnownAs}
+                {plant.urduName && (
+                  <span lang="ur" dir="rtl" className="ml-3 inline-block text-lg normal-case tracking-normal text-white/85">
+                    {plant.urduName}
+                  </span>
+                )}
               </p>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
                 {plant.summary}
@@ -208,6 +215,7 @@ export default async function PlantPage({ params }: Params) {
                 </li>
               ))}
             </ul>
+            <RelatedGuides guides={guidesForPlant(category.slug)} />
             <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm font-medium">
               <Link href={`/plants/${category.slug}`} className="text-primary hover:underline">
                 All {category.name.toLowerCase()}

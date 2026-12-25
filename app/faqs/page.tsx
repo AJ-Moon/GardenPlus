@@ -12,7 +12,7 @@ import { seoLocationLinks } from "@/lib/seo-locations";
 import { pakistanSeoLocationLinks } from "@/lib/seo-pakistan-locations";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Landscaping FAQs - Quotes, Timelines, Maintenance & Water",
+  title: "Landscaping FAQs: Quotes, Timelines & Care",
   description:
     "Answers to practical questions before hiring GardenPlus for landscaping in Pakistan: quotations, timelines, maintenance, irrigation and aftercare.",
   path: "/faqs",

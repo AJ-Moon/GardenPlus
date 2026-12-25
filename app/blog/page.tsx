@@ -8,7 +8,7 @@ import { blogIndexJsonLd, createPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = createPageMetadata({
   title: "Landscaping, Garden Design & Plant Care Blog",
   description:
-    "Read GardenPlus guides on garden design, lawn maintenance, irrigation systems, outdoor plants, indoor plants and seasonal landscaping for Lahore, Pakistan and hot climates.",
+    "Gardening guides for Lahore and Pakistan: lawn care, plant problems, garden design, irrigation, indoor and outdoor plants, and what to do each season.",
   path: "/blog",
   keywords: [
     "garden design guide Pakistan",

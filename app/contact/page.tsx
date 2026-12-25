@@ -6,7 +6,7 @@ import { ContactSection } from "@/components/contact-section";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Contact GardenPlus - Landscaping Quote in Pakistan",
+  title: "Contact Us for a Landscaping Quote in Lahore",
   description:
     "Call, WhatsApp or email GardenPlus for landscaping projects across Pakistan. Visit the Gulberg office or contact the Mustafa Abad location in Lahore.",
   path: "/contact",

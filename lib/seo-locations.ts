@@ -43,10 +43,10 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "dha-lahore",
     name: "DHA Lahore",
-    title: "Landscaping in DHA Lahore - Garden Design & Lawn Care",
+    title: "Landscaping in DHA Lahore: Gardens & Lawns",
     h1: "Landscaping in DHA Lahore",
     metaDescription:
-      "Landscaping services in DHA Lahore: garden design, lawn installation and maintenance, irrigation systems, seasonal planting and plant supply across every DHA phase.",
+      "Landscaping services in DHA Lahore: garden design, lawn installation and care, irrigation, seasonal planting and plant supply in every DHA phase.",
     primaryKeyword: "landscaping DHA Lahore",
     keywords: [
       "landscaping DHA Lahore",
@@ -116,10 +116,10 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "bahria-town-lahore",
     name: "Bahria Town Lahore",
-    title: "Landscaping in Bahria Town Lahore - Gardens & Lawn Care",
+    title: "Landscaping in Bahria Town Lahore: Gardens",
     h1: "Landscaping in Bahria Town Lahore",
     metaDescription:
-      "Landscaping in Bahria Town Lahore: garden design, lawn installation, irrigation systems, villa and farmhouse landscaping, plant supply and maintenance contracts.",
+      "Landscaping in Bahria Town Lahore: garden design, lawn installation, irrigation, villa and farmhouse gardens, plant supply and maintenance contracts.",
     primaryKeyword: "landscaping Bahria Town Lahore",
     keywords: [
       "landscaping Bahria Town Lahore",
@@ -186,10 +186,10 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "gulberg-lahore",
     name: "Gulberg",
-    title: "Landscaping in Gulberg Lahore - Garden Design & Maintenance",
+    title: "Landscaping in Gulberg Lahore: Garden Design",
     h1: "Landscaping in Gulberg, Lahore",
     metaDescription:
-      "Landscaping in Gulberg Lahore: garden design and renovation, lawn care, courtyard and terrace planting, irrigation, office and restaurant landscaping, maintenance contracts.",
+      "Landscaping in Gulberg Lahore: garden design and renovation, courtyard and terrace planting, lawn care, irrigation, and office and restaurant gardens.",
     primaryKeyword: "landscaping Gulberg Lahore",
     keywords: [
       "landscaping Gulberg Lahore",
@@ -256,7 +256,7 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "model-town-lahore",
     name: "Model Town",
-    title: "Landscaping in Model Town Lahore - Garden Design & Lawn Care",
+    title: "Landscaping in Model Town Lahore: Gardens",
     h1: "Landscaping in Model Town, Lahore",
     metaDescription:
       "Landscaping in Model Town Lahore: garden restoration, lawn care, mature tree pruning, seasonal planting, irrigation upgrades and regular maintenance visits.",
@@ -326,10 +326,10 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "johar-town-lahore",
     name: "Johar Town",
-    title: "Landscaping in Johar Town Lahore - Gardens, Lawns & Plants",
+    title: "Landscaping in Johar Town Lahore: Gardens",
     h1: "Landscaping in Johar Town, Lahore",
     metaDescription:
-      "Landscaping in Johar Town Lahore: compact garden design, lawn installation and care, rooftop and terrace gardens, irrigation, plant supply and maintenance visits.",
+      "Landscaping in Johar Town Lahore: compact garden design, lawns, rooftop and terrace gardens, irrigation, plant supply and regular maintenance visits.",
     primaryKeyword: "landscaping Johar Town Lahore",
     keywords: [
       "landscaping Johar Town Lahore",
@@ -396,10 +396,10 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "cantt-lahore",
     name: "Lahore Cantt",
-    title: "Landscaping in Lahore Cantt - Garden Design & Grounds Care",
+    title: "Landscaping in Lahore Cantt: Garden Design",
     h1: "Landscaping in Lahore Cantt",
     metaDescription:
-      "Landscaping in Lahore Cantt: garden design and renovation, lawn establishment and maintenance, tree care, irrigation systems and scheduled grounds maintenance.",
+      "Landscaping in Lahore Cantt: garden design and renovation, new lawns and lawn care, tree care, irrigation and scheduled grounds maintenance.",
     primaryKeyword: "landscaping Lahore Cantt",
     keywords: [
       "landscaping Lahore Cantt",
@@ -467,7 +467,7 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "bedian-road-lahore",
     name: "Bedian Road",
-    title: "Landscaping on Bedian Road Lahore - Farmhouse & Garden Design",
+    title: "Farmhouse Landscaping on Bedian Road Lahore",
     h1: "Landscaping on Bedian Road, Lahore",
     metaDescription:
       "Landscape design, development, planting, irrigation planning and maintenance for Bedian Road properties in Lahore. Discuss your project with GardenPlus.",
@@ -536,10 +536,10 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "raiwind-road-lahore",
     name: "Raiwind Road",
-    title: "Landscaping on Raiwind Road Lahore - Farmhouse & Society Grounds",
+    title: "Landscaping on Raiwind Road Lahore",
     h1: "Landscaping on Raiwind Road, Lahore",
     metaDescription:
-      "Landscaping on Raiwind Road Lahore: farmhouse gardens, housing society grounds, large lawn areas, tree planting, irrigation infrastructure and maintenance contracts.",
+      "Landscaping on Raiwind Road Lahore: farmhouse gardens, housing society grounds, large lawns, tree planting, irrigation and maintenance contracts.",
     primaryKeyword: "landscaping Raiwind Road",
     keywords: [
       "landscaping Raiwind Road",
@@ -605,10 +605,10 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "wapda-town-lahore",
     name: "Wapda Town",
-    title: "Landscaping in Wapda Town Lahore - Garden Design & Lawn Care",
+    title: "Landscaping in Wapda Town Lahore: Gardens",
     h1: "Landscaping in Wapda Town, Lahore",
     metaDescription:
-      "Landscaping in Wapda Town Lahore: garden design and renovation, lawn installation and maintenance, irrigation, seasonal planting and plant supply for homes and offices.",
+      "Landscaping in Wapda Town Lahore: garden design and renovation, lawn installation and care, irrigation, seasonal planting and plant supply.",
     primaryKeyword: "landscaping Wapda Town Lahore",
     keywords: [
       "landscaping Wapda Town Lahore",
@@ -674,10 +674,10 @@ export const lahoreSeoLocations: SeoLocation[] = [
   {
     slug: "sabzazar-and-iqbal-town-lahore",
     name: "Iqbal Town and Sabzazar",
-    title: "Landscaping in Iqbal Town & Sabzazar Lahore - Gardens & Lawns",
+    title: "Landscaping in Iqbal Town & Sabzazar Lahore",
     h1: "Landscaping in Iqbal Town and Sabzazar",
     metaDescription:
-      "Landscaping in Iqbal Town and Sabzazar, Lahore: compact garden design, lawn installation and care, rooftop gardens, plant supply, irrigation and maintenance visits.",
+      "Landscaping in Iqbal Town and Sabzazar, Lahore: compact garden design, lawns, rooftop gardens, plant supply, irrigation and maintenance visits.",
     primaryKeyword: "landscaping Iqbal Town Lahore",
     keywords: [
       "landscaping Iqbal Town Lahore",

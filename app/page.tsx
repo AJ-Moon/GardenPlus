@@ -22,7 +22,7 @@ export const metadata: Metadata = createPageMetadata({
   // segment), so the brand must be written into the homepage title itself.
   title: "GardenPlus | Landscaping Company in Lahore, Pakistan",
   description:
-    "GardenPlus, Lahore landscapers since 1990: garden design, construction, irrigation, planting and maintenance for homes and businesses across Pakistan. Get a quote.",
+    "Landscaping company in Lahore since 1990: garden design, construction, irrigation, planting and maintenance for homes and businesses across Pakistan.",
   path: "/",
   keywords: [
     "landscaping services Pakistan",

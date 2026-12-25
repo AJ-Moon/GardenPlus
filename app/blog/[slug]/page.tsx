@@ -7,6 +7,9 @@ import { Navigation } from "@/components/navigation";
 import { Footer } from "@/components/footer";
 import { CTASection } from "@/components/cta-section";
 import { posts, getPost, sortedPosts, formatDate } from "@/lib/blog";
+import { blogSeo } from "@/lib/blog-seo";
+import { guidesForPost, plantsForPost } from "@/lib/related-reading";
+import { RelatedGuides } from "@/components/related-guides";
 import { siteConfig, altForPhoto } from "@/lib/site-content";
 import { landscapeServices } from "@/lib/services";
 import { absoluteUrl, breadcrumbJsonLd } from "@/lib/seo";
@@ -23,9 +26,13 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
   if (!post) return { title: "Article not found" };
 
+  // Long headlines get a shorter search title; the headline on the page stays.
+  const title = blogSeo[slug]?.title ?? post.title;
+  const description = blogSeo[slug]?.description ?? post.excerpt;
+
   return {
-    title: post.title,
-    description: post.excerpt,
+    title,
+    description,
     keywords: post.keywords ?? [post.category],
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
@@ -68,7 +75,7 @@ export default async function BlogPostPage({ params }: Params) {
     image: absoluteUrl(post.image),
     inLanguage: "en-PK",
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     articleSection: post.category,
     author: { "@id": `${siteConfig.url}/#organization` },
     publisher: { "@id": `${siteConfig.url}/#organization` },
@@ -111,6 +118,14 @@ export default async function BlogPostPage({ params }: Params) {
           </h1>
           <div className="mt-6 flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.12em] text-white/70">
             <time dateTime={post.date}>{formatDate(post.date)}</time>
+            {post.updated && (
+              <>
+                <span aria-hidden="true">·</span>
+                <span>
+                  Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time>
+                </span>
+              </>
+            )}
             <span aria-hidden="true">·</span>
             <span>{post.readTime}</span>
           </div>
@@ -198,6 +213,8 @@ export default async function BlogPostPage({ params }: Params) {
               </ul>
             </aside>
           )}
+          <RelatedGuides guides={guidesForPost(post.slug)} />
+          <RelatedGuides title="Related plants" guides={plantsForPost(post.slug)} />
           {post.sources && (
             <aside className="mt-10 border-t border-border pt-8" aria-label="Article references">
               <h2 className="font-serif text-2xl text-foreground">References</h2>

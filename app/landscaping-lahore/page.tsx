@@ -34,7 +34,7 @@ export const metadata: Metadata = createPageMetadata({
   // SEO 2026-11-26: 916 impressions at 0.44% CTR (avg position 14.8). The old
   // title ran to ~80 characters and was cut off; it also said "Lawn Care",
   // which pulled lawn-care searches here instead of to the lawn care page.
-  title: "Landscaping Services in Lahore: Design, Build, Care",
+  title: "Landscaping Services in Lahore: Design & Build",
   description:
     "Garden design, paving, planting, irrigation, lighting and maintenance for homes and businesses in DHA, Bahria Town, Gulberg and across Lahore. Get a quote.",
   path: "/landscaping-lahore",

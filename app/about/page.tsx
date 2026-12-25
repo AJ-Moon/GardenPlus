@@ -10,7 +10,7 @@ import { siteConfig } from "@/lib/site-content";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "About GardenPlus - Pakistan Landscaping Company Since 1990",
+  title: "About Us: Lahore Landscapers Since 1990",
   description:
     "Learn about GardenPlus, a Pakistan landscaping company founded in 1990 for garden design, development, planting, irrigation and maintenance projects.",
   path: "/about",

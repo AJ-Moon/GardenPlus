@@ -7,9 +7,9 @@ import { createPageMetadata, absoluteUrl } from "@/lib/seo";
 import { completedProjects } from "@/lib/completed-projects";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Landscaping Portfolio - Gardens, Lawns, Parks & Corporate Grounds",
+  title: "Landscaping Projects in Lahore & Pakistan",
   description:
-    "View GardenPlus residential garden design, commercial landscaping, corporate grounds, irrigation, lawn and large-scale landscape projects in Lahore and Pakistan.",
+    "See GardenPlus landscaping projects in Lahore and across Pakistan: home gardens, commercial and corporate grounds, lawns, irrigation and parks.",
   path: "/portfolio",
   keywords: [
     "landscaping portfolio Pakistan",

@@ -47,23 +47,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Pages whose content or titles changed after the site-wide date above.
   const serviceKeywordUpdate = new Date("2026-11-30");
+  // SEO 2026-12-25: long-tail update (titles, descriptions, new answers).
+  const longTailUpdate = new Date("2026-12-25");
   const updatedOn: Record<string, Date> = {
-    "": new Date("2026-12-04"),
+    "": longTailUpdate,
     "/services": new Date("2026-12-04"),
     "/landscaping-lahore": serviceKeywordUpdate,
     "/landscaping-pakistan": serviceKeywordUpdate,
-    "/landscaping-cost-lahore": new Date("2026-11-26"),
+    "/landscaping-cost-lahore": longTailUpdate,
     "/services/lawn-maintenance-lahore": new Date("2026-11-26"),
     "/services/artificial-grass-pakistan": new Date("2026-11-26"),
     // SEO 2026-11-30: new service pages and service-keyword updates.
-    "/services/mali-gardener-service-lahore": serviceKeywordUpdate,
+    "/services/mali-gardener-service-lahore": longTailUpdate,
+    "/services/garden-maintenance-contracts-lahore": longTailUpdate,
     "/services/tree-plantation-lahore": serviceKeywordUpdate,
     "/services/garden-hose-pipes-watering-lahore": serviceKeywordUpdate,
     "/services/plant-supply-lahore": serviceKeywordUpdate,
     "/services/irrigation-systems-pakistan": new Date("2026-12-04"),
     "/services/lawn-grass-installation-lahore": serviceKeywordUpdate,
     "/services/hardscaping-lahore": serviceKeywordUpdate,
-    "/plants": new Date("2026-12-04"),
+    "/plants": longTailUpdate,
     "/landscaping-for-overseas-pakistanis": new Date("2026-12-04"),
     "/services/tuff-tiles-lahore": new Date("2026-12-04"),
     "/services/plant-pots-planters-lahore": new Date("2026-12-04"),
@@ -102,13 +105,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // SEO 2026-12-04: plant catalogue (categories and plant guides).
     ...plantCategories.map((category) => ({
       url: `${siteConfig.url}/plants/${category.slug}`,
-      lastModified: new Date("2026-12-04"),
+      lastModified: longTailUpdate,
       changeFrequency: "monthly" as const,
       priority: 0.75,
     })),
     ...plants.map((plant) => ({
       url: `${siteConfig.url}${plantPath(plant)}`,
-      lastModified: new Date("2026-12-04"),
+      lastModified: longTailUpdate,
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
@@ -122,7 +125,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...posts.map((post) => ({
       url: `${siteConfig.url}/blog/${post.slug}`,
-      lastModified: new Date(post.date),
+      lastModified: new Date(post.updated ?? post.date),
       images: post.image.startsWith("/")
         ? [new URL(post.image, siteConfig.url).toString()]
         : undefined,

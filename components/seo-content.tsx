@@ -26,7 +26,7 @@ export function HomeSeoSection() {
         <div className="home-shell home-lahore">
           <div className="home-lahore-copy">
             <h2 id="home-lahore-title" className="home-heading">Gardening and Landscaping Services in Lahore</h2>
-            <p>From a regular mali for your lawn to a complete garden build: design, planting, grass, irrigation, plants and garden supplies, all from one team.</p>
+            <p>From regular <Link className="underline underline-offset-4" href="/services/mali-gardener-service-lahore">gardening services in Lahore</Link> with a trained mali to a complete garden build: design, planting, grass, irrigation, plants and garden supplies, all from one team.</p>
             <Link className="home-action" href="/services">Explore our services <ArrowUpRight size={16} aria-hidden="true" /></Link>
             <figure>
               <div className="home-lahore-frame">
